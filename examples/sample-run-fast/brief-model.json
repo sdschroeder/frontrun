@@ -1,0 +1,193 @@
+{
+  "brand": "sample dtc brand",
+  "run_date": "2026-06-03",
+  "stats": {
+    "n_angles": 10,
+    "rising": 7,
+    "mature": 3,
+    "declining": 0,
+    "pre_wave": 0,
+    "demand_leader": 78.8,
+    "frontrun": 0
+  },
+  "moving": [
+    {
+      "angle": "glycinate-sleep-calm",
+      "body": "Magnesium glycinate is gaining traction as a holistic sleep aid. Creators are promoting it alongside melatonin and other calming ingredients (ev_011). Users are echoing this sentiment, noting significant improvements in sleep quality and calmness",
+      "ev_ids": [
+        "ev_011",
+        "ev_001",
+        "ev_006"
+      ],
+      "agent_read": false
+    },
+    {
+      "angle": "glycinate-gentle-stomach",
+      "body": "Magnesium glycinate is preferred for its gentleness on the stomach compared to other forms like citrate. Creators highlight this benefit (ev_010), and users confirm its absorbability and fewer digestive issues",
+      "ev_ids": [
+        "ev_010",
+        "ev_003"
+      ],
+      "agent_read": false
+    }
+  ],
+  "exposed": [
+    {
+      "angle": "glycinate-gentle-stomach",
+      "body": "Despite its reputation for being gentle, some users point out that other forms like magnesium oxide are still used due to their cost-effectiveness, even if they are less bioavailable",
+      "ev_ids": [
+        "ev_017"
+      ],
+      "agent_read": false
+    },
+    {
+      "angle": "threonate-cognition-not-daily",
+      "body": "Magnesium threonate is noted for its cognitive benefits but criticized for its low elemental magnesium content, making it a poor choice for daily magnesium needs",
+      "ev_ids": [
+        "ev_018"
+      ],
+      "agent_read": false
+    },
+    {
+      "angle": "malate-energizing-effect",
+      "body": "Magnesium malate's energizing properties may conflict with sleep goals, which contradicts its use as a sleep aid",
+      "ev_ids": [
+        "ev_021"
+      ],
+      "agent_read": true
+    }
+  ],
+  "exposure_velocity_note": "all 3 dated exposed card(s) fall in the recent 90-day window (prior window empty); cannot establish a recent-vs-prior trend. reporting objections unranked, NOT as rising.",
+  "stage_rows": [
+    {
+      "angle": "glycinate-sleep-calm",
+      "sub": "+ glycinate-threonate-stack-better-sleep (same demand curve, head term: “magnesium glycinate sleep”)",
+      "stage": "rising",
+      "move": "ride_now",
+      "move_label": "ride now",
+      "demand_index": 70.5,
+      "pct_of_peak": 96.6,
+      "rise_ratio": 1.74,
+      "has_metric": true,
+      "ev_ids": [
+        "ev_011",
+        "ev_001",
+        "ev_006"
+      ],
+      "pill_class": "rising"
+    },
+    {
+      "angle": "glycinate-gentle-stomach",
+      "sub": "",
+      "stage": "rising",
+      "move": "ride_now",
+      "move_label": "ride now",
+      "demand_index": 71.0,
+      "pct_of_peak": 100.0,
+      "rise_ratio": 2.21,
+      "has_metric": true,
+      "ev_ids": [
+        "ev_010",
+        "ev_003"
+      ],
+      "pill_class": "rising"
+    },
+    {
+      "angle": "carbonate-underrated-absorption",
+      "sub": "",
+      "stage": "mature",
+      "move": "win_the_fight",
+      "move_label": "win the fight",
+      "demand_index": 54.0,
+      "pct_of_peak": 69.4,
+      "rise_ratio": 1.0,
+      "has_metric": true,
+      "ev_ids": [
+        "ev_016"
+      ],
+      "pill_class": "mature"
+    },
+    {
+      "angle": "malate-general-use-not-sleep",
+      "sub": "",
+      "stage": "rising",
+      "move": "ride_now",
+      "move_label": "ride now",
+      "demand_index": 60.2,
+      "pct_of_peak": 79.7,
+      "rise_ratio": 1.77,
+      "has_metric": true,
+      "ev_ids": [
+        "ev_019"
+      ],
+      "pill_class": "rising"
+    }
+  ],
+  "dropped": [
+    "oxide-cheap-laxative",
+    "threonate-cognition-not-daily",
+    "l-theanine-calm-nervous-system",
+    "glycinate-causes-3am-wakeup",
+    "malate-energizing-effect"
+  ],
+  "demand_bars": [
+    {
+      "concept_key": "oxide-cheap-laxative",
+      "current": 78.8,
+      "search_classification": "mature"
+    },
+    {
+      "concept_key": "glycinate-causes-3am-wakeup",
+      "current": 72.5,
+      "search_classification": "rising"
+    },
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "current": 71.0,
+      "search_classification": "rising"
+    },
+    {
+      "concept_key": "glycinate-sleep-calm",
+      "current": 70.5,
+      "search_classification": "rising"
+    },
+    {
+      "concept_key": "glycinate-threonate-stack-better-sleep",
+      "current": 70.5,
+      "search_classification": "rising"
+    },
+    {
+      "concept_key": "malate-energizing-effect",
+      "current": 69.0,
+      "search_classification": "mature"
+    },
+    {
+      "concept_key": "malate-general-use-not-sleep",
+      "current": 60.2,
+      "search_classification": "rising"
+    },
+    {
+      "concept_key": "threonate-cognition-not-daily",
+      "current": 56.5,
+      "search_classification": "rising"
+    }
+  ],
+  "frontrun": {
+    "present": false,
+    "rows": [],
+    "verdict": "No term cleared the frontrun gate in this pull.",
+    "why": "That is the common case for a mature category: there is no rare pre-wave call here, so the value is the stage map above, not a frontrun. The gate refuses to invent one, a discipline, not a gap."
+  },
+  "run_this_week": {
+    "enemy_belief": "People think all magnesium supplements are the same for sleep.",
+    "generic": "Get better sleep with magnesium.",
+    "mined": "Within the first week my sleep was noticeably deeper. Not just \"I feel kinda rested\" — I mean I stopped waking up at 3am staring at the ceiling for no reason.",
+    "mined_ev": "ev_006",
+    "headline": "Stop Waking Up at 3am. Sleep Deeper with Magnesium Glycinate.",
+    "action": "Craft an ad campaign focusing on magnesium glycinate's unique benefits for deeper, uninterrupted sleep, using real user testimonials to differentiate from generic claims."
+  },
+  "pull_quote": {
+    "text": "Within the first week my sleep was noticeably deeper. Not just \"I feel kinda rested\" — I mean I stopped waking up at 3am staring at the ceiling for no reason.",
+    "ev_id": "ev_006"
+  }
+}

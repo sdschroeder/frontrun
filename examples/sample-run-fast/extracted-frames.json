@@ -1,0 +1,105 @@
+{
+  "magnesium-sleep": {
+    "creator_frames": [
+      {
+        "concept_key": "glycinate-sleep-calm",
+        "frame": "Creators promote magnesium glycinate as part of a holistic sleep solution.",
+        "evidence_ids": [
+          "ev_011"
+        ],
+        "note": "Combining magnesium glycinate with other ingredients is seen as beneficial for sleep."
+      },
+      {
+        "concept_key": "glycinate-gentle-stomach",
+        "frame": "Magnesium glycinate is preferred for its gentleness on the stomach compared to citrate.",
+        "evidence_ids": [
+          "ev_010"
+        ],
+        "note": "Creators highlight the stomach-friendly nature of magnesium glycinate."
+      },
+      {
+        "concept_key": "l-theanine-calm-nervous-system",
+        "frame": "L-Theanine is marketed for its calming effects on the nervous system.",
+        "evidence_ids": [
+          "ev_020"
+        ],
+        "note": "L-Theanine's calming properties are a selling point in sleep aids."
+      }
+    ],
+    "user_frames": [
+      {
+        "concept_key": "glycinate-sleep-calm",
+        "frame": "Magnesium glycinate significantly improves sleep depth and reduces night awakenings.",
+        "evidence_ids": [
+          "ev_006"
+        ],
+        "note": "Users experience deeper sleep and fewer awakenings with magnesium glycinate."
+      },
+      {
+        "concept_key": "glycinate-gentle-stomach",
+        "frame": "Users trust magnesium glycinate for being gentle on the stomach compared to other forms.",
+        "evidence_ids": [
+          "ev_017",
+          "ev_018"
+        ],
+        "note": "Users appreciate the gentle nature of magnesium glycinate on the stomach."
+      },
+      {
+        "concept_key": "glycinate-causes-3am-wakeup",
+        "frame": "Magnesium glycinate has mixed effects on sleep, with some users experiencing early awakenings.",
+        "evidence_ids": [
+          "ev_021"
+        ],
+        "note": "Some users report early awakenings with magnesium glycinate."
+      },
+      {
+        "concept_key": "carbonate-underrated-absorption",
+        "frame": "Magnesium carbonate is underrated despite claims of superior absorption.",
+        "evidence_ids": [
+          "ev_016"
+        ],
+        "note": "This highlights a lesser-known form with potential benefits."
+      },
+      {
+        "concept_key": "oxide-cheap-laxative",
+        "frame": "Magnesium oxide is cheap but poorly absorbed, yet still used by some clinicians.",
+        "evidence_ids": [
+          "ev_017"
+        ],
+        "note": "Despite its drawbacks, oxide's affordability keeps it in use."
+      },
+      {
+        "concept_key": "threonate-cognition-not-daily",
+        "frame": "Magnesium threonate is effective for cognition but not for meeting daily magnesium needs.",
+        "evidence_ids": [
+          "ev_018"
+        ],
+        "note": "Threonate's niche use for cognition is distinct from general supplementation."
+      },
+      {
+        "concept_key": "malate-general-use-not-sleep",
+        "frame": "Magnesium malate is well-absorbed but not targeted for sleep benefits.",
+        "evidence_ids": [
+          "ev_019"
+        ],
+        "note": "Malate's general use contrasts with sleep-specific forms."
+      },
+      {
+        "concept_key": "glycinate-threonate-stack-better-sleep",
+        "frame": "Stacking glycinate with L-threonate is perceived to improve sleep more than glycinate alone.",
+        "evidence_ids": [
+          "ev_006"
+        ],
+        "note": "User reports suggest a synergistic effect for sleep."
+      },
+      {
+        "concept_key": "malate-energizing-effect",
+        "frame": "Magnesium malate's energizing effect may conflict with sleep goals.",
+        "evidence_ids": [
+          "ev_021"
+        ],
+        "note": "Malate's potential energizing effect is a consideration for sleep products."
+      }
+    ]
+  }
+}

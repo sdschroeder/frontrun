@@ -1,0 +1,21 @@
+{
+  "name": "frontrun",
+  "owner": {
+    "name": "Matthew Berman"
+  },
+  "plugins": [
+    {
+      "name": "frontrun",
+      "source": "./",
+      "description": "Paste a URL and Frontrun reads your category into source-backed positioning. One orchestrator sequences five specialists; every claim traces to a real sentence someone said.",
+      "skills": [
+        "./skills/frontrun",
+        "./skills/source-intake",
+        "./skills/voice-extractor",
+        "./skills/objection-mapper",
+        "./skills/angle-synthesizer",
+        "./skills/brief-forge"
+      ]
+    }
+  ]
+}

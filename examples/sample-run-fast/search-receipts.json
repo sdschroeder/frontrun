@@ -1,0 +1,276 @@
+{
+  "schema": "search-receipts/v1",
+  "terms": {
+    "magnesium glycinate sleep": {
+      "term": "magnesium glycinate sleep",
+      "classification": "rising",
+      "metrics": {
+        "n_months": 61,
+        "current": 70.5,
+        "peak": 73.0,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 96.6,
+        "recent_avg": 56.6,
+        "earlier_avg": 32.5,
+        "rise_ratio": 1.74,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+    },
+    "magnesium glycinate stomach": {
+      "term": "magnesium glycinate stomach",
+      "classification": "rising",
+      "metrics": {
+        "n_months": 48,
+        "current": 71.0,
+        "peak": 71.0,
+        "peak_month": "2026-05",
+        "current_pct_of_peak": 100.0,
+        "recent_avg": 43.8,
+        "earlier_avg": 19.8,
+        "rise_ratio": 2.21,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+    },
+    "magnesium carbonate absorption": {
+      "term": "magnesium carbonate absorption",
+      "classification": "mature",
+      "metrics": {
+        "n_months": 6,
+        "current": 54.0,
+        "peak": 77.8,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 69.4,
+        "recent_avg": 56.3,
+        "earlier_avg": 56.3,
+        "rise_ratio": 1.0,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is high relative to its own history and has been elevated for a sustained stretch -- the category already settled here."
+    },
+    "magnesium oxide": {
+      "term": "magnesium oxide",
+      "classification": "mature",
+      "metrics": {
+        "n_months": 61,
+        "current": 78.8,
+        "peak": 90.2,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 87.4,
+        "recent_avg": 75.0,
+        "earlier_avg": 61.4,
+        "rise_ratio": 1.22,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is high relative to its own history and has been elevated for a sustained stretch -- the category already settled here."
+    },
+    "magnesium l-threonate cognition": {
+      "term": "magnesium l-threonate cognition",
+      "classification": "rising",
+      "metrics": {
+        "n_months": 10,
+        "current": 56.5,
+        "peak": 56.5,
+        "peak_month": "2026-05",
+        "current_pct_of_peak": 100.0,
+        "recent_avg": 34.1,
+        "earlier_avg": 23.0,
+        "rise_ratio": 1.48,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+    },
+    "magnesium malate sleep": {
+      "term": "magnesium malate sleep",
+      "classification": "rising",
+      "metrics": {
+        "n_months": 29,
+        "current": 60.2,
+        "peak": 75.5,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 79.7,
+        "recent_avg": 49.3,
+        "earlier_avg": 27.9,
+        "rise_ratio": 1.77,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+    },
+    "l-theanine calm": {
+      "term": "l-theanine calm",
+      "classification": "rising",
+      "metrics": {
+        "n_months": 27,
+        "current": 52.5,
+        "peak": 83.5,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 62.9,
+        "recent_avg": 43.6,
+        "earlier_avg": 17.6,
+        "rise_ratio": 2.48,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+    },
+    "magnesium glycinate": {
+      "term": "magnesium glycinate",
+      "classification": "rising",
+      "metrics": {
+        "n_months": 61,
+        "current": 72.5,
+        "peak": 90.0,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 80.6,
+        "recent_avg": 64.9,
+        "earlier_avg": 45.5,
+        "rise_ratio": 1.43,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+    },
+    "magnesium malate": {
+      "term": "magnesium malate",
+      "classification": "mature",
+      "metrics": {
+        "n_months": 61,
+        "current": 69.0,
+        "peak": 87.8,
+        "peak_month": "2026-04",
+        "current_pct_of_peak": 78.6,
+        "recent_avg": 60.6,
+        "earlier_avg": 52.4,
+        "rise_ratio": 1.16,
+        "had_real_peak": true,
+        "sustained_recent_high": true,
+        "raw_last_month": "2026-05",
+        "classified_through_month": "2026-05"
+      },
+      "source": "dataforseo_google_trends",
+      "clipped_partial_last_month": false,
+      "note": "search demand is high relative to its own history and has been elevated for a sustained stretch -- the category already settled here."
+    }
+  },
+  "signals": {
+    "glycinate-sleep-calm": {
+      "search_term": "magnesium glycinate sleep",
+      "search_classification": "rising",
+      "gated_classification": "diffusing",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "glycinate-gentle-stomach": {
+      "search_term": "magnesium glycinate stomach",
+      "search_classification": "rising",
+      "gated_classification": "diffusing",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "carbonate-underrated-absorption": {
+      "search_term": "magnesium carbonate absorption",
+      "search_classification": "mature",
+      "gated_classification": "established",
+      "recommended_move": "win_the_fight",
+      "early_claim_allowed": false,
+      "do_not_use_yet": true
+    },
+    "oxide-cheap-laxative": {
+      "search_term": "magnesium oxide",
+      "search_classification": "mature",
+      "gated_classification": "established",
+      "recommended_move": "win_the_fight",
+      "early_claim_allowed": false,
+      "do_not_use_yet": true
+    },
+    "threonate-cognition-not-daily": {
+      "search_term": "magnesium l-threonate cognition",
+      "search_classification": "rising",
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "malate-general-use-not-sleep": {
+      "search_term": "magnesium malate sleep",
+      "search_classification": "rising",
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "l-theanine-calm-nervous-system": {
+      "search_term": "l-theanine calm",
+      "search_classification": "rising",
+      "gated_classification": "diffusing",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "glycinate-threonate-stack-better-sleep": {
+      "search_term": "magnesium glycinate sleep",
+      "search_classification": "rising",
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "glycinate-causes-3am-wakeup": {
+      "search_term": "magnesium glycinate",
+      "search_classification": "rising",
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "early_claim_allowed": false,
+      "do_not_use_yet": false
+    },
+    "malate-energizing-effect": {
+      "search_term": "magnesium malate",
+      "search_classification": "mature",
+      "gated_classification": "established",
+      "recommended_move": "win_the_fight",
+      "early_claim_allowed": false,
+      "do_not_use_yet": true
+    }
+  }
+}

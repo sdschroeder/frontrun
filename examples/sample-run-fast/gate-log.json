@@ -1,0 +1,46 @@
+{
+  "topic": "magnesium-sleep",
+  "recall_candidates_seen": 4,
+  "echoes_added": [
+    {
+      "concept_key": "glycinate-sleep-calm",
+      "evidence_id": "ev_001",
+      "similarity": 0.5759,
+      "matched_creator_id": "ev_011"
+    },
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "evidence_id": "ev_003",
+      "similarity": 0.7545,
+      "matched_creator_id": "ev_010"
+    }
+  ],
+  "echoes_rejected": [
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "evidence_id": "ev_005",
+      "similarity": 0.5251,
+      "in_other_user_frame": [],
+      "home_user_frame": null,
+      "frame_claim_sign": -1,
+      "echo_card_sign": 1,
+      "echo_home_frame_sign": 0,
+      "rejected_by": "card-polarity: echo card is POSITIVE (sign 1) but target frame 'glycinate-gentle-stomach' is NEGATIVE (sign -1)"
+    },
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "evidence_id": "ev_001",
+      "similarity": 0.5231,
+      "in_other_user_frame": [],
+      "home_user_frame": null,
+      "frame_claim_sign": -1,
+      "echo_card_sign": 1,
+      "echo_home_frame_sign": 0,
+      "rejected_by": "card-polarity: echo card is POSITIVE (sign 1) but target frame 'glycinate-gentle-stomach' is NEGATIVE (sign -1)"
+    }
+  ],
+  "rejections_by_card_polarity": 2,
+  "guard_overall_gate": "BLOCK",
+  "guard_polarity_splits": 1,
+  "concept_key_drift_flags": []
+}

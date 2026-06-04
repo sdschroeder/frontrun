@@ -1,0 +1,140 @@
+{
+  "success": true,
+  "comments": [
+    {
+      "id": "onlxef0",
+      "author": "Bushboyamiens",
+      "author_fullname": null,
+      "body": "Magnesium glycinate heightens my nervous system and I have no chance sleeping if I take it. But the weird thing is I used to take it all the time before sleeping. So it’s a mystery to me why i can’t anymore.",
+      "name": "t1_onlxef0",
+      "created_utc": 1779632846,
+      "created_at_iso": "2026-05-24T14:27:26.000Z",
+      "parent_id": "t3_1tm9dxu",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tm9dxu/comment/onlxef0/",
+      "replies": {
+        "items": [
+          {
+            "url": "https://www.reddit.com/r/sleephackers/comments/1tm9dxu/comment/onspzu0/",
+            "created_utc": 1779721217,
+            "created_at_iso": "2026-05-25T15:00:17.000Z",
+            "id": "onspzu0",
+            "author": "registered-dietitian",
+            "author_fullname": null,
+            "body": "That’s really interesting, makes me wonder if any other major factors changed around the same time you stopped tolerating it as well. Also, I’m curious whether it’s specifically the glycinate part or magnesium in general for you. Have you noticed the same thing with other forms too?",
+            "name": "t1_onspzu0",
+            "parent_id": "t1_onlxef0",
+            "permalink": "/r/sleephackers/comments/1tm9dxu/comment/onspzu0/",
+            "ups": 1,
+            "downs": 0,
+            "score": 1,
+            "replies": {
+              "items": [],
+              "more": {
+                "has_more": false,
+                "next_cursor": null
+              }
+            }
+          }
+        ],
+        "more": {
+          "has_more": true,
+          "cursor": "onlxef0",
+          "next_cursor": "onlxef0"
+        }
+      },
+      "ups": 5,
+      "downs": 0,
+      "score": 5
+    },
+    {
+      "id": "onn5r8u",
+      "author": "fkkm",
+      "author_fullname": null,
+      "body": "yes it didnt work for me. got high baseline stress levels, believe that has something to do with it.",
+      "name": "t1_onn5r8u",
+      "created_utc": 1779645441,
+      "created_at_iso": "2026-05-24T17:57:21.000Z",
+      "parent_id": "t3_1tm9dxu",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tm9dxu/comment/onn5r8u/",
+      "replies": {
+        "items": [
+          {
+            "url": "https://www.reddit.com/r/sleephackers/comments/1tm9dxu/comment/onsqww1/",
+            "created_utc": 1779721483,
+            "created_at_iso": "2026-05-25T15:04:43.000Z",
+            "id": "onsqww1",
+            "author": "registered-dietitian",
+            "author_fullname": null,
+            "body": "I’ve honestly been wondering about that connection in stress discussions too, not just sleep ones. Really appreciate you sharing your experience.",
+            "name": "t1_onsqww1",
+            "parent_id": "t1_onn5r8u",
+            "permalink": "/r/sleephackers/comments/1tm9dxu/comment/onsqww1/",
+            "ups": 1,
+            "downs": 0,
+            "score": 1,
+            "replies": {
+              "items": [],
+              "more": {
+                "has_more": false,
+                "next_cursor": null
+              }
+            }
+          }
+        ],
+        "more": {
+          "has_more": true,
+          "cursor": "onn5r8u",
+          "next_cursor": "onn5r8u"
+        }
+      },
+      "ups": 4,
+      "downs": 0,
+      "score": 4
+    },
+    {
+      "id": "onojdse",
+      "author": "barbelle81",
+      "author_fullname": null,
+      "body": "I take it at bedtime and my sleep is great.",
+      "name": "t1_onojdse",
+      "created_utc": 1779660494,
+      "created_at_iso": "2026-05-24T22:08:14.000Z",
+      "parent_id": "t3_1tm9dxu",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tm9dxu/comment/onojdse/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 2,
+      "downs": 0,
+      "score": 2
+    }
+  ],
+  "post": {
+    "id": "1tm9dxu",
+    "author": "registered-dietitian",
+    "author_fullname": "t2_wclzxrjgh",
+    "subreddit": "sleephackers",
+    "title": "Magnesium glycinate helping sleep… but also waking people up early?",
+    "downs": 0,
+    "name": "t3_1tm9dxu",
+    "upvote_ratio": 1,
+    "ups": 13,
+    "selftext": "I’ve been reading both studies and anecdotal reports around magnesium glycinate and sleep lately, and one thing that keeps standing out is how differently people seem to respond to it. Some people say they sleep deeper, while others mention waking up at 3-4 am feeling strangely alert. I find that interesting. Has anyone here experienced that personally?",
+    "total_awards_received": 0,
+    "score": 13,
+    "created": 1779621442,
+    "num_comments": 7,
+    "url": "https://www.reddit.com/r/sleephackers/comments/1tm9dxu/magnesium_glycinate_helping_sleep_but_also_waking/",
+    "subreddit_subscribers": null,
+    "is_video": false,
+    "created_utc": 1779621442
+  },
+  "more": {
+    "has_more": false,
+    "next_cursor": null
+  }
+}

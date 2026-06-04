@@ -1,0 +1,92 @@
+{
+  "topic": "magnesium-sleep",
+  "model": "text-embedding-3-small",
+  "backend": "openai",
+  "threshold": 0.52,
+  "margin": 0.05,
+  "n_cards": 21,
+  "n_user_cards": 12,
+  "n_creator_frames": 3,
+  "classification_flips": 0,
+  "frames": [
+    {
+      "concept_key": "glycinate-sleep-calm",
+      "frame": "Creators promote magnesium glycinate as part of a holistic sleep solution.",
+      "creator_evidence_ids": [
+        "ev_011"
+      ],
+      "surface_linked_user_ids": [
+        "ev_006"
+      ],
+      "current_classification": "diffusing",
+      "missed_echo_candidates": [
+        {
+          "evidence_id": "ev_001",
+          "similarity": 0.5759,
+          "matched_creator_id": "ev_011",
+          "verbatim": "Mag glycinate is a total lifesaver! Sleeping way better, feeling way calmer, \nand it even helps w/ muscle recovery after my workouts.",
+          "in_other_user_frame": []
+        }
+      ],
+      "strong_candidates": [
+        "ev_001"
+      ],
+      "would_flip_to": null,
+      "flip_confidence": null
+    },
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "frame": "Magnesium glycinate is preferred for its gentleness on the stomach compared to citrate.",
+      "creator_evidence_ids": [
+        "ev_010"
+      ],
+      "surface_linked_user_ids": [
+        "ev_017",
+        "ev_018"
+      ],
+      "current_classification": "diffusing",
+      "missed_echo_candidates": [
+        {
+          "evidence_id": "ev_003",
+          "similarity": 0.7545,
+          "matched_creator_id": "ev_010",
+          "verbatim": "doctors recommend magnesium glycinate. It's absorbable and it doesn't cause digestives issues as strong or bad as the other types of magnesium.",
+          "in_other_user_frame": []
+        },
+        {
+          "evidence_id": "ev_005",
+          "similarity": 0.5251,
+          "matched_creator_id": "ev_010",
+          "verbatim": "I found stacking Magnesium Glycinate with Magnesium L-threonate works better for me and my friends.",
+          "in_other_user_frame": []
+        },
+        {
+          "evidence_id": "ev_001",
+          "similarity": 0.5231,
+          "matched_creator_id": "ev_010",
+          "verbatim": "Mag glycinate is a total lifesaver! Sleeping way better, feeling way calmer, \nand it even helps w/ muscle recovery after my workouts.",
+          "in_other_user_frame": []
+        }
+      ],
+      "strong_candidates": [
+        "ev_003"
+      ],
+      "would_flip_to": null,
+      "flip_confidence": null
+    },
+    {
+      "concept_key": "l-theanine-calm-nervous-system",
+      "frame": "L-Theanine is marketed for its calming effects on the nervous system.",
+      "creator_evidence_ids": [
+        "ev_020"
+      ],
+      "surface_linked_user_ids": [],
+      "current_classification": "leading_edge",
+      "missed_echo_candidates": [],
+      "strong_candidates": [],
+      "would_flip_to": null,
+      "flip_confidence": null
+    }
+  ],
+  "false_positive_note": "Candidates are SEMANTIC NEIGHBORS, not confirmed same-frame echoes. Two cards can be topically adjacent (both about magnesium forms) without carrying the same claim/polarity. A flip should be confirmed by a human or an LLM judge before changing a classification. Polarity is the main false-positive trap: the recall-net does NOT check that a user echo AGREES with the creator frame, so a contradicting user card (e.g. 'glycinate CAUSES my 3am wake-up' vs creator 'magnesium fixes night waking') can surface as a high-similarity neighbor. Treat would_flip_to as a prompt to review, never as an auto-merge."
+}

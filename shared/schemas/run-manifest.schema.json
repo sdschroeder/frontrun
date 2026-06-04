@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheMattBerman/frontrun/shared/schemas/run-manifest.schema.json",
+  "title": "Market Voice Run Manifest",
+  "description": "Machine-readable proof of what a run produced. Two shapes are accepted: the agent-native PACKET manifest (recomputed from disk by validate_run.py; the run fails if the manifest disagrees with disk) and the FAST one-command orchestrator manifest emitted by run.py. A valid manifest matches exactly one of them.",
+  "oneOf": [
+    { "$ref": "#/$defs/packet_manifest" },
+    { "$ref": "#/$defs/fast_manifest" }
+  ],
+  "$defs": {
+    "packet_manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "generated_at",
+        "run_dir",
+        "market_slug",
+        "source_count",
+        "evidence_count",
+        "confidence_distribution",
+        "source_type_distribution",
+        "thin_pool",
+        "files",
+        "validation_status"
+      ],
+      "properties": {
+        "generated_at": {
+          "type": "string",
+          "description": "ISO 8601 timestamp. Stamped by the agent at write time, not by a script."
+        },
+        "run_dir": { "type": "string" },
+        "market_slug": { "type": "string" },
+        "business_type": { "type": "string", "enum": ["saas", "dtc", "other"] },
+        "source_count": { "type": "integer", "minimum": 0 },
+        "evidence_count": { "type": "integer", "minimum": 0 },
+        "confidence_distribution": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "direct_quote": { "type": "integer", "minimum": 0 },
+            "strong_inference": { "type": "integer", "minimum": 0 },
+            "weak_pattern": { "type": "integer", "minimum": 0 },
+            "do_not_use_yet": { "type": "integer", "minimum": 0 }
+          },
+          "required": ["direct_quote", "strong_inference", "weak_pattern", "do_not_use_yet"]
+        },
+        "source_type_distribution": {
+          "type": "object",
+          "description": "Map of source_type -> count.",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        },
+        "distinct_source_types": { "type": "integer", "minimum": 0 },
+        "thin_pool": {
+          "type": "boolean",
+          "description": "True when source_count or distinct_source_types is below threshold. When true, the angle slate is capped and 00b-scope-contract.md must carry a corpus_limitation_note."
+        },
+        "angle_count": { "type": "integer", "minimum": 0 },
+        "stages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["skill", "status", "output"],
+            "properties": {
+              "skill": { "type": "string" },
+              "status": { "type": "string", "enum": ["complete", "skipped", "degraded", "failed"] },
+              "output": { "type": "string" }
+            }
+          }
+        },
+        "files": {
+          "type": "object",
+          "description": "Map of expected run artifact -> present boolean.",
+          "additionalProperties": { "type": "boolean" }
+        },
+        "validation_status": {
+          "type": "string",
+          "enum": ["pass", "pass_with_warnings", "fail", "not_run"]
+        },
+        "warnings": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "fast_manifest": {
+      "type": "object",
+      "description": "Emitted by run.py, the one-command URL-in/brief-out orchestrator. Stages is a map of the seven fixed pipeline stages -> stage record, each carrying a boolean 'ok'.",
+      "additionalProperties": false,
+      "required": ["run_dir", "started_at", "ended_at", "elapsed_s", "model", "stages"],
+      "anyOf": [
+        { "required": ["url"], "properties": { "url": { "type": "string", "minLength": 1 } } },
+        { "required": ["query"], "properties": { "query": { "type": "string", "minLength": 1 } } }
+      ],
+      "properties": {
+        "run_dir": { "type": "string" },
+        "url": { "type": ["string", "null"] },
+        "query": { "type": ["string", "null"] },
+        "limit": { "type": "integer", "minimum": 0 },
+        "started_at": { "type": "string" },
+        "ended_at": { "type": "string" },
+        "elapsed_s": { "type": "number" },
+        "model": { "type": "string" },
+        "stages": {
+          "type": "object",
+          "description": "The seven fixed pipeline stages, in any order. Each stage record is an object with a boolean 'ok'; collect/extract/gap also carry the recomputable counts validate_run.py cross-checks against disk.",
+          "additionalProperties": false,
+          "required": ["collect", "extract", "recall", "guard", "gate", "gap", "brief"],
+          "properties": {
+            "collect": { "$ref": "#/$defs/fast_stage" },
+            "extract": { "$ref": "#/$defs/fast_stage" },
+            "recall": { "$ref": "#/$defs/fast_stage" },
+            "guard": { "$ref": "#/$defs/fast_stage" },
+            "gate": { "$ref": "#/$defs/fast_stage" },
+            "gap": { "$ref": "#/$defs/fast_stage" },
+            "brief": { "$ref": "#/$defs/fast_stage" }
+          }
+        }
+      }
+    },
+    "fast_stage": {
+      "type": "object",
+      "description": "A single run.py stage record. Must carry a boolean 'ok'; other fields (counts, notes, paths) are stage-specific.",
+      "required": ["ok"],
+      "properties": {
+        "ok": { "type": "boolean" }
+      }
+    }
+  }
+}

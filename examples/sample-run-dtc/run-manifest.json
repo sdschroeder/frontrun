@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-05-15T17:40:00Z",
+  "run_dir": "examples/sample-run-dtc",
+  "market_slug": "magnesium-sleep-supplement",
+  "business_type": "dtc",
+  "source_count": 16,
+  "evidence_count": 27,
+  "confidence_distribution": {
+    "direct_quote": 23,
+    "strong_inference": 0,
+    "weak_pattern": 4,
+    "do_not_use_yet": 0
+  },
+  "source_type_distribution": {
+    "amazon_review": 5,
+    "trustpilot_review": 3,
+    "reddit_thread": 3,
+    "tiktok_creator": 2,
+    "tiktok_comments": 1,
+    "support_email": 2
+  },
+  "distinct_source_types": 6,
+  "thin_pool": false,
+  "angle_count": 6,
+  "stages": [
+    { "skill": "source-intake", "status": "complete", "output": "01-source-index.md" },
+    { "skill": "voice-extractor", "status": "complete", "output": "02-evidence-cards.json" },
+    { "skill": "voice-extractor", "status": "complete", "output": "03-voice-map.md" },
+    { "skill": "objection-mapper", "status": "complete", "output": "04-objection-map.md" },
+    { "skill": "objection-mapper", "status": "complete", "output": "04b-competitor-map.md" },
+    { "skill": "voice-extractor", "status": "complete", "output": "05-creator-map.md" },
+    { "skill": "angle-synthesizer", "status": "complete", "output": "06-angle-slate.md" },
+    { "skill": "brief-forge", "status": "complete", "output": "07-brief-pack.md" },
+    { "skill": "brief-forge", "status": "complete", "output": "08-watchlist.md" }
+  ],
+  "files": {
+    "00-intake.md": true,
+    "00b-scope-contract.md": true,
+    "01-source-index.md": true,
+    "02-evidence-cards.json": true,
+    "03-voice-map.md": true,
+    "04-objection-map.md": true,
+    "04b-competitor-map.md": true,
+    "05-creator-map.md": true,
+    "06-angle-slate.md": true,
+    "07-brief-pack.md": true,
+    "08-watchlist.md": true,
+    "raw/": true
+  },
+  "validation_status": "pass",
+  "warnings": [
+    "Confidence label strong_inference appears on four angles in 06-angle-slate.md as a synthesis judgment; no evidence card carries strong_inference because every card quotes a direct verbatim. This is expected, not a defect.",
+    "The 3am cortisol spike frame is diffusing and promoted, but its biochemical mechanism is unverified. All outward copy must use the phrase as language only (see do-not-claim ledger in 08-watchlist.md).",
+    "Competitor 'green bottle' is named only as a reviewer's description (ev_021); not published as a verified competitor formula."
+  ]
+}

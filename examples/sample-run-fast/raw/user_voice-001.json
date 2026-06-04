@@ -1,0 +1,312 @@
+{
+  "success": true,
+  "comments": [
+    {
+      "id": "olejmpx",
+      "author": "zxtb",
+      "author_fullname": null,
+      "body": "What about magnesium taurate?",
+      "name": "t1_olejmpx",
+      "created_utc": 1778604936,
+      "created_at_iso": "2026-05-12T16:55:36.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olejmpx/",
+      "replies": {
+        "items": [
+          {
+            "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olhws89/",
+            "created_utc": 1778641324,
+            "created_at_iso": "2026-05-13T03:02:04.000Z",
+            "id": "olhws89",
+            "author": "recmend",
+            "author_fullname": null,
+            "body": "not a wrong choice. just less mapped/studied in my dataset. if you're also chasing a calmer daytime baseline or the cardiovascular angle, taurate has a stronger story than glycinate. for pure sleep onset i'd still default to glycinate first.",
+            "name": "t1_olhws89",
+            "parent_id": "t1_olejmpx",
+            "permalink": "/r/sleephackers/comments/1tazupo/comment/olhws89/",
+            "ups": 2,
+            "downs": 0,
+            "score": 2,
+            "replies": {
+              "items": [],
+              "more": {
+                "has_more": false,
+                "next_cursor": null
+              }
+            }
+          },
+          {
+            "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olj2tyy/",
+            "created_utc": 1778660835,
+            "created_at_iso": "2026-05-13T08:27:15.000Z",
+            "id": "olj2tyy",
+            "author": "Suitable_Eagle_8068",
+            "author_fullname": null,
+            "body": "It’s a good choice - and particularly if you have high blood pressure, it’s the most effective form to help lower it.",
+            "name": "t1_olj2tyy",
+            "parent_id": "t1_olejmpx",
+            "permalink": "/r/sleephackers/comments/1tazupo/comment/olj2tyy/",
+            "ups": 2,
+            "downs": 0,
+            "score": 2,
+            "replies": {
+              "items": [],
+              "more": {
+                "has_more": false,
+                "next_cursor": null
+              }
+            }
+          }
+        ],
+        "more": {
+          "has_more": true,
+          "cursor": "olejmpx",
+          "next_cursor": "olejmpx"
+        }
+      },
+      "ups": 6,
+      "downs": 0,
+      "score": 6
+    },
+    {
+      "id": "olgogyh",
+      "author": "spartan969",
+      "author_fullname": null,
+      "body": "Lysinate?",
+      "name": "t1_olgogyh",
+      "created_utc": 1778626403,
+      "created_at_iso": "2026-05-12T22:53:23.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olgogyh/",
+      "replies": {
+        "items": [
+          {
+            "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olhwll1/",
+            "created_utc": 1778641255,
+            "created_at_iso": "2026-05-13T03:00:55.000Z",
+            "id": "olhwll1",
+            "author": "recmend",
+            "author_fullname": null,
+            "body": "bioavailability claims are similar to glycinate -- often it's actually a mag-lysinate-glycinate chelate (Albion's branded form, sold as TRAACS). real, just not as well-studied. closer to \"fine\" than \"best\" in my read.",
+            "name": "t1_olhwll1",
+            "parent_id": "t1_olgogyh",
+            "permalink": "/r/sleephackers/comments/1tazupo/comment/olhwll1/",
+            "ups": 1,
+            "downs": 0,
+            "score": 1,
+            "replies": {
+              "items": [],
+              "more": {
+                "has_more": false,
+                "next_cursor": null
+              }
+            }
+          }
+        ],
+        "more": {
+          "has_more": true,
+          "cursor": "olgogyh",
+          "next_cursor": "olgogyh"
+        }
+      },
+      "ups": 2,
+      "downs": 0,
+      "score": 2
+    },
+    {
+      "id": "olgtb65",
+      "author": "Definitely_CSP_guru",
+      "author_fullname": null,
+      "body": "This has been my fav so far. https://a.co/d/05z5VpZm. Not a bot, I’ve tried about 4 different sups and this has the best results. My buddy also has the same conclusion",
+      "name": "t1_olgtb65",
+      "created_utc": 1778628004,
+      "created_at_iso": "2026-05-12T23:20:04.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olgtb65/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 2,
+      "downs": 0,
+      "score": 2
+    },
+    {
+      "id": "olhuo5u",
+      "author": "azinsharaf",
+      "author_fullname": null,
+      "body": "i use glycinate and it is very effective",
+      "name": "t1_olhuo5u",
+      "created_utc": 1778640542,
+      "created_at_iso": "2026-05-13T02:49:02.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olhuo5u/",
+      "replies": {
+        "items": [
+          {
+            "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olhwvhk/",
+            "created_utc": 1778641360,
+            "created_at_iso": "2026-05-13T03:02:40.000Z",
+            "id": "olhwvhk",
+            "author": "recmend",
+            "author_fullname": null,
+            "body": "yeah, boring answer but boring is usually right with magnesium.",
+            "name": "t1_olhwvhk",
+            "parent_id": "t1_olhuo5u",
+            "permalink": "/r/sleephackers/comments/1tazupo/comment/olhwvhk/",
+            "ups": 2,
+            "downs": 0,
+            "score": 2,
+            "replies": {
+              "items": [],
+              "more": {
+                "has_more": false,
+                "next_cursor": null
+              }
+            }
+          }
+        ],
+        "more": {
+          "has_more": true,
+          "cursor": "olhuo5u",
+          "next_cursor": "olhuo5u"
+        }
+      },
+      "ups": 2,
+      "downs": 0,
+      "score": 2
+    },
+    {
+      "id": "olic3of",
+      "author": "madskills42001",
+      "author_fullname": null,
+      "body": "So a friend got way more sedative effect from magnesium citrate than glycine , worth a try",
+      "name": "t1_olic3of",
+      "created_utc": 1778647603,
+      "created_at_iso": "2026-05-13T04:46:43.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olic3of/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 2,
+      "downs": 0,
+      "score": 2
+    },
+    {
+      "id": "oljsfp8",
+      "author": "Ian_Patrick",
+      "author_fullname": null,
+      "body": "Glycinate has probably been the best overall sleep form for me personally. It is not super sedating, but more calming for the nervous system, so sleep feels deeper and less restless. Been using magnesium glycinate from Sandhu’s Nutrition lately and it has been one of the more noticeable supplements for sleep quality.",
+      "name": "t1_oljsfp8",
+      "created_utc": 1778672650,
+      "created_at_iso": "2026-05-13T11:44:10.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/oljsfp8/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 2,
+      "downs": 0,
+      "score": 2
+    },
+    {
+      "id": "oln3wsd",
+      "author": "SamPitcher",
+      "author_fullname": null,
+      "body": "Tbh I quit taking magnesium altogether. L theanine in low dose like 1906 chill worked better for me.",
+      "name": "t1_oln3wsd",
+      "created_utc": 1778706225,
+      "created_at_iso": "2026-05-13T21:03:45.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/oln3wsd/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 1,
+      "downs": 0,
+      "score": 1
+    },
+    {
+      "id": "olnebvq",
+      "author": "datrandomduggy",
+      "author_fullname": null,
+      "body": "I can't seem to find any brands that make glycinate in doses anywhere near that high",
+      "name": "t1_olnebvq",
+      "created_utc": 1778709334,
+      "created_at_iso": "2026-05-13T21:55:34.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/olnebvq/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 1,
+      "downs": 0,
+      "score": 1
+    },
+    {
+      "id": "onma0mj",
+      "author": "No-Belt4313",
+      "author_fullname": null,
+      "body": "Magnesium acetyl taurate seems one of the best for sleep. Just received , cant judge yet.",
+      "name": "t1_onma0mj",
+      "created_utc": 1779636610,
+      "created_at_iso": "2026-05-24T15:30:10.000Z",
+      "parent_id": "t3_1tazupo",
+      "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/comment/onma0mj/",
+      "replies": {
+        "items": [],
+        "more": {
+          "has_more": false,
+          "next_cursor": null
+        }
+      },
+      "ups": 1,
+      "downs": 0,
+      "score": 1
+    }
+  ],
+  "post": {
+    "id": "1tazupo",
+    "author": "recmend",
+    "author_fullname": "t2_7qnob",
+    "subreddit": "sleephackers",
+    "title": "magnesium for sleep -- a quick map of which form does what",
+    "downs": 0,
+    "name": "t3_1tazupo",
+    "upvote_ratio": 1,
+    "ups": 51,
+    "selftext": "not medical advice -- just the map i wish someone had handed me before i bought 4 bottles trying to figure it out. form (this is where most arguments come from) glycinate: the one most often stacked into sleep protocols (often paired with theanine and apigenin). gentle on the gut. solid bioavailability. malate: similar bioavailability story to glycinate. general-use, not sleep-specific. citrate: cheap, well-absorbed, but speeds up the bowel. fine if you also want that effect, otherwise switch. carbonate: at least one prominent longevity clinician argues this is more fully absorbed than glycinate/citrate/oxide. underrated and rarely talked about on reddit. threonate: developed for brain penetration -- used more for cognition. researchers note the elemental magnesium content is very low, so it's a poor choice for hitting your daily total. think of it as a brain-targeted add-on, not your main mag. oxide: cheapest, lower bioavailability, but used by some clinicians anyway (and works as a laxative). not useless -- just don't expect it to do heavy lifting. dose the number on the bottle is usually the compound, not the elemental magnesium. always check the elemental mg on the label. clinical guidance for adults clusters around 300-500mg elemental daily. physically active adults need ~10-20% more due to sweat losses. the deficiency picture is real: roughly 45-50% of US adults have inadequate intake by RDA; subclinical deficiency estimates run up to 80%. magnesium is a cofactor for ~300-600 enzymatic reactions, including DNA repair and ATP production. it's not a \"vibes\" supplement. timing bedtime helps falling asleep smaller doses split through the day absorb better than one big bolus some clinicians take a different form in the morning (carbonate) vs. evening (glycinate) goal can't fall asleep → glycinate at bedtime, often stacked with theanine middle-of-night wakeups + anxiety → glycinate earlier in the evening cramps / restless legs → any well-absorbed form, dose-dependent just want general supplementation → glycinate or malate is the safest first try chasing actual deficiency → standard blood tests are unreliable. the body maintains plasma magnesium by pulling from bones, which masks true status. RBC magnesium is a better marker but most doctors don't order it. things magnesium will not fix on its own: untreated sleep apnea, late caffeine, screens. it fills a magnesium-shaped hole. it won't outwork the other inputs. one underrated interaction: high-dose zinc can inhibit magnesium absorption, so if you stack both, separate them. curious what's worked here, especially anyone who switched forms (glycinate → carbonate, oxide → glycinate, whatever) and noticed a real difference.",
+    "total_awards_received": 0,
+    "score": 51,
+    "created": 1778588190,
+    "num_comments": 16,
+    "url": "https://www.reddit.com/r/sleephackers/comments/1tazupo/magnesium_for_sleep_a_quick_map_of_which_form/",
+    "subreddit_subscribers": null,
+    "is_video": false,
+    "created_utc": 1778588190
+  },
+  "more": {
+    "has_more": false,
+    "next_cursor": null
+  }
+}

@@ -1,0 +1,1413 @@
+{
+  "aweme_info": {
+    "added_sound_music_info": {
+      "album": "",
+      "allow_offline_music_to_detail_page": false,
+      "artists": [],
+      "audition_duration": 42,
+      "author": "𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭",
+      "author_deleted": false,
+      "author_position": null,
+      "avatar_medium": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=7aa1a158&x-expires=1780606800&x-signature=DXLzblz%2Bhr1%2F2YnjdbterBxssj0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=4f8c25ab&x-expires=1780606800&x-signature=rfDYwf08QjcY5GrSWr4%2BQrW22gg%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41d09c88&x-expires=1780606800&x-signature=3QSRTatAS8tZmVw1h8TWRcJIhg8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_thumb": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=de8cecac&x-expires=1780606800&x-signature=Qqt2NmTslgcMS9K%2FHUEksZmZBng%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=63d3151a&x-expires=1780606800&x-signature=KYSLY1QbFyI3VIC%2BuWaupd%2BaoQY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=6ac3cc03&x-expires=1780606800&x-signature=2PktsAPaZmf96tngTnePH5hUBF0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "binded_challenge_id": 0,
+      "can_be_stitched": true,
+      "can_not_reuse": false,
+      "collect_stat": 0,
+      "commercial_right_type": 2,
+      "cover_large": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=72805403&x-expires=1780606800&x-signature=XtJw0Z0IvikbWAslJaejPzJnacY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=8580a43c&x-expires=1780606800&x-signature=A3El%2FdR8u6X3eohm9MJqmtEB8tI%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=db45e745&x-expires=1780606800&x-signature=8y6yL9mtj8yKEoMP%2ByrFdPMMPRU%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_medium": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=7aa1a158&x-expires=1780606800&x-signature=DXLzblz%2Bhr1%2F2YnjdbterBxssj0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=4f8c25ab&x-expires=1780606800&x-signature=rfDYwf08QjcY5GrSWr4%2BQrW22gg%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41d09c88&x-expires=1780606800&x-signature=3QSRTatAS8tZmVw1h8TWRcJIhg8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_thumb": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=de8cecac&x-expires=1780606800&x-signature=Qqt2NmTslgcMS9K%2FHUEksZmZBng%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=63d3151a&x-expires=1780606800&x-signature=KYSLY1QbFyI3VIC%2BuWaupd%2BaoQY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=6ac3cc03&x-expires=1780606800&x-signature=2PktsAPaZmf96tngTnePH5hUBF0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "create_time": 1780515921,
+      "dmv_auto_show": false,
+      "duration": 42,
+      "duration_high_precision": {
+        "audition_duration_precision": 42.448936,
+        "duration_precision": 42.448936,
+        "shoot_duration_precision": 42.448936,
+        "video_duration_precision": 42.448936
+      },
+      "external_song_info": [],
+      "extra": "{\"aed_music_dur\":2,\"amplitude_peak\":0,\"beats\":{},\"can_read\":true,\"can_reuse\":true,\"erase_type\":0,\"erase_uid\":0,\"extract_item_id\":7647257531982695711,\"from_user_id\":7577813403083998221,\"full_song_beat_info\":{},\"full_song_beats\":{},\"has_edited\":0,\"is_batch_take_down_music\":false,\"is_ugc_mapping\":false,\"is_used\":0,\"loudness_lufs\":0,\"music_vid\":\"v15942gf0000d8g88k7og65rhir5gb2g\",\"owner_id\":7519313781592376350,\"resource_status\":0,\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0}",
+      "has_commerce_right": true,
+      "has_commerce_right_strict": true,
+      "has_human_voice": true,
+      "id": 7647257530952273000,
+      "id_str": "7647257530952272670",
+      "is_audio_url_with_cookie": false,
+      "is_author_artist": false,
+      "is_commerce_music": true,
+      "is_commerce_music_strict": true,
+      "is_matched_metadata": false,
+      "is_original": false,
+      "is_original_sound": true,
+      "is_pgc": false,
+      "is_play_music": false,
+      "is_shooting_allow": true,
+      "log_extra": "{\"meta_song_matched_type\":\"not_found\",\"ttm_matched_type\":\"\",\"ttm_track_id\":\"\",\"matched_meta_song_id\":\"\",\"vid\":\"\",\"owner_id\":\"\"}",
+      "lyric_short_position": null,
+      "meme_song_info": {},
+      "mid": "7647257530952272670",
+      "multi_bit_rate_play_info": null,
+      "music_group_use_count": 0,
+      "music_ugid_use_count": 0,
+      "mute_share": false,
+      "offline_desc": "",
+      "owner_handle": "chellered",
+      "owner_id": "7519313781592376350",
+      "owner_nickname": "𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭",
+      "play_url": {
+        "height": 720,
+        "uri": "https://sf16.tiktokcdn-us.com/obj/ies-music-tx2/7647257632662833950.mp3",
+        "url_list": [
+          "https://sf16.tiktokcdn-us.com/obj/ies-music-tx2/7647257632662833950.mp3"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "position": null,
+      "prevent_download": false,
+      "preview_end_time": 0,
+      "preview_start_time": 0,
+      "recommend_status": 100,
+      "search_highlight": null,
+      "sec_uid": "MS4wLjABAAAAJXZhNiMvlJAf8Lze3BFxXsl9kGhqhaNh2qU2X4KXfAetfWjIOUCT3hnURYYNsJIm",
+      "shoot_duration": 42,
+      "source_platform": 72,
+      "status": 1,
+      "tag_list": null,
+      "tag_list_v2": null,
+      "title": "original sound - chellered",
+      "tt_to_dsp_song_infos": null,
+      "uncert_artists": null,
+      "user_count": 1,
+      "video_duration": 42
+    },
+    "ai_remix_info": {
+      "has_entrance": false
+    },
+    "aigc_info": {
+      "aigc_label_type": 0,
+      "created_by_ai": false
+    },
+    "allow_gift": true,
+    "anchors": [
+      {
+        "actions": [],
+        "anchor_strong": null,
+        "component_key": "anchor_complex_shop",
+        "extra": [
+          {
+            "keyword": "Solaray SleepMag — Magnesium G",
+            "id": "1732111594778300792",
+            "type": 33,
+            "icon": {
+              "uri": "tiktok-obj/6805474799129724943shopify.png",
+              "url_list": [
+                "https://p16-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast8",
+                "https://p19-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast8",
+                "https://p16-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.jpeg?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast8"
+              ],
+              "width": 720,
+              "height": 720,
+              "url_prefix": null
+            },
+            "extra": "{\"product_id\":1732111594778300792,\"title\":\"Solaray SleepMag — Magnesium Glycinate + Plant-Based Melatonin — Sleep Cycle Support\",\"cover\":\"tos-useast5-i-omjb5zjo8w-tx/394cde7a170b493a842c5926cfd4f2aa\",\"img\":[\"tos-useast5-i-omjb5zjo8w-tx/394cde7a170b493a842c5926cfd4f2aa\",\"tos-useast5-i-omjb5zjo8w-tx/32a1395d6c1c4ef5befb9efbd18ecd69\",\"tos-useast8-i-rt0ujvrtvp-tx2/329738b7a84c4338b7302660092bc846\",\"tos-useast8-i-rt0ujvrtvp-tx2/db59057a32f048e1a4209399511beec0\",\"tos-useast8-i-rt0ujvrtvp-tx2/512b5b76558a44e5bd4c56d58b384eb2\",\"tos-useast8-i-rt0ujvrtvp-tx2/03e843ce1f1142b1be01ef7917272a54\",\"tos-useast8-i-rt0ujvrtvp-tx2/eab866eec4414902bd5f53ad6f414868\",\"tos-useast5-i-omjb5zjo8w-tx/0470eaae45194c2ba639490cf5c31db7\",\"tos-useast8-i-rt0ujvrtvp-tx2/99504ef8198f4deeb64feba15bde6197\"],\"market_price\":0,\"currency\":\"USD\",\"detail_url\":\"https://oec-api.tiktokv.com/view/fe_tiktok_ecommerce_upgrade/index.html?enter_from=video\\u0026hide_nav_bar=1\\u0026view_background_color_auto_dark=1\\u0026should_full_screen=1\",\"product_status\":90,\"addition_id\":0,\"elastic_title\":\"Solaray SleepMag — Magnesium G\",\"elastic_img\":null,\"in_shop\":false,\"platform\":5,\"extra\":{\"ad_label_name\":\"#sponsored\",\"ad_label_position\":\"1\",\"mix_product_type\":\"1\"},\"cover_url\":\"https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/394cde7a170b493a842c5926cfd4f2aa~tplv-fhlh96nyum-resize-jpeg:800:800.jpeg?dr=12186\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=615b9c44\\u0026shcp=57d7afb6\\u0026idc=useast8\\u0026from=1633393732\",\"img_url\":[\"https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/394cde7a170b493a842c5926cfd4f2aa~tplv-fhlh96nyum-resize-jpeg:800:800.jpeg?dr=12186\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=615b9c44\\u0026shcp=57d7afb6\\u0026idc=useast8\\u0026from=1633393732\"],\"elastic_img_url\":null,\"final_url\":\"\",\"source\":\"TikTok Shop\",\"short_url\":\"\",\"seller_id\":7496020242935155064,\"need_preload\":false,\"load_method_type\":2,\"skus\":[{\"sku_id\":1732111595744039288,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732308880337441144,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732390153734492536,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"}],\"is_platform_product\":false,\"categories\":[{\"category_id\":700645,\"category_name\":\"Health\",\"level\":1,\"is_leaf\":false,\"parent_id\":0,\"name_key\":\"magellan_700645\"},{\"category_id\":700646,\"category_name\":\"Nutrition \\u0026 Wellness\",\"level\":2,\"is_leaf\":false,\"parent_id\":700645,\"name_key\":\"magellan_700646\"},{\"category_id\":700650,\"category_name\":\"Vitamins, Minerals \\u0026 Wellness Supplements\",\"level\":3,\"is_leaf\":true,\"parent_id\":700646,\"name_key\":\"magellan_700650\"}],\"anchor_prefix_info\":{\"anchor_prefix_text\":\"Shop\",\"anchor_prefix_type\":0,\"anchor_prefix_da_info\":\"{\\\"prefix_ec_anchor_info\\\":\\\"Shop\\\"}\"},\"price\":0,\"currency_format\":{\"currency_symbol\":\"$\",\"decimal_place\":2,\"decimal_symbol\":\".\",\"separator\":\",\",\"separator_index\":[3,6,9,12,15,18]},\"schema\":\"aweme://ec/pdp?biz_type=0\\u0026fullScreen=true\\u0026orderRequestParams=%7B%7D\\u0026requestParams=%7B%22product_id%22%3A%5B%221732111594778300792%22%5D%2C%22traffic_signature%22%3A%22%7B%5C%22scene%5C%22%3A%5C%22Default.video_pack%5C%22%7D%22%7D\\u0026visitReportParams=%7B%22chain_key%22%3A%22%7B%5C%22cck%5C%22%3A%5C%22ZvF392Jx0tjBmVN2KT3RDYhlrz7bW2Pm3MxbCJtqaQs1VfX4vUcm9T42aDMRYCPBMekDnzhPK%2FSVy83NDyqsSbMJLN%2BOXmxhowYMeA%3D%3D%5C%22%2C%5C%22mck%5C%22%3A%5C%22Vvm6hZ1d1qBSU0bcJ11%2FbDnAscMe1TbS2kJsvGwfFfOPvPrmK7NKgAwojWjJkqgZA295Pgx%2FZKcIcMntOtFigpxTkckkl39T5PXybA%3D%3D%5C%22%2C%5C%22v%5C%22%3A1%7D%22%2C%22material_id%22%3A%221732111594778300792%22%2C%22material_type%22%3A1%2C%22seller_id%22%3A%227496020242935155064%22%7D\",\"gyl_schema\":\"aweme://lynxview?use_spark=1\\u0026enable_lynx_builder_opt=1\\u0026opt_title=0\\u0026hide_loading=1\\u0026screen_orientation=auto\\u0026url=https%3A%2F%2Flf16-gecko-source.tiktokcdn.com%2Fobj%2Fbyte-gurd-source-sg%2Ftiktok%2Ffe%2Flive%2Ftiktok_ecom_rec_pages%2Fvideo_anchor_more_ymal%2Ftemplate.js\\u0026enter_from=homepage_hot\\u0026previous_page=video\\u0026traffic_source=2\\u0026traffic_source_list=%5B2%5D\\u0026context_video_id=7647257531982695711\\u0026author_id=7494280183543268644\\u0026context_product_info_list=%5B%7B%22chain_key%22%3A%22%7B%5C%22cck%5C%22%3A%5C%22ZvF392Jx0tjBmVN2KT3RDYhlrz7bW2Pm3MxbCJtqaQs1VfX4vUcm9T42aDMRYCPBMekDnzhPK%2FSVy83NDyqsSbMJLN%2BOXmxhowYMeA%3D%3D%5C%22%2C%5C%22mck%5C%22%3A%5C%22Vvm6hZ1d1qBSU0bcJ11%2FbDnAscMe1TbS2kJsvGwfFfOPvPrmK7NKgAwojWjJkqgZA295Pgx%2FZKcIcMntOtFigpxTkckkl39T5PXybA%3D%3D%5C%22%2C%5C%22v%5C%22%3A1%7D%22%2C%22id%22%3A%221732111594778300792%22%2C%22seller_id%22%3A%227496020242935155064%22%7D%5D\",\"source_from\":2,\"biz_type\":0,\"seo_url\":\"\",\"bcm_standard_track\":{\"track_param\":{\"bcm_multiverse_id\":\"2026060321480435560840200200000012885bf5df25e668\"},\"chain_param\":{\"bcm_multiverse_id\":\"2026060321480435560840200200000012885bf5df25e668\"}},\"client_payload_map\":\"{\\\"bcm_multiverse_id\\\":\\\"2026060321480435560840200200000012885bf5df25e668\\\"}\"}",
+            "actions": null,
+            "component_key": "anchor_shop",
+            "anchor_strong": null
+          }
+        ],
+        "icon": {
+          "height": 720,
+          "uri": "tiktok-obj/Product3x.png",
+          "url_list": [
+            "https://p16-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.image?biz_tag=anchor.complex_shop&dr=9580&idc=useast8&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474",
+            "https://p19-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.image?biz_tag=anchor.complex_shop&dr=9580&idc=useast8&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474",
+            "https://p16-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.jpeg?biz_tag=anchor.complex_shop&dr=9580&idc=useast8&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474"
+          ],
+          "url_prefix": null,
+          "width": 720
+        },
+        "show_in_search_result": true,
+        "thumbnail": {
+          "height": 720,
+          "uri": "",
+          "url_list": [],
+          "url_prefix": null,
+          "width": 720
+        },
+        "type": 35
+      }
+    ],
+    "anchors_extras": "{\"product_cnt\":1,\"is_ec_video\":1,\"seller_ids\":[7496020242935155064],\"ec_anchor_info\":{\"anchor_tag\":\"Shop\",\"da_anchor_tag\":\"Shop\",\"ads_anchor_tag\":\"Shop\",\"da_ads_anchor_tag\":\"Shop\",\"add_is_ad\":false,\"prefix_style\":0,\"da_info\":\"{\\\"anchor_show_type\\\":\\\"video_cart_tag\\\"}\"},\"bind_status_details\":\"0\",\"anchor_prefix\":{\"prefix_type\":0},\"anchor_icon\":{\"icon_type\":99,\"icon_urls\":[\"https://sf16.tiktokcdn-us.com/obj/eden-va2/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\",\"https://sf16.tiktokcdn-us.com/obj/eden-sg/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\",\"https://sf16-va.tiktokcdn-us.com/obj/eden-sg/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\"]},\"anchor_layout_priority\":{\"prefix\":1,\"suffix\":0}}",
+    "animated_image_info": {
+      "effect": 0,
+      "type": 0
+    },
+    "author": {
+      "accept_private_policy": false,
+      "account_labels": null,
+      "ad_cover_url": null,
+      "advance_feature_item_order": null,
+      "advanced_feature_info": null,
+      "authority_status": 0,
+      "avatar_168x168": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:168:168.webp?dr=9638&refresh_token=98c70ff5&x-expires=1780606800&x-signature=qzOXlqg%2FExziDOfqghqWWb4NFNo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:168:168.webp?dr=9638&refresh_token=2cc1e992&x-expires=1780606800&x-signature=JE2OSZJ%2Fy6jafFxAoNEA4d4xFa0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:168:168.jpeg?dr=9638&refresh_token=109b3fe6&x-expires=1780606800&x-signature=c6nzqJeXvY5kwTZZc4KA%2BTplO74%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_300x300": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:300:300.webp?dr=9638&refresh_token=23eb6d06&x-expires=1780606800&x-signature=QwvZjZWhUrByEYr048CaPPJNrsI%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:300:300.webp?dr=9638&refresh_token=62b49fd3&x-expires=1780606800&x-signature=k2I15mRtWVmXK0iVRgU26qmQ1ro%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:300:300.jpeg?dr=9638&refresh_token=0e09c7a6&x-expires=1780606800&x-signature=J8Hn5BVA14h6M4jbpHDkCMIbSCo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_larger": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=8580a43c&x-expires=1780606800&x-signature=A3El%2FdR8u6X3eohm9MJqmtEB8tI%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=72805403&x-expires=1780606800&x-signature=XtJw0Z0IvikbWAslJaejPzJnacY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=a0310130&x-expires=1780606800&x-signature=jDMOknvhDLgpfVQhgjU3%2BRBdyjs%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_medium": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=7aa1a158&x-expires=1780606800&x-signature=DXLzblz%2Bhr1%2F2YnjdbterBxssj0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=4f8c25ab&x-expires=1780606800&x-signature=rfDYwf08QjcY5GrSWr4%2BQrW22gg%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41d09c88&x-expires=1780606800&x-signature=3QSRTatAS8tZmVw1h8TWRcJIhg8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_thumb": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?biz_tag=musically_video.video_user_cover&dr=9640&idc=useast8&ps=13740610&refresh_token=63d3151a&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474&x-expires=1780606800&x-signature=KYSLY1QbFyI3VIC%2BuWaupd%2BaoQY%3D",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?biz_tag=musically_video.video_user_cover&dr=9640&idc=useast8&ps=13740610&refresh_token=de8cecac&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474&x-expires=1780606800&x-signature=Qqt2NmTslgcMS9K%2FHUEksZmZBng%3D",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.jpeg?biz_tag=musically_video.video_user_cover&dr=9640&idc=useast8&ps=13740610&refresh_token=b928b971&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474&x-expires=1780606800&x-signature=H8ntz3MVZQvCrYJqnnQomDlFtPU%3D"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+      "aweme_count": 0,
+      "bold_fields": null,
+      "can_message_follow_status_list": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "can_set_geofencing": null,
+      "cha_list": null,
+      "comment_filter_status": 1,
+      "comment_setting": 0,
+      "commerce_user_level": 0,
+      "cover_url": null,
+      "custom_verify": "",
+      "cv_level": "",
+      "download_prompt_ts": 0,
+      "enabled_filter_all_comments": false,
+      "enterprise_verify_reason": "",
+      "events": null,
+      "fake_data_info": {},
+      "fb_expire_time": 0,
+      "follow_status": 0,
+      "follower_count": 14873,
+      "follower_status": 0,
+      "followers_detail": null,
+      "following_count": 17,
+      "friends_status": 0,
+      "geofencing": null,
+      "hide_search": false,
+      "homepage_bottom_toast": null,
+      "ins_id": "",
+      "is_ad_fake": false,
+      "is_block": false,
+      "is_discipline_member": false,
+      "is_mute": 0,
+      "is_mute_lives": 0,
+      "is_mute_non_story_post": 0,
+      "is_mute_story": 0,
+      "is_star": false,
+      "item_list": null,
+      "live_agreement": 0,
+      "live_commerce": false,
+      "live_verify": 0,
+      "mention_status": 4,
+      "mutual_relation_avatars": null,
+      "name_field": "nickname",
+      "need_points": null,
+      "need_recommend": 0,
+      "nickname": "𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭",
+      "platform_sync_info": null,
+      "prevent_download": false,
+      "relative_users": null,
+      "reply_with_video_flag": 4,
+      "room_id": 0,
+      "search_highlight": null,
+      "search_user_desc": "chellered",
+      "search_user_name": "𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭",
+      "sec_uid": "MS4wLjABAAAAJXZhNiMvlJAf8Lze3BFxXsl9kGhqhaNh2qU2X4KXfAetfWjIOUCT3hnURYYNsJIm",
+      "secret": 0,
+      "shield_comment_notice": 0,
+      "shield_digg_notice": 0,
+      "shield_edit_field_info": null,
+      "shield_follow_notice": 0,
+      "short_id": "0",
+      "show_image_bubble": false,
+      "special_account": {
+        "special_account_list": null
+      },
+      "special_lock": 1,
+      "status": 1,
+      "stitch_setting": 1,
+      "story_status": 0,
+      "total_favorited": 0,
+      "type_label": null,
+      "uid": "7519313781592376350",
+      "unique_id": "chellered",
+      "user_canceled": false,
+      "user_mode": 1,
+      "user_now_pack_info": {},
+      "user_period": 0,
+      "user_profile_guide": null,
+      "user_rate": 1,
+      "user_spark_info": {},
+      "user_tags": null,
+      "verification_type": 0,
+      "verify_info": "",
+      "video_icon": {
+        "height": 720,
+        "uri": "",
+        "url_list": [],
+        "url_prefix": null,
+        "width": 720
+      },
+      "white_cover_url": null,
+      "with_commerce_entry": false,
+      "with_shop_entry": false
+    },
+    "author_user_id": 7519313781592376000,
+    "aweme_acl": {
+      "download_general": {
+        "code": 1,
+        "extra": "101",
+        "mute": false,
+        "show_type": 0,
+        "transcode": 1
+      },
+      "download_mask_panel": {
+        "code": 1,
+        "extra": "101",
+        "mute": false,
+        "show_type": 0,
+        "transcode": 1
+      },
+      "platform_list": null,
+      "press_action_list": null,
+      "share_action_list": [
+        {
+          "action_id": "create_sticker",
+          "code": 1,
+          "extra": "216",
+          "show_type": 1,
+          "toast_msg": "Create sticker isn’t available for this video"
+        },
+        {
+          "action_id": "share_to_story",
+          "code": 1,
+          "extra": "218",
+          "show_type": 0
+        }
+      ],
+      "share_general": {
+        "code": 1,
+        "extra": "101",
+        "mute": false,
+        "show_type": 1,
+        "toast_msg": "This action isn’t allowed for this post",
+        "transcode": 1
+      },
+      "share_list_status": 0
+    },
+    "aweme_id": "7647257531982695711",
+    "aweme_type": 0,
+    "banners": [
+      {
+        "key": {
+          "component_key": "bottom_banner_search_rs"
+        }
+      }
+    ],
+    "behind_the_song_music_ids": null,
+    "behind_the_song_video_music_ids": null,
+    "bodydance_score": 0,
+    "bottom_products": null,
+    "branded_content_accounts": null,
+    "c2pa_info": {
+      "aigc_src": "",
+      "c2pa_extra_data": "{\"aigc_percentage_type\":0}",
+      "dedup_err": "",
+      "dedup_src": "",
+      "first_aigc_src": "",
+      "first_src": "",
+      "is_capcut": false,
+      "is_tiktok": false,
+      "last_aigc_src": "",
+      "last_src": "",
+      "total_audio": 0,
+      "total_err": 0,
+      "total_img": 0,
+      "total_src": 0,
+      "total_vid": 0,
+      "upload_dur": 0
+    },
+    "cc_template_info": {
+      "author_name": "",
+      "clip_count": 0,
+      "desc": "",
+      "duration_milliseconds": 0,
+      "related_music_id": "",
+      "template_id": ""
+    },
+    "cha_list": [
+      {
+        "author": {
+          "account_labels": null,
+          "ad_cover_url": null,
+          "advance_feature_item_order": null,
+          "advanced_feature_info": null,
+          "bold_fields": null,
+          "can_message_follow_status_list": null,
+          "can_set_geofencing": null,
+          "cha_list": null,
+          "cover_url": null,
+          "events": null,
+          "followers_detail": null,
+          "geofencing": null,
+          "homepage_bottom_toast": null,
+          "item_list": null,
+          "mutual_relation_avatars": null,
+          "need_points": null,
+          "platform_sync_info": null,
+          "relative_users": null,
+          "search_highlight": null,
+          "shield_edit_field_info": null,
+          "type_label": null,
+          "user_profile_guide": null,
+          "user_tags": null,
+          "white_cover_url": null
+        },
+        "banner_list": null,
+        "cha_attrs": null,
+        "cha_name": "ad",
+        "cid": "20898",
+        "collect_stat": 0,
+        "connect_music": [],
+        "desc": "",
+        "extra_attr": {
+          "is_live": false
+        },
+        "hashtag_profile": "",
+        "is_challenge": 0,
+        "is_commerce": false,
+        "is_pgcshow": false,
+        "schema": "aweme://aweme/challenge/detail?cid=20898",
+        "search_highlight": null,
+        "share_info": {
+          "bool_persist": 0,
+          "now_invitation_card_image_urls": null,
+          "share_desc": "Check out #ad on TikTok!",
+          "share_desc_info": "Check out #ad on TikTok!",
+          "share_quote": "",
+          "share_signature_desc": "",
+          "share_signature_url": "",
+          "share_title": "It is a becoming a big trend on TikTok now! Click here: ad",
+          "share_title_myself": "",
+          "share_title_other": "",
+          "share_url": "https://www.tiktok.com/tag/ad?_r=1&name=ad&u_code=f0i2j43020kfbg&_d=f3m0ikk29ml46i&share_challenge_id=20898&sharer_language=en&source=h5_m"
+        },
+        "show_items": null,
+        "sub_type": 0,
+        "type": 2,
+        "use_count": 0,
+        "user_count": 0,
+        "view_count": 0
+      }
+    ],
+    "challenge_position": null,
+    "cmt_swt": false,
+    "collect_stat": 0,
+    "comment_at_tako_info": {
+      "show_tako_account": 0
+    },
+    "comment_config": {
+      "comment_panel_show_tab_config": {
+        "comment_tab_info_config": [
+          {
+            "priority": 100,
+            "tab_id": 2,
+            "tab_name": "like_list"
+          },
+          {
+            "priority": 101,
+            "tab_id": 3,
+            "tab_name": "view_list"
+          },
+          {
+            "priority": -100,
+            "tab_id": 4,
+            "tab_name": "story2viewer_list"
+          },
+          {
+            "priority": 102,
+            "tab_id": 5,
+            "tab_name": "video_auth_page"
+          },
+          {
+            "priority": 11,
+            "tab_id": 11,
+            "tab_name": "ec_reviews_tab"
+          }
+        ],
+        "max_tab_count": 3
+      },
+      "comment_top_bar_component": [
+        {
+          "action": {
+            "click_hot_area_type": 1,
+            "schema_type": 2
+          },
+          "biz_id": "35",
+          "biz_type": 7,
+          "extra": "",
+          "icon": {
+            "is_local": true,
+            "local_type": 0
+          },
+          "name": "ecom_cart",
+          "template_type": 1,
+          "title": {
+            "content": "Solaray SleepMag — Magnesium G"
+          },
+          "tracer_info": ""
+        },
+        {
+          "action": {
+            "click_hot_area_type": 2,
+            "schema": "//search"
+          },
+          "biz_id": "3992550950021609063",
+          "biz_type": 10,
+          "desc_prefix": {
+            "content": "Search:"
+          },
+          "desc_suffix": {
+            "content": "Magnesium Glycinate"
+          },
+          "extra": "",
+          "name": "search_keywords",
+          "tail_icon": {
+            "is_local": true,
+            "local_type": 1
+          },
+          "template_type": 2,
+          "tracer_info": ""
+        }
+      ],
+      "emoji_recommend_list": null,
+      "long_press_recommend_list": null,
+      "preload": {
+        "preds": "{\"item_post_comment\":0}"
+      },
+      "quick_comment": {
+        "enabled": true,
+        "rec_level": 0
+      },
+      "quick_comment_emoji_recommend_list": null,
+      "social_quick_comment": {
+        "enabled": false,
+        "rec_metrics": {
+          "non_social_enabled": "true",
+          "p_comment": "0",
+          "p_skip": "0",
+          "p_stay_time": "0"
+        }
+      },
+      "zero_comment_button_config": {
+        "background_url": {
+          "url_list": [
+            "https://sf16-muse-va.ibytedtos.com/obj/search-static-maliva/maliva/gn6gf8xt1757574524464"
+          ],
+          "url_prefix": null
+        },
+        "background_url_for_black": {
+          "url_list": [
+            "https://sf16-muse-va.ibytedtos.com/obj/search-static-maliva/maliva/x9tcc9941757574581693"
+          ],
+          "url_prefix": null
+        },
+        "image_type": 1,
+        "zero_comment_button_enable": true,
+        "zero_comment_button_main_text": "Start the conversation",
+        "zero_comment_button_text": "Comment"
+      }
+    },
+    "comment_topbar_info": null,
+    "commerce_config_data": null,
+    "commerce_info": {
+      "adv_promotable": false,
+      "auction_ad_invited": false,
+      "bc_label_test_text": "Creator earns commission",
+      "branded_content_type": 7,
+      "is_diversion_ad": 0,
+      "organic_log_extra": "{\"req_id\":\"20260603214803690E66F68A95DB102FFC\"}",
+      "with_comment_filter_words": false
+    },
+    "content_desc": "",
+    "content_desc_extra": [],
+    "content_level": 4,
+    "content_model": {
+      "custom_biz": {
+        "aweme_trace": "20260603214803690E66F68A95DB102FFC",
+        "high_quality_boost_info": {
+          "description": "",
+          "is_high_quality_post": false,
+          "link": ""
+        },
+        "high_quality_boost_info_v2": {}
+      },
+      "standard_biz": {
+        "ai_comment_photo": {
+          "enable_comment": true
+        },
+        "e_commerce": {
+          "ttec_content_tag": {
+            "recommendation_tag_consumer_str": "",
+            "recommendation_tag_creator_str": ""
+          }
+        },
+        "local_alliance_info": {
+          "alliance_item_label_text": "",
+          "alliance_item_label_type": 0
+        },
+        "tts_voice_info": {
+          "tts_voice_attr": "[]",
+          "tts_voice_reuse_params": "[{\"start_time\":0,\"end_time\":-1,\"transform_x\":-0.3984000086784363,\"transform_y\":0.7714000046253204,\"scale\":0.6862,\"rotation\":0,\"layer\":0,\"text_str\":\"￼ Solaray SleepMag — Magnesium Glycinate + Plant-Based Melatonin — Sleep Cycle Support\",\"bg_mode\":3,\"color\":-3592449,\"align\":0,\"font_resource_id\":\"7272277704764822018\",\"text_style\":0,\"border_color\":\"0x000000\",\"voice_resource_id\":\"\",\"speaker_id\":\"\",\"is_voice_clone\":false,\"start_x\":0.5867,\"start_y\":0.1466,\"stream_speaker_id\":\"\"}]"
+        },
+        "vc_filter_info": {
+          "vc_filter_attr": "[]"
+        }
+      }
+    },
+    "content_original_type": 1,
+    "content_size_type": 1,
+    "content_type": "video",
+    "cover_labels": null,
+    "create_time": 1780515917,
+    "creation_info": {
+      "creation_used_functions": [
+        "high_quality_upload",
+        "filter",
+        "select_music",
+        "text"
+      ]
+    },
+    "creator_ai_comment": {
+      "eligible_video": false,
+      "has_ai_topic": false,
+      "not_eligible_reason": 213
+    },
+    "desc": "Solaray SleepMag — Magnesium Glycinate + Plant-Based Melatonin — Sleep Cycle Support ##ad##sponsored",
+    "desc_language": "en",
+    "disable_search_trending_bar": false,
+    "distance": "",
+    "distribute_type": 1,
+    "ecosystem_perception_enhancement": null,
+    "follow_up_item_id_groups": "",
+    "follow_up_publish_from_id": -1,
+    "geofencing": null,
+    "geofencing_regions": null,
+    "green_screen_materials": null,
+    "group_id": "7647257531982695711",
+    "group_id_list": {
+      "GroupdIdList0": null,
+      "GroupdIdList1": [
+        7647257531982695000
+      ]
+    },
+    "has_danmaku": false,
+    "has_ever_advertised": false,
+    "has_promote_entry": 1,
+    "has_vs_entry": false,
+    "have_dashboard": false,
+    "hybrid_label": null,
+    "image_infos": null,
+    "interact_permission": {
+      "allow_adding_as_post": {
+        "status": 0
+      },
+      "allow_adding_to_story": 1,
+      "allow_create_sticker": {
+        "status": 2
+      },
+      "allow_story_switch_to_post": {
+        "status": 1
+      },
+      "duet": 0,
+      "duet_privacy_setting": 0,
+      "stitch": 0,
+      "stitch_privacy_setting": 0,
+      "upvote": 0
+    },
+    "interaction_stickers": [
+      {
+        "attr": "",
+        "index": 0,
+        "is_non_global": false,
+        "is_non_global_v2": false,
+        "material_index": 0,
+        "text_info": "￼ Solaray SleepMag — Magnesium Glycinate + Plant-Based Melatonin — Sleep Cycle Support",
+        "text_sticker_info": {
+          "alignment": 0,
+          "bg_color": "#80C92EFF",
+          "source_height": 0.19796511627906976,
+          "source_width": 0.8271317829457365,
+          "text_color": "#FFFFFFFF",
+          "text_language": "en",
+          "text_size": 28
+        },
+        "track_info": "[{\"x\":0.3008,\"end_time\":42493.332,\"y\":0.1143,\"h\":0.1466,\"start_time\":0,\"isRatioCoord\":true,\"r\":0,\"w\":0.5867,\"s\":0.6862}]",
+        "type": 18
+      }
+    ],
+    "is_ads": false,
+    "is_description_translatable": true,
+    "is_hash_tag": 1,
+    "is_nff_or_nr": false,
+    "is_on_this_day": 0,
+    "is_paid_content": false,
+    "is_pgcshow": false,
+    "is_preview": 0,
+    "is_relieve": false,
+    "is_text_sticker_translatable": true,
+    "is_title_translatable": false,
+    "is_top": 0,
+    "is_vr": false,
+    "item_allow_ai_remix": 1,
+    "item_comment_settings": 0,
+    "item_duet": 1,
+    "item_react": 1,
+    "item_stitch": 1,
+    "label_top": {
+      "height": 720,
+      "uri": "tiktok-obj/1598708589477025.PNG",
+      "url_list": [
+        "https://p16-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+        "https://p19-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+        "https://p16-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.jpeg?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+      ],
+      "url_prefix": null,
+      "width": 720
+    },
+    "label_top_text": null,
+    "long_video": null,
+    "main_arch_common": "",
+    "mask_infos": [],
+    "meme_reg_info": {},
+    "misc_info": "{}",
+    "muf_comment_info_v2": null,
+    "music": {
+      "album": "",
+      "allow_offline_music_to_detail_page": false,
+      "artists": [],
+      "audition_duration": 42,
+      "author": "𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭",
+      "author_deleted": false,
+      "author_position": null,
+      "avatar_medium": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=7aa1a158&x-expires=1780606800&x-signature=DXLzblz%2Bhr1%2F2YnjdbterBxssj0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=4f8c25ab&x-expires=1780606800&x-signature=rfDYwf08QjcY5GrSWr4%2BQrW22gg%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41d09c88&x-expires=1780606800&x-signature=3QSRTatAS8tZmVw1h8TWRcJIhg8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_thumb": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=de8cecac&x-expires=1780606800&x-signature=Qqt2NmTslgcMS9K%2FHUEksZmZBng%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=63d3151a&x-expires=1780606800&x-signature=KYSLY1QbFyI3VIC%2BuWaupd%2BaoQY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=6ac3cc03&x-expires=1780606800&x-signature=2PktsAPaZmf96tngTnePH5hUBF0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "binded_challenge_id": 0,
+      "can_be_stitched": true,
+      "can_not_reuse": false,
+      "collect_stat": 0,
+      "commercial_right_type": 2,
+      "cover_large": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=72805403&x-expires=1780606800&x-signature=XtJw0Z0IvikbWAslJaejPzJnacY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=8580a43c&x-expires=1780606800&x-signature=A3El%2FdR8u6X3eohm9MJqmtEB8tI%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=db45e745&x-expires=1780606800&x-signature=8y6yL9mtj8yKEoMP%2ByrFdPMMPRU%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_medium": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=7aa1a158&x-expires=1780606800&x-signature=DXLzblz%2Bhr1%2F2YnjdbterBxssj0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=4f8c25ab&x-expires=1780606800&x-signature=rfDYwf08QjcY5GrSWr4%2BQrW22gg%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=41d09c88&x-expires=1780606800&x-signature=3QSRTatAS8tZmVw1h8TWRcJIhg8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_thumb": {
+        "height": 720,
+        "uri": "tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=de8cecac&x-expires=1780606800&x-signature=Qqt2NmTslgcMS9K%2FHUEksZmZBng%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=63d3151a&x-expires=1780606800&x-signature=KYSLY1QbFyI3VIC%2BuWaupd%2BaoQY%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-avt-0068-tx2/3246c3a152895e6674f97e9f2da34599~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=6ac3cc03&x-expires=1780606800&x-signature=2PktsAPaZmf96tngTnePH5hUBF0%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "create_time": 1780515921,
+      "dmv_auto_show": false,
+      "duration": 42,
+      "duration_high_precision": {
+        "audition_duration_precision": 42.448936,
+        "duration_precision": 42.448936,
+        "shoot_duration_precision": 42.448936,
+        "video_duration_precision": 42.448936
+      },
+      "external_song_info": [],
+      "extra": "{\"aed_music_dur\":2,\"amplitude_peak\":0,\"beats\":{},\"can_read\":true,\"can_reuse\":true,\"erase_type\":0,\"erase_uid\":0,\"extract_item_id\":7647257531982695711,\"from_user_id\":7577813403083998221,\"full_song_beat_info\":{},\"full_song_beats\":{},\"has_edited\":0,\"is_batch_take_down_music\":false,\"is_ugc_mapping\":false,\"is_used\":0,\"loudness_lufs\":0,\"music_vid\":\"v15942gf0000d8g88k7og65rhir5gb2g\",\"owner_id\":7519313781592376350,\"resource_status\":0,\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0}",
+      "has_commerce_right": true,
+      "has_commerce_right_strict": true,
+      "has_human_voice": true,
+      "id": 7647257530952273000,
+      "id_str": "7647257530952272670",
+      "is_audio_url_with_cookie": false,
+      "is_author_artist": false,
+      "is_commerce_music": true,
+      "is_commerce_music_strict": true,
+      "is_matched_metadata": false,
+      "is_original": false,
+      "is_original_sound": true,
+      "is_pgc": false,
+      "is_play_music": false,
+      "is_shooting_allow": true,
+      "log_extra": "{\"meta_song_matched_type\":\"not_found\",\"ttm_matched_type\":\"\",\"ttm_track_id\":\"\",\"matched_meta_song_id\":\"\",\"vid\":\"\",\"owner_id\":\"\"}",
+      "lyric_short_position": null,
+      "meme_song_info": {},
+      "mid": "7647257530952272670",
+      "multi_bit_rate_play_info": null,
+      "music_group_use_count": 0,
+      "music_ugid_use_count": 0,
+      "mute_share": false,
+      "mute_type": 0,
+      "offline_desc": "",
+      "owner_handle": "chellered",
+      "owner_id": "7519313781592376350",
+      "owner_nickname": "𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭",
+      "play_url": {
+        "height": 720,
+        "uri": "https://sf16.tiktokcdn-us.com/obj/ies-music-tx2/7647257632662833950.mp3",
+        "url_list": [
+          "https://sf16.tiktokcdn-us.com/obj/ies-music-tx2/7647257632662833950.mp3"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "position": null,
+      "prevent_download": false,
+      "preview_end_time": 0,
+      "preview_start_time": 0,
+      "recommend_status": 100,
+      "search_highlight": null,
+      "sec_uid": "MS4wLjABAAAAJXZhNiMvlJAf8Lze3BFxXsl9kGhqhaNh2qU2X4KXfAetfWjIOUCT3hnURYYNsJIm",
+      "shoot_duration": 42,
+      "source_platform": 72,
+      "status": 1,
+      "tag_list": null,
+      "tag_list_v2": null,
+      "title": "original sound - chellered",
+      "tt_to_dsp_song_infos": null,
+      "uncert_artists": null,
+      "user_count": 1,
+      "video_duration": 42
+    },
+    "music_begin_time_in_ms": 0,
+    "music_end_time_in_ms": 42393,
+    "music_selected_from": "original",
+    "music_title_style": 1,
+    "music_volume": "0.000000",
+    "need_trim_step": false,
+    "need_vs_entry": false,
+    "nickname_position": null,
+    "no_selected_music": false,
+    "operator_boost_info": null,
+    "origin_comment_ids": null,
+    "origin_volume": "50.000000",
+    "original_client_text": {
+      "markup_text": "Solaray SleepMag — Magnesium Glycinate + Plant-Based Melatonin — Sleep Cycle Support #<h id=\"106\">#ad</h>#<h id=\"113\">#sponsored</h>",
+      "text_extra": [
+        {
+          "hashtag_id": "20898",
+          "hashtag_name": "ad",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "106",
+          "type": 1,
+          "user_id": ""
+        },
+        {
+          "hashtag_id": "313853",
+          "hashtag_name": "sponsored",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "113",
+          "type": 1,
+          "user_id": ""
+        }
+      ]
+    },
+    "paid_content_info": {
+      "paid_collection_id": 0
+    },
+    "picked_users": [],
+    "playlist_blocked": false,
+    "poi_re_tag_signal": 0,
+    "position": null,
+    "prevent_download": false,
+    "products_info": null,
+    "promote": {
+      "extra": "{\"is_self_post\":false,\"page_source\":\"search\",\"share_panel_icon_text_key\":\"\",\"store_country_code\":\"US\",\"traffic_level\":0}",
+      "is_show_video_view": false,
+      "promote_traffic_tag": {
+        "need_track": false,
+        "traffic_level": 0,
+        "version": "2025v1"
+      },
+      "video_view_count": 0,
+      "video_view_schema": ""
+    },
+    "promote_capcut_toggle": 0,
+    "promote_icon_text": "Promote",
+    "promote_toast": "",
+    "promote_toast_key": "",
+    "question_list": null,
+    "quick_reply_emojis": [
+      "😍",
+      "😂",
+      "😳"
+    ],
+    "rate": 12,
+    "reference_tts_voice_ids": null,
+    "reference_voice_filter_ids": null,
+    "region": "US",
+    "retry_type": 0,
+    "right_products": null,
+    "risk_infos": {
+      "content": "",
+      "risk_sink": false,
+      "type": 0,
+      "vote": false,
+      "warn": false
+    },
+    "search_desc": "...Magnesium Glycinate + Plant-Based Melatonin — Sleep Cycle Support ##ad##sponsored",
+    "search_highlight": [
+      {
+        "field": "search_desc",
+        "positions": [
+          {
+            "begin": 3,
+            "end": 22
+          }
+        ]
+      }
+    ],
+    "share_info": {
+      "bool_persist": 0,
+      "now_invitation_card_image_urls": null,
+      "share_desc": "Check out 𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭's video! #TikTok",
+      "share_desc_info": "TikTok: Make Every Second CountCheck out 𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭’s video! #TikTok > ",
+      "share_link_desc": "",
+      "share_quote": "",
+      "share_signature_desc": "",
+      "share_signature_url": "",
+      "share_title": "Check out 𝓒𝓱𝓮𝓵𝓵𝓮 𝓡𝓮𝓭’s video! #TikTok > ",
+      "share_title_myself": "",
+      "share_title_other": "",
+      "share_url": "https://www.tiktok.com/@chellered/video/7647257531982695711?_r=1&u_code=f0i2j43020kfbg&preview_pb=0&sharer_language=en&_d=f3m0ikk29ml46i&ec_shared_reflux_dynamic_params=%7B%22placeholder_material_id%22%3A%227647257531982695711%22%2C%22placeholder_origin_cover%22%3A%22https%253A%252F%252Fp19-common-sign.tiktokcdn-us.com%252Ftos-useast8-p-0068-tx2%252Fo82BReA0IEXFAwgEIhqEgDFBIIWbVmlfAAzFUR~tplv-tiktok-shrink%253A640%253A640.webp%253Fdr%253D9632%2526refresh_token%253D7c6f453f%2526x-expires%253D1812056400%2526x-signature%253D1pRAAu5wQnApbGNPnyfpsHMzUzM%25253D%2526t%253D4d5b0474%2526ps%253D13740610%2526shp%253Dd05b14bd%2526shcp%253D34ff8df6%2526idc%253Duseast8%2526s%253DSEARCH%22%2C%22placeholder_product_id%22%3A%221732111594778300792%22%2C%22placeholder_video_id%22%3A%227647257531982695711%22%7D&ec_shared_reflux_scene=shop_tab_feed&share_item_id=7647257531982695711&source=h5_m",
+      "whatsapp_desc": "Download TikTok and watch more fun videos:"
+    },
+    "share_url": "https://www.tiktok.com/@chellered/video/7647257531982695711?_r=1&u_code=f0i2j43020kfbg&preview_pb=0&sharer_language=en&_d=f3m0ikk29ml46i&ec_shared_reflux_dynamic_params=%7B%22placeholder_material_id%22%3A%227647257531982695711%22%2C%22placeholder_origin_cover%22%3A%22https%253A%252F%252Fp19-common-sign.tiktokcdn-us.com%252Ftos-useast8-p-0068-tx2%252Fo82BReA0IEXFAwgEIhqEgDFBIIWbVmlfAAzFUR~tplv-tiktok-shrink%253A640%253A640.webp%253Fdr%253D9632%2526refresh_token%253D7c6f453f%2526x-expires%253D1812056400%2526x-signature%253D1pRAAu5wQnApbGNPnyfpsHMzUzM%25253D%2526t%253D4d5b0474%2526ps%253D13740610%2526shp%253Dd05b14bd%2526shcp%253D34ff8df6%2526idc%253Duseast8%2526s%253DSEARCH%22%2C%22placeholder_product_id%22%3A%221732111594778300792%22%2C%22placeholder_video_id%22%3A%227647257531982695711%22%7D&ec_shared_reflux_scene=shop_tab_feed&share_item_id=7647257531982695711&source=h5_m",
+    "shoot_tab_name": "photo",
+    "smart_search_info": {
+      "ai_overview_intent_type": 0,
+      "ask_tako_intent_type": 0,
+      "find_similar_intent_type": 0,
+      "related_videos_intent_type": 0,
+      "title_smart_search_panel_type": 0
+    },
+    "social_interaction_blob": {
+      "auxiliary_model_content": "ChIKBPCfmI0KBPCfmIIKBPCfmLMaBAoAEgA="
+    },
+    "solaria_profile": {
+      "profile": "{\"PACK_VOD:vod_diversity_tier3\":\"10096\",\"play_time_prob_dist\":\"[800,0.564,4221.3706]\"}"
+    },
+    "sort_label": "",
+    "standard_component_info": {
+      "banner_enabled": true
+    },
+    "statistics": {
+      "aweme_id": "7647257531982695711",
+      "collect_count": 0,
+      "comment_count": 0,
+      "digg_count": 1,
+      "download_count": 0,
+      "forward_count": 0,
+      "lose_comment_count": 0,
+      "lose_count": 0,
+      "play_count": 5,
+      "repost_count": 0,
+      "share_count": 0,
+      "whatsapp_share_count": 0
+    },
+    "status": {
+      "allow_comment": true,
+      "allow_share": true,
+      "aweme_id": "7647257531982695711",
+      "download_status": 0,
+      "in_reviewing": false,
+      "is_delete": false,
+      "is_prohibited": false,
+      "private_status": 0,
+      "review_result": {
+        "review_status": 0
+      },
+      "reviewed": 1,
+      "self_see": false
+    },
+    "suggest_words": {
+      "feed_query_enable_videosug": false,
+      "suggest_words": [
+        {
+          "hint_text": "Search · ",
+          "qrec_virtual_enable": "",
+          "scene": "feed_bar",
+          "words": [
+            {
+              "penetrate_info": "{\"is_time_sensitive\":\"0\",\"word_type_list\":\"\",\"generate_time\":\"1696844457\",\"ecom_trigger_info\":\"\",\"is_ramandan_promotion\":\"\",\"direct_to_tako\":\"\",\"words_type_to_dmp_list\":\"\",\"ecom_intent\":\"2\",\"poi_card_id_list\":\"\",\"video_id\":\"\",\"lvl3_cate_list\":\"\",\"words_type_to_voucher_ids\":\"\",\"hot_level\":\"0\",\"ecom_trigger_info_map\":\"\",\"sug_user_id\":\"\",\"predict_ctr_score\":0.004905405705722035,\"lvl1_category_id\":\"\",\"visualize_sug_product_id\":\"\",\"word_type_version_map\":\"\",\"recall_reason\":\"sar_viking_two_tower_recall\"}",
+              "rich_sug_info": {
+                "sug_icon_type": "",
+                "sug_icon_uri": "",
+                "sug_reason": "",
+                "sug_reason_type": ""
+              },
+              "word": "Magnesium Glycinate",
+              "word_id": "3992550950021609063",
+              "word_record": {
+                "is_personalized": true,
+                "qrec_json_info": "{\"is_four_vertical\":0}",
+                "words_label": "",
+                "words_lang": "en"
+              }
+            }
+          ]
+        },
+        {
+          "hint_text": "Search:",
+          "qrec_virtual_enable": "",
+          "scene": "comment_top",
+          "words": [
+            {
+              "penetrate_info": "{\"lvl3_cate_list\":\"\",\"recall_reason\":\"sar_viking_two_tower_recall\",\"word_type_version_map\":\"\",\"is_ramandan_promotion\":\"\",\"direct_to_tako\":\"\",\"sug_user_id\":\"\",\"ecom_trigger_info\":\"\",\"words_type_to_dmp_list\":\"\",\"is_time_sensitive\":\"0\",\"word_type_list\":\"\",\"poi_card_id_list\":\"\",\"video_id\":\"\",\"visualize_sug_product_id\":\"\",\"ecom_intent\":\"2\",\"lvl1_category_id\":\"\",\"hot_level\":\"0\",\"words_type_to_voucher_ids\":\"\",\"generate_time\":\"1696844457\",\"ecom_trigger_info_map\":\"\",\"predict_ctr_score\":0.002434382008505326}",
+              "rich_sug_info": {
+                "sug_icon_type": "",
+                "sug_icon_uri": "",
+                "sug_reason": "",
+                "sug_reason_type": ""
+              },
+              "word": "Magnesium Glycinate",
+              "word_id": "3992550950021609063",
+              "word_record": {
+                "is_personalized": true,
+                "qrec_json_info": "{\"is_four_vertical\":0}",
+                "words_label": "",
+                "words_lang": "en"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "support_danmaku": false,
+    "survey_info": null,
+    "tako_bubble_info": {
+      "tako_bubble_enable": false
+    },
+    "text_extra": [
+      {
+        "end": 89,
+        "hashtag_id": "20898",
+        "hashtag_name": "ad",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 86,
+        "tag_id": "106",
+        "type": 1,
+        "user_id": ""
+      },
+      {
+        "end": 100,
+        "hashtag_id": "313853",
+        "hashtag_name": "sponsored",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 90,
+        "tag_id": "113",
+        "type": 1,
+        "user_id": ""
+      }
+    ],
+    "text_sticker_major_lang": "en",
+    "title_language": "un",
+    "tns_ue_feed_info": {
+      "footnote": {
+        "can_add_footnote": 0,
+        "pending_count": 0
+      }
+    },
+    "ttec_suggest_words": {
+      "ttec_suggest_words": null
+    },
+    "tts_voice_ids": null,
+    "ttt_product_recall_type": -1,
+    "uniqid_position": null,
+    "used_full_song": false,
+    "user_digged": 0,
+    "video": {
+      "CoverTsp": 1,
+      "ai_dynamic_cover": {
+        "uri": "tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.image?dr=8606&refresh_token=826e70cf&x-expires=1780606800&x-signature=5F5ckKRFETGjCAp2dEjvsfj7n7M%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.image?dr=8606&refresh_token=0414d1df&x-expires=1780606800&x-signature=iBfX%2BWm56Wev%2BKcB1S9C1SGyo6o%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=f51c4cd0&x-expires=1780606800&x-signature=I51Nf3%2FdW%2ByVsI9PyHwYcZoOm4c%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null
+      },
+      "ai_dynamic_cover_bak": {
+        "uri": "tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.image?dr=8606&refresh_token=826e70cf&x-expires=1780606800&x-signature=5F5ckKRFETGjCAp2dEjvsfj7n7M%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.image?dr=8606&refresh_token=0414d1df&x-expires=1780606800&x-signature=iBfX%2BWm56Wev%2BKcB1S9C1SGyo6o%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=f51c4cd0&x-expires=1780606800&x-signature=I51Nf3%2FdW%2ByVsI9PyHwYcZoOm4c%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null
+      },
+      "animated_cover": {
+        "uri": "tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.image?dr=8606&refresh_token=826e70cf&x-expires=1780606800&x-signature=5F5ckKRFETGjCAp2dEjvsfj7n7M%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.image?dr=8606&refresh_token=0414d1df&x-expires=1780606800&x-signature=iBfX%2BWm56Wev%2BKcB1S9C1SGyo6o%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oQIDqIAexFBIEB0zzARE1m0AEYVFgX1IbAfFRh~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=f51c4cd0&x-expires=1780606800&x-signature=I51Nf3%2FdW%2ByVsI9PyHwYcZoOm4c%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null
+      },
+      "big_thumbs": [],
+      "bit_rate": [
+        {
+          "HDR_bit": "",
+          "HDR_type": "",
+          "bit_rate": 1452216,
+          "dub_infos": null,
+          "fid_profile_labels": "",
+          "fps": 30,
+          "gear_name": "normal_720_0",
+          "is_bytevc1": 0,
+          "play_addr": {
+            "data_size": 7702920,
+            "file_cs": "c:0-35168-5b33",
+            "file_hash": "5292d803eca267e4ae4454daeadcbb8b",
+            "height": 1280,
+            "uri": "v15044gf0000d8g88gfog65upmomcnq0",
+            "url_key": "v15044gf0000d8g88gfog65upmomcnq0_h264_720p_1452216",
+            "url_list": [
+              "https://v16m.tiktokcdn-us.com/7eba90d6ba48aac20291b6e9fb0da61e/6a20f59e/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oYgmXHYEREzAIVRfeIIQbFDqWA0FEEBIBATRhI/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1418&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=NDNpZjU8PDk8ZGQ2OWdlZUBpM3FwcHg5cmo7OzMzaTczNEAxNDNiXzA1Xi8xMS0uNWMyYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://v19.tiktokcdn-us.com/5c54f90895974c8be51f21ca8329ff2e/6a20f59e/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oYgmXHYEREzAIVRfeIIQbFDqWA0FEEBIBATRhI/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1418&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=NDNpZjU8PDk8ZGQ2OWdlZUBpM3FwcHg5cmo7OzMzaTczNEAxNDNiXzA1Xi8xMS0uNWMyYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=5bfb8d16034a4a29a68939b2ec6f7041&is_play_url=1&item_id=7647257531982695711&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmNkZmY0YmFhYzE1MjYyOGJlNzcwZWY3Nzc4YzE3ZDk2&source=SEARCH&video_id=v15044gf0000d8g88gfog65upmomcnq0"
+            ],
+            "url_prefix": null,
+            "width": 720
+          },
+          "quality_type": 10,
+          "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 167948}, {\\\"time\\\": 2, \\\"offset\\\": 325090}, {\\\"time\\\": 3, \\\"offset\\\": 516546}, {\\\"time\\\": 4, \\\"offset\\\": 769660}, {\\\"time\\\": 5, \\\"offset\\\": 970808}, {\\\"time\\\": 10, \\\"offset\\\": 1927639}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 86.757, \\\"v960\\\": 89.851, \\\"v864\\\": 91.093, \\\"v720\\\": 93.893}, \\\"ori\\\": {\\\"v1080\\\": 86.757, \\\"v960\\\": 89.851, \\\"v864\\\": 91.093, \\\"v720\\\": 93.893}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"65b88c41c0963253ad31b6f68981a242\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":64282}"
+        },
+        {
+          "HDR_bit": "",
+          "HDR_type": "",
+          "bit_rate": 581217,
+          "dub_infos": null,
+          "fid_profile_labels": "",
+          "fps": 30,
+          "gear_name": "lowest_540_0",
+          "is_bytevc1": 0,
+          "play_addr": {
+            "data_size": 3082921,
+            "file_cs": "c:0-35065-7e16",
+            "file_hash": "d01d4d3da877babbd9a282e5bd667bc8",
+            "height": 1024,
+            "uri": "v15044gf0000d8g88gfog65upmomcnq0",
+            "url_key": "v15044gf0000d8g88gfog65upmomcnq0_h264_540p_581217",
+            "url_list": [
+              "https://v16m.tiktokcdn-us.com/a16dc06210ae4429c6179aeab5191d57/6a20f59e/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oYRIHEBFAe8EXQHq0IVFERmIIBbfCCUg9ADhEz/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=567&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=PDxpNDc0NzU7OTgzaDpmOUBpM3FwcHg5cmo7OzMzaTczNEBhLWNgMy4zNmIxNjIvMy0zYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://v19.tiktokcdn-us.com/6ebee25f156457ecd6a12d93a448d591/6a20f59e/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oYRIHEBFAe8EXQHq0IVFERmIIBbfCCUg9ADhEz/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=567&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=PDxpNDc0NzU7OTgzaDpmOUBpM3FwcHg5cmo7OzMzaTczNEBhLWNgMy4zNmIxNjIvMy0zYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=660c672e509546e892641164c1ff09d9&is_play_url=1&item_id=7647257531982695711&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjg3Yzc5NzUwNjk5YzYxMzU5YjFhZjlkMDNjMGE2MjI2&source=SEARCH&video_id=v15044gf0000d8g88gfog65upmomcnq0"
+            ],
+            "url_prefix": null,
+            "width": 576
+          },
+          "quality_type": 25,
+          "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 97522}, {\\\"time\\\": 2, \\\"offset\\\": 159512}, {\\\"time\\\": 3, \\\"offset\\\": 241137}, {\\\"time\\\": 4, \\\"offset\\\": 340142}, {\\\"time\\\": 5, \\\"offset\\\": 421734}, {\\\"time\\\": 10, \\\"offset\\\": 800790}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 74.16, \\\"v960\\\": 78.865, \\\"v864\\\": 81.583, \\\"v720\\\": 83.678}, \\\"ori\\\": {\\\"v1080\\\": 63.972, \\\"v960\\\": 67.596, \\\"v864\\\": 69.965, \\\"v720\\\": 75.511}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32174}"
+        }
+      ],
+      "bit_rate_audio": [],
+      "cdn_url_expired": 0,
+      "cla_info": {
+        "caption_infos": [
+          {
+            "caption_format": "webvtt",
+            "caption_length": 554,
+            "cla_subtitle_id": 7647257870966263000,
+            "complaint_id": 7647257870966263000,
+            "expire": 1783115326,
+            "is_auto_generated": true,
+            "is_original_caption": true,
+            "lang": "eng-US",
+            "language_code": "en",
+            "language_id": 2,
+            "source_tag": "vv_counter,",
+            "sub_id": -163011835,
+            "sub_version": "1",
+            "subtitle_type": 1,
+            "translation_type": 0,
+            "translator_id": 0,
+            "url": "https://v16-cla.tiktokcdn-us.com/773a311ac084dae76635578945935064/6a482e3e/video/tos/useast8/tos-useast8-v-0068-tx2/c983665fe62744d18bd119e7ed58da64/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=9815&ft=ge.El8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=M3FwcHg5cmo7OzMzaTczNEBpM3FwcHg5cmo7OzMzaTczNEBuYGxtMmRjNWRhLS1kMTJzYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00048000",
+            "url_list": [
+              "https://v16-cla.tiktokcdn-us.com/773a311ac084dae76635578945935064/6a482e3e/video/tos/useast8/tos-useast8-v-0068-tx2/c983665fe62744d18bd119e7ed58da64/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=9815&ft=ge.El8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=M3FwcHg5cmo7OzMzaTczNEBpM3FwcHg5cmo7OzMzaTczNEBuYGxtMmRjNWRhLS1kMTJzYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00048000",
+              "https://v19-cla.tiktokcdn-us.com/7bd6ee5479539b92f20eb2663c45812d/6a482e3e/video/tos/useast8/tos-useast8-v-0068-tx2/c983665fe62744d18bd119e7ed58da64/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=9815&ft=ge.El8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=M3FwcHg5cmo7OzMzaTczNEBpM3FwcHg5cmo7OzMzaTczNEBuYGxtMmRjNWRhLS1kMTJzYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00048000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&format=webvtt&is_play_url=1&language=eng-US&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjJjZWIwMjZiZDU3MjM3OWRlNTkyMzg4Nzk4NGVlNDU4&source=SmartPlayerSubtitleRedirect&version=1%3Abig_caption&video_id=v15044gf0000d8g88gfog65upmomcnq0"
+            ],
+            "variant": "big_caption"
+          }
+        ],
+        "captions_type": 1,
+        "creator_edited_caption_id": 0,
+        "enable_auto_caption": 0,
+        "has_original_audio": 1,
+        "hide_original_caption": false,
+        "is_author_dubbing_qualified": false,
+        "no_caption_reason": 0,
+        "no_caption_reason_v2": 0,
+        "original_language_info": {
+          "can_translate_realtime": false,
+          "can_translate_realtime_skip_translation_lang_check": false,
+          "first_subtitle_time": 1140,
+          "is_burnin_caption": false,
+          "lang": "eng-US",
+          "language_code": "en",
+          "language_id": 2,
+          "original_caption_type": 1
+        },
+        "vertical_positions": null
+      },
+      "cover": {
+        "data_size": 0,
+        "height": 720,
+        "uri": "tos-useast8-p-0068-tx2/o4fBDXF0Iqb7IAEEhFmFzE5DBDK0IIRgReVACE",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4fBDXF0Iqb7IAEEhFmFzE5DBDK0IIRgReVACE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=6a730bd9&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1780542000&x-signature=jMkvEWgqbKTYQ6tJvAllMJ0WyW8%3D",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4fBDXF0Iqb7IAEEhFmFzE5DBDK0IIRgReVACE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=ed9fc6de&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1780542000&x-signature=5rL9a2Ach0CK%2FRVxNGkoBD%2BVkMs%3D"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_is_custom": true,
+      "did_profile_labels": "",
+      "duration": 42434,
+      "dynamic_cover": {
+        "data_size": 0,
+        "height": 720,
+        "uri": "tos-useast8-p-0068-tx2/ooXgBzREEbRFBIGICBFqAhoDA0VuREFFfIIEme",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooXgBzREEbRFBIGICBFqAhoDA0VuREFFfIIEme~tplv-tiktokx-origin.image?dr=8606&refresh_token=36bd1f49&x-expires=1780606800&x-signature=Q4%2FyBY%2FwyOGkt1xcnexMD1Haj%2BA%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooXgBzREEbRFBIGICBFqAhoDA0VuREFFfIIEme~tplv-tiktokx-origin.image?dr=8606&refresh_token=fd815299&x-expires=1780606800&x-signature=u3yfWZ9JC4mRH95X6WMa0WVL%2Biw%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/ooXgBzREEbRFBIGICBFqAhoDA0VuREFFfIIEme~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=125c8e29&x-expires=1780606800&x-signature=TnRvwlB3aBLIze1XHSDFTc9uJ%2Fc%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "has_watermark": false,
+      "height": 1280,
+      "is_bytevc1": 0,
+      "is_callback": true,
+      "meta": "{\"LoudnessRange\":\"5.6\",\"LoudnessRangeEnd\":\"-24.4\",\"LoudnessRangeStart\":\"-29.9\",\"MaximumMomentaryLoudness\":\"-20.5\",\"MaximumShortTermLoudness\":\"-23.7\",\"Version\":\"2\",\"VolumeInfoJson\":\"{\\\"LoudnessRange\\\":5.6,\\\"LoudnessRangeEnd\\\":-24.4,\\\"MaximumShortTermLoudness\\\":-23.7,\\\"Metrics\\\":{\\\"Cutoff\\\":{\\\"FCenL\\\":1613.01,\\\"FCenR\\\":1535.39,\\\"Spkr100G\\\":0,\\\"Spkr150G\\\":0.02,\\\"Spkr200G\\\":0.14},\\\"Loudness\\\":{\\\"Integrated\\\":-26.455},\\\"Phase\\\":{\\\"RMSDownmixDiff\\\":-8.11},\\\"RMSStats\\\":{\\\"LRDiff\\\":-0.287,\\\"LTotal\\\":-29.542,\\\"Peak\\\":-10.901,\\\"RTotal\\\":-29.255},\\\"Version\\\":\\\"1.4.2\\\",\\\"AEDInfo\\\":{\\\"SpeechRatio\\\":0.55,\\\"MusicRatio\\\":0,\\\"SingingRatio\\\":0.38},\\\"AnchorLoudness\\\":{\\\"Speech\\\":{\\\"Loud\\\":-26.79,\\\"LoudR\\\":7.1,\\\"LoudRE\\\":-24.4,\\\"LoudRS\\\":-31.5,\\\"MaxMomLoud\\\":-20.87,\\\"MaxSTLoud\\\":-24.26}}},\\\"Peak\\\":0.2851,\\\"Version\\\":2,\\\"Loudness\\\":-26.5,\\\"LoudnessRangeStart\\\":-29.9,\\\"MaximumMomentaryLoudness\\\":-20.5}\",\"loudness\":\"-26.5\",\"peak\":\"0.2851\",\"play_time_prob_dist\":\"[800,0.564,4221.3706]\",\"sp_extra_info\":\"{\\\"origin_width\\\":1080,\\\"origin_height\\\":1920,\\\"origin_create_at\\\":1780515916}\",\"sr_score\":\"1.000\",\"vq_score\":\"0\"}",
+      "need_set_token": false,
+      "origin_cover": {
+        "data_size": 0,
+        "height": 720,
+        "uri": "tos-useast8-p-0068-tx2/o82BReA0IEXFAwgEIhqEgDFBIIWbVmlfAAzFUR",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o82BReA0IEXFAwgEIhqEgDFBIIWbVmlfAAzFUR~tplv-tiktokx-shrink-aq:360:360:q75.heic?dr=11731&refresh_token=56358129&x-expires=1780606800&x-signature=5a%2BgeaT05JXtge024Cbgcqp%2F9BA%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=feed_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o82BReA0IEXFAwgEIhqEgDFBIIWbVmlfAAzFUR~tplv-tiktokx-shrink-aq:360:360:q75.heic?dr=11731&refresh_token=236ed777&x-expires=1780606800&x-signature=LDeqt6ybPLrhFNuGiILiyOgJows%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=feed_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o82BReA0IEXFAwgEIhqEgDFBIIWbVmlfAAzFUR~tplv-tiktokx-shrink-aq:360:360:q75.jpeg?dr=11731&refresh_token=3c27ae41&x-expires=1780606800&x-signature=dKPM90ruqMtcIjLNH9C4CdFAZQQ%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=feed_cover"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "play_addr": {
+        "data_size": 7702920,
+        "file_cs": "c:0-35168-5b33",
+        "file_hash": "5292d803eca267e4ae4454daeadcbb8b",
+        "height": 1280,
+        "uri": "v15044gf0000d8g88gfog65upmomcnq0",
+        "url_key": "v15044gf0000d8g88gfog65upmomcnq0_h264_720p_1452216",
+        "url_list": [
+          "https://v16m.tiktokcdn-us.com/7eba90d6ba48aac20291b6e9fb0da61e/6a20f59e/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oYgmXHYEREzAIVRfeIIQbFDqWA0FEEBIBATRhI/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1418&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=NDNpZjU8PDk8ZGQ2OWdlZUBpM3FwcHg5cmo7OzMzaTczNEAxNDNiXzA1Xi8xMS0uNWMyYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://v19.tiktokcdn-us.com/5c54f90895974c8be51f21ca8329ff2e/6a20f59e/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oYgmXHYEREzAIVRfeIIQbFDqWA0FEEBIBATRhI/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1418&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=NDNpZjU8PDk8ZGQ2OWdlZUBpM3FwcHg5cmo7OzMzaTczNEAxNDNiXzA1Xi8xMS0uNWMyYSNuYGxtMmRjNWRhLS1kMTJzcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=5bfb8d16034a4a29a68939b2ec6f7041&is_play_url=1&item_id=7647257531982695711&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmNkZmY0YmFhYzE1MjYyOGJlNzcwZWY3Nzc4YzE3ZDk2&source=SEARCH&video_id=v15044gf0000d8g88gfog65upmomcnq0"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "ratio": "720p",
+      "source_HDR_type": 1,
+      "tags": null,
+      "vid_profile_labels": "{\"tier3\":\"10096\"}",
+      "width": 720
+    },
+    "video_control": {
+      "allow_download": false,
+      "allow_duet": false,
+      "allow_dynamic_wallpaper": true,
+      "allow_music": true,
+      "allow_react": true,
+      "allow_stitch": false,
+      "draft_progress_bar": 1,
+      "prevent_download_type": 2,
+      "share_type": 0,
+      "show_progress_bar": 1,
+      "timer_status": 1
+    },
+    "video_labels": [],
+    "video_text": [],
+    "visual_search_info": {
+      "api_control_info": "{}",
+      "ecom_nocart_entrance_enable_type": -19,
+      "fallback_vtag_enable": false,
+      "fallback_vtag_enable_type": -19,
+      "fallback_vtag_info": {},
+      "long_press_entrance_enable": false,
+      "long_press_entrance_enable_type": -19,
+      "screenshot_entrance_enable": -19,
+      "visual_search_intent_level": 0,
+      "vtag_enable": false,
+      "vtag_enable_type": -19
+    },
+    "voice_filter_ids": null,
+    "with_promotional_music": false,
+    "without_watermark": false,
+    "is_eligible_for_commission": true,
+    "is_paid_partnership": false,
+    "is_ad": false,
+    "create_time_utc": "2026-06-03T19:45:17.000Z",
+    "url": "https://www.tiktok.com/@chellered/video/7647257531982695711",
+    "shop_product_url": "https://www.tiktok.com/shop/pdp/1732111594778300792"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "version": "0.1.20260525",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "12.2362 sec.",
+  "cost": 0.002,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "06040048-1327-0139-0000-ae4686b632d9",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "12.0680 sec.",
+      "cost": 0.002,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "serp",
+        "google",
+        "autocomplete",
+        "live",
+        "advanced"
+      ],
+      "data": {
+        "se_type": "autocomplete",
+        "se": "google",
+        "api": "serp",
+        "function": "live",
+        "keyword": "magnesium glycinate sleep",
+        "location_code": 2840,
+        "language_code": "en",
+        "device": "desktop",
+        "os": "windows"
+      },
+      "result": [
+        {
+          "keyword": "magnesium glycinate sleep",
+          "type": "autocomplete",
+          "se_domain": "google.com",
+          "location_code": 2840,
+          "language_code": "en",
+          "check_url": "https://www.google.com/search?q=magnesium+glycinate+sleep&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+          "datetime": "2026-06-03 21:48:55 +00:00",
+          "spell": null,
+          "refinement_chips": null,
+          "item_types": [
+            "autocomplete"
+          ],
+          "se_results_count": 0,
+          "items_count": 15,
+          "items": [
+            {
+              "type": "autocomplete",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "relevance": 601,
+              "suggestion": "magnesium glycinate sleep reddit",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+reddit&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "relevance": 600,
+              "suggestion": "magnesium glycinate sleep aid",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+aid&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "relevance": 562,
+              "suggestion": "magnesium glycinate sleep dosage",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+dosage&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 4,
+              "rank_absolute": 4,
+              "relevance": 561,
+              "suggestion": "magnesium glycinate sleep dose",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+dose&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 5,
+              "rank_absolute": 5,
+              "relevance": 560,
+              "suggestion": "magnesium glycinate sleep gummies",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+gummies&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 6,
+              "rank_absolute": 6,
+              "relevance": 559,
+              "suggestion": "magnesium glycinate sleep kids",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+kids&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 7,
+              "rank_absolute": 7,
+              "relevance": 558,
+              "suggestion": "magnesium glycinate sleep side effects",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+side+effects&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 8,
+              "rank_absolute": 8,
+              "relevance": 557,
+              "suggestion": "magnesium glycinate sleep benefits",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+benefits&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 9,
+              "rank_absolute": 9,
+              "relevance": 556,
+              "suggestion": "magnesium glycinate sleep apnea",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+apnea&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 10,
+              "rank_absolute": 10,
+              "relevance": 555,
+              "suggestion": "magnesium glycinate sleep reviews",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+reviews&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 11,
+              "rank_absolute": 11,
+              "relevance": 554,
+              "suggestion": "magnesium glycinate sleep study",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+study&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 12,
+              "rank_absolute": 12,
+              "relevance": 553,
+              "suggestion": "magnesium glycinate sleep powder",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+powder&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 13,
+              "rank_absolute": 13,
+              "relevance": 552,
+              "suggestion": "magnesium glycinate sleep supplement",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+supplement&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 14,
+              "rank_absolute": 14,
+              "relevance": 551,
+              "suggestion": "magnesium glycinate sleep vs melatonin",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+vs+melatonin&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            },
+            {
+              "type": "autocomplete",
+              "rank_group": 15,
+              "rank_absolute": 15,
+              "relevance": 550,
+              "suggestion": "magnesium glycinate sleep pregnancy",
+              "suggestion_type": "QUERY",
+              "search_query_url": "https://www.google.com/search?q=magnesium+glycinate+sleep+pregnancy&hl=en&gl=US&uule=w+CAIQIFISCQs2MuSEtepUEUK33kOSuTsc",
+              "thumbnail_url": null,
+              "highlighted": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

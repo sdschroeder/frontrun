@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheMattBerman/frontrun/shared/schemas/voice-evidence-card.schema.json",
+  "title": "Voice Evidence Card",
+  "description": "The atomic unit of a Frontrun run. One card = one piece of market language, traced to a source. verbatim and interpretation are kept separate by design: the agent must never smooth the market's words into its own.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "evidence_id",
+    "source_id",
+    "verbatim",
+    "speaker_type",
+    "theme",
+    "tension",
+    "confidence",
+    "usable_for",
+    "why_it_matters",
+    "do_not_claim"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^ev_[0-9]{3,}$",
+      "description": "Stable id, ev_001 ascending."
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^src_[0-9]{3,}$",
+      "description": "Must resolve to a row in 01-source-index.md, which resolves to a file/line in raw/."
+    },
+    "verbatim": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The exact market language, untouched. Never paraphrased. If you cannot quote it, it is not an evidence card."
+    },
+    "interpretation": {
+      "type": "string",
+      "description": "The agent's reading of the verbatim. A SEPARATE field. Optional, but if present must not be presented as the market's words."
+    },
+    "speaker_type": {
+      "type": "string",
+      "enum": [
+        "customer",
+        "prospect",
+        "creator",
+        "competitor",
+        "reviewer",
+        "support_agent",
+        "sales_rep",
+        "unknown"
+      ]
+    },
+    "theme": {
+      "type": "string",
+      "enum": [
+        "pricing",
+        "trust",
+        "onboarding",
+        "status",
+        "speed",
+        "support",
+        "outcome",
+        "switching",
+        "other"
+      ]
+    },
+    "tension": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What fight this phrase reveals. One line. If there is no tension, it is not worth a card."
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "direct_quote",
+        "strong_inference",
+        "weak_pattern",
+        "do_not_use_yet"
+      ],
+      "description": "direct_quote: verbatim in raw/, attributable, copy-pasteable. strong_inference: recurs >=3 independent sources, synthesis paraphrase. weak_pattern: 1-2 mentions or single source type, directional only. do_not_use_yet: unverified or claim needs proof we do not have."
+    },
+    "status_flags": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["diffusing"] },
+      "description": "diffusing: phrase appears in BOTH creator voice and user voice (creator minted it, users now repeat it). Highest-value mined language; jumps the queue regardless of recurrence."
+    },
+    "voice_layer": {
+      "type": "string",
+      "enum": ["user", "creator", "search", "ad"],
+      "description": "the signal layer. user = what the market feels (reviews/comments/threads). creator = who shapes how the market talks. search = demand forming (rising queries). ad = category positioning radar (ad-library copy)."
+    },
+    "captured_at": {
+      "type": "string",
+      "description": "ISO date the source item was published/observed (YYYY-MM-DD). Drives drift and freshness. Blank allowed when the source carries no date."
+    },
+    "platform": {
+      "type": "string",
+      "description": "Lowercased source platform, e.g. youtube, tiktok, reddit, trustpilot, g2, amazon, dataforseo, meta_ad_library."
+    },
+    "usable_for": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "ads",
+          "landing_page",
+          "seo",
+          "positioning",
+          "creator_partnerships",
+          "product_messaging",
+          "watchlist"
+        ]
+      }
+    },
+    "why_it_matters": {
+      "type": "string",
+      "minLength": 1,
+      "description": "One sentence. Why an operator should care."
+    },
+    "do_not_claim": {
+      "type": "string",
+      "minLength": 1,
+      "description": "What this evidence does NOT prove. The anti-overclaim field."
+    }
+  }
+}

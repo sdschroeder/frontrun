@@ -1,0 +1,7603 @@
+{
+  "version": "0.1.20260525",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.1886 sec.",
+  "cost": 0.075,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "06040048-1327-0368-0000-f486b10763ab",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.1221 sec.",
+      "cost": 0.075,
+      "result_count": 89,
+      "path": [
+        "v3",
+        "keywords_data",
+        "google_ads",
+        "keywords_for_keywords",
+        "live"
+      ],
+      "data": {
+        "api": "keywords_data",
+        "function": "keywords_for_keywords",
+        "se": "google_ads",
+        "keywords": [
+          "magnesium glycinate sleep"
+        ],
+        "location_code": 2840,
+        "language_code": "en",
+        "sort_by": "search_volume"
+      },
+      "result": [
+        {
+          "keyword": "magnesium glycinate sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 13,
+          "search_volume": 301000,
+          "low_top_of_page_bid": 0.07,
+          "high_top_of_page_bid": 1.67,
+          "cpc": 1.43,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 450000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 165000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 201000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 301000
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 246000
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 301000
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": null
+          }
+        },
+        {
+          "keyword": "magnesium bisglycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 13,
+          "search_volume": 301000,
+          "low_top_of_page_bid": 0.07,
+          "high_top_of_page_bid": 1.67,
+          "cpc": 1.43,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 450000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 165000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 201000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 301000
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 246000
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 301000
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "sleep magnesium glycinate",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 13,
+          "search_volume": 301000,
+          "low_top_of_page_bid": 0.07,
+          "high_top_of_page_bid": 1.67,
+          "cpc": 1.43,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 450000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 165000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 201000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 301000
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 246000
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 301000
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 13,
+          "search_volume": 301000,
+          "low_top_of_page_bid": 0.07,
+          "high_top_of_page_bid": 1.67,
+          "cpc": 1.43,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 450000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 550000
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 550000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 450000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 165000
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 201000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 301000
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 246000
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 301000
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate supplement for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 74000,
+          "low_top_of_page_bid": 0.76,
+          "high_top_of_page_bid": 2.49,
+          "cpc": 2.17,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 90500
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 110000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 90500
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 74000
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 74000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40500
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40500
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 18100
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 49500
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90500
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 110000
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 49500
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate dosage for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 69,
+          "search_volume": 9900,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.85,
+          "cpc": 0.9,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 6600
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 5400
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 8100
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 12100
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 9900
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate for sleep dosage",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 69,
+          "search_volume": 9900,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.85,
+          "cpc": 0.9,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 6600
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 5400
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 8100
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 12100
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 9900
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate for sleep and anxiety",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 3,
+          "search_volume": 6600,
+          "low_top_of_page_bid": 0.07,
+          "high_top_of_page_bid": 1.48,
+          "cpc": 0.77,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 9900
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 8100
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 9900
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 8100
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 3600
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 1600
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 1000
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 5400
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 12100
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 4400
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 5400
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep aid",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 32,
+          "search_volume": 2900,
+          "low_top_of_page_bid": 0.59,
+          "high_top_of_page_bid": 1.92,
+          "cpc": 1.39,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 3600
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 4400
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 3600
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 2900
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 1600
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 2900
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 3600
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 4400
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "best magnesium glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 2400,
+          "low_top_of_page_bid": 0.79,
+          "high_top_of_page_bid": 2.13,
+          "cpc": 2.36,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 2900
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 2900
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 2400
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 2900
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 1900
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 2400
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 2400
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate for insomnia",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 8,
+          "search_volume": 1600,
+          "low_top_of_page_bid": 0.05,
+          "high_top_of_page_bid": 1.79,
+          "cpc": 0.94,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 2400
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 2400
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 1900
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 2900
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 1000
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 1000
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 1300
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 1600
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 880
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 24,
+          "search_volume": 1000,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.82,
+          "cpc": 1.2,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 1300
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 1300
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 1300
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 1300
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 880
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and melatonin",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 99,
+          "search_volume": 720,
+          "low_top_of_page_bid": 0.23,
+          "high_top_of_page_bid": 1.71,
+          "cpc": 0.79,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 880
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 1000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 880
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 590
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "mag glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 720,
+          "low_top_of_page_bid": 0.06,
+          "high_top_of_page_bid": 1.49,
+          "cpc": 2.15,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 1000
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 1000
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 880
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 720
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "dosage of magnesium glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 62,
+          "search_volume": 720,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.6,
+          "cpc": 0.43,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 880
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 880
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 720
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 880
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 480
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate help with sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 50,
+          "search_volume": 590,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 1.06,
+          "cpc": 0.66,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 720
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 720
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 590
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 590
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "melatonin and magnesium glycinate",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 99,
+          "search_volume": 480,
+          "low_top_of_page_bid": 0.16,
+          "high_top_of_page_bid": 1.27,
+          "cpc": 1.03,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 590
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 590
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 720
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 210
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate at night",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 38,
+          "search_volume": 390,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.73,
+          "cpc": 1.29,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 590
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 320
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 16,
+          "search_volume": 390,
+          "low_top_of_page_bid": 0.95,
+          "high_top_of_page_bid": 3.87,
+          "cpc": 0.88,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 390
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 390
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "best time to take magnesium glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 29,
+          "search_volume": 320,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.07,
+          "cpc": 0.18,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 260
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate with melatonin",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 260,
+          "low_top_of_page_bid": 0.42,
+          "high_top_of_page_bid": 1.47,
+          "cpc": 0.73,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 390
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 210
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate good for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 60,
+          "search_volume": 260,
+          "low_top_of_page_bid": 0.05,
+          "high_top_of_page_bid": 1.2,
+          "cpc": 1.03,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 260
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate for sleep reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 12,
+          "search_volume": 260,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 1.27,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 260
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep benefits",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 24,
+          "search_volume": 260,
+          "low_top_of_page_bid": 0.04,
+          "high_top_of_page_bid": 1,
+          "cpc": 0.4,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 1600
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 140
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "taking magnesium glycinate at night",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 16,
+          "search_volume": 260,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.13,
+          "cpc": 0.11,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 480
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 390
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 210
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "mg glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 210,
+          "low_top_of_page_bid": 0.07,
+          "high_top_of_page_bid": 1.8,
+          "cpc": 1.68,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 210
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate benefits sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 84,
+          "search_volume": 210,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 1.08,
+          "cpc": 0.94,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 390
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 480
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 390
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium gluconate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 89,
+          "search_volume": 210,
+          "low_top_of_page_bid": 0.11,
+          "high_top_of_page_bid": 1.45,
+          "cpc": 2.79,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 320
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 170
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate to sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 210,
+          "low_top_of_page_bid": 0.04,
+          "high_top_of_page_bid": 1.2,
+          "cpc": 1.29,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 210
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium and glycine for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 170,
+          "low_top_of_page_bid": 0.48,
+          "high_top_of_page_bid": 2.09,
+          "cpc": 2.37,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 170
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "best magnesium glycinate supplement for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 170,
+          "low_top_of_page_bid": 0.87,
+          "high_top_of_page_bid": 2.32,
+          "cpc": 2.21,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 210
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "chelated magnesium for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 77,
+          "search_volume": 170,
+          "low_top_of_page_bid": 0.09,
+          "high_top_of_page_bid": 1.68,
+          "cpc": 1.63,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 170
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate cause insomnia",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 170,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 140
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate when to take for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 30,
+          "search_volume": 170,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.07,
+          "cpc": 0.1,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 260
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 260
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and l theanine for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 99,
+          "search_volume": 140,
+          "low_top_of_page_bid": 0.53,
+          "high_top_of_page_bid": 1.88,
+          "cpc": 1.3,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 140
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "best dose of magnesium glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 64,
+          "search_volume": 140,
+          "low_top_of_page_bid": 0.04,
+          "high_top_of_page_bid": 1.05,
+          "cpc": 1.22,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 170
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and melatonin together",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 54,
+          "search_volume": 140,
+          "low_top_of_page_bid": 0.14,
+          "high_top_of_page_bid": 2.26,
+          "cpc": 1.16,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 70
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium bisglycinate sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 110,
+          "low_top_of_page_bid": 0.64,
+          "high_top_of_page_bid": 9.46,
+          "cpc": 1.28,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 320
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 210
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 90
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate melatonin",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 110,
+          "low_top_of_page_bid": 0.56,
+          "high_top_of_page_bid": 1.2,
+          "cpc": 0.92,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 140
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and melatonin for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 74,
+          "search_volume": 110,
+          "low_top_of_page_bid": 0.06,
+          "high_top_of_page_bid": 1.08,
+          "cpc": 0.86,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 210
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 70
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "taking magnesium glycinate before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 12,
+          "search_volume": 110,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.08,
+          "cpc": 0.06,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 90
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate 200 mg for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 98,
+          "search_volume": 90,
+          "low_top_of_page_bid": 0.3,
+          "high_top_of_page_bid": 1.45,
+          "cpc": 0.8,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 90
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate dosage for sleep reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 5,
+          "search_volume": 90,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 170
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate dosage sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 47,
+          "search_volume": 90,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.66,
+          "cpc": 0.17,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 140
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 110
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep reviews",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 70,
+          "low_top_of_page_bid": 0.1,
+          "high_top_of_page_bid": 1.79,
+          "cpc": 1.11,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 90
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "400 mg magnesium glycinate before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 70,
+          "low_top_of_page_bid": 0.05,
+          "high_top_of_page_bid": 1.35,
+          "cpc": 0.66,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "benefits of magnesium glycinate before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 29,
+          "search_volume": 70,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.53,
+          "cpc": 1.42,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 70
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate at bedtime",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 30,
+          "search_volume": 70,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.6,
+          "cpc": 0.96,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate for leg cramps at night",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 70,
+          "low_top_of_page_bid": 0.61,
+          "high_top_of_page_bid": 1.48,
+          "cpc": 1.15,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 170
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep side effects",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 8,
+          "search_volume": 70,
+          "low_top_of_page_bid": 0.04,
+          "high_top_of_page_bid": 0.77,
+          "cpc": 1.47,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 110
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 170
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 40
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "farmhaven magnesium glycinate",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 50,
+          "low_top_of_page_bid": 0.46,
+          "high_top_of_page_bid": 1.23,
+          "cpc": 0.23,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "farmhaven",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate 400 mg for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 50,
+          "low_top_of_page_bid": 0.5,
+          "high_top_of_page_bid": 1.47,
+          "cpc": 1.18,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 40
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate huberman",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 76,
+          "search_volume": 50,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 1.02,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "andrew huberman",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "huberman magnesium glycinate",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 96,
+          "search_volume": 50,
+          "low_top_of_page_bid": 0.88,
+          "high_top_of_page_bid": 3.83,
+          "cpc": 2.75,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 70
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "andrew huberman",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium bisglycinate dosage for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 50,
+          "low_top_of_page_bid": 0.05,
+          "high_top_of_page_bid": 1.51,
+          "cpc": 1.7,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 140
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 40
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate before bed reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 1,
+          "search_volume": 50,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate insomnia reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 50,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 70
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate reddit sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 8,
+          "search_volume": 50,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 90
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 70
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep study",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 50,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 110
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 110
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "glycine and magnesium for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 98,
+          "search_volume": 40,
+          "low_top_of_page_bid": 0.52,
+          "high_top_of_page_bid": 2.24,
+          "cpc": 1.27,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and insomnia",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 17,
+          "search_volume": 40,
+          "low_top_of_page_bid": 0.04,
+          "high_top_of_page_bid": 0.2,
+          "cpc": 0.12,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 40
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate before sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 19,
+          "search_volume": 40,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 0.02,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate for sleep reviews",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 75,
+          "search_volume": 40,
+          "low_top_of_page_bid": 0.06,
+          "high_top_of_page_bid": 1.16,
+          "cpc": 1.38,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate how much to take for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 40,
+          "search_volume": 40,
+          "low_top_of_page_bid": 0.03,
+          "high_top_of_page_bid": 0.06,
+          "cpc": 0.05,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 70
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 50
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "glycinate magnesium sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 30,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 0.59,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "andrew huberman magnesium glycinate",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 89,
+          "search_volume": 30,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 7.82,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 50
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "andrew huberman",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "benefits of magnesium glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 31,
+          "search_volume": 30,
+          "low_top_of_page_bid": 0.04,
+          "high_top_of_page_bid": 0.1,
+          "cpc": 0.33,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 90
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 50
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate sleep amazon",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 98,
+          "search_volume": 30,
+          "low_top_of_page_bid": 0.58,
+          "high_top_of_page_bid": 1.87,
+          "cpc": 1.44,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "amazon",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate take at night",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 32,
+          "search_volume": 30,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 0.04,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 70
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 40
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "bioemblem triple magnesium complex 300mg",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 20,
+          "low_top_of_page_bid": 0.57,
+          "high_top_of_page_bid": 3.92,
+          "cpc": 1.54,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "bioemblem",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "glycine magnesium sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 98,
+          "search_volume": 20,
+          "low_top_of_page_bid": 0.9,
+          "high_top_of_page_bid": 2.29,
+          "cpc": 2.26,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 40
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 20
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate andrew huberman",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 80,
+          "search_volume": 20,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 14.64,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 40
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "andrew huberman",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "200 mg magnesium glycinate for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 97,
+          "search_volume": 20,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 1.05,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 30
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 30
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 20
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate benefits before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 21,
+          "search_volume": 20,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 40
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 20
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magsoothe powder",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 86,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 1.05,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate 1000mg before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": null,
+          "competition_index": null,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 20
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "1000mg",
+                "concept_group": {
+                  "name": "Others",
+                  "type": null
+                }
+              },
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "farmhaven magnesium glycinate and malate complex",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": null,
+          "competition_index": null,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "farmhaven",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "prizmag for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 0
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "the best form of magnesium for sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": 9.94,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 30
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "huberman lab magnesium glycinate",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 90,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "andrew huberman",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium bisglycinate before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 4,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium bisglycinate benefits sleep",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium bisglycinate sleep reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "HIGH",
+          "competition_index": 100,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and melatonin reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 20
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 20
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate before bed with water",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": null,
+          "competition_index": null,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 0
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate causing insomnia reddit",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "LOW",
+          "competition_index": 0,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 20
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "reddit",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate dosage for insomnia",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": "MEDIUM",
+          "competition_index": 49,
+          "search_volume": 10,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 10
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 10
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 20
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 10
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "bioemblem non gmo triple magnesium complex reviews",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": null,
+          "competition_index": null,
+          "search_volume": 0,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 0
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "bioemblem",
+                "concept_group": {
+                  "name": "Other Brands",
+                  "type": "OTHER_BRANDS"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "keyword": "magnesium glycinate and water before bed",
+          "location_code": 2840,
+          "language_code": "en",
+          "search_partners": false,
+          "competition": null,
+          "competition_index": null,
+          "search_volume": 0,
+          "low_top_of_page_bid": null,
+          "high_top_of_page_bid": null,
+          "cpc": null,
+          "monthly_searches": [
+            {
+              "year": 2026,
+              "month": 4,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 3,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 2,
+              "search_volume": 0
+            },
+            {
+              "year": 2026,
+              "month": 1,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 12,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 11,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 10,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 9,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 8,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 7,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 6,
+              "search_volume": 0
+            },
+            {
+              "year": 2025,
+              "month": 5,
+              "search_volume": 0
+            }
+          ],
+          "keyword_annotations": {
+            "concepts": [
+              {
+                "name": "Non-Brands",
+                "concept_group": {
+                  "name": "Non-Brands",
+                  "type": "NON_BRAND"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

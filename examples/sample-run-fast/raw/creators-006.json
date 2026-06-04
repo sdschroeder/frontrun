@@ -1,0 +1,1481 @@
+{
+  "aweme_info": {
+    "ad_aweme_source": 1,
+    "added_sound_music_info": {
+      "album": "",
+      "allow_offline_music_to_detail_page": false,
+      "artists": [],
+      "audition_duration": 31,
+      "author": "WellnessWithInes",
+      "author_deleted": false,
+      "author_position": null,
+      "avatar_medium": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=32026c24&x-expires=1780606800&x-signature=YTO7N99RJ2%2F4i1nPFnYoleCVDlQ%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=3690fc37&x-expires=1780606800&x-signature=DgtYZbRKdziVTeoiFq%2FBlbxSODo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=459fbb8a&x-expires=1780606800&x-signature=r6fD2d%2FScI6ils17igFCiWF84Qk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_thumb": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=d32742ee&x-expires=1780606800&x-signature=1h5VgWhR8LoIRjd5j0Ex8hFSPCk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=842ac047&x-expires=1780606800&x-signature=wi9hX5tCmtFr7ihpuGogDwA9wcE%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=067643f8&x-expires=1780606800&x-signature=k85L78kiHrsKo0qWB%2FbWimOgXy8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "binded_challenge_id": 0,
+      "can_be_stitched": true,
+      "can_not_reuse": false,
+      "collect_stat": 0,
+      "commercial_right_type": 2,
+      "cover_large": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=0830d479&x-expires=1780606800&x-signature=5%2FZ0ZP47UdSQ2VD9hWlzPhmWXck%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=48c60396&x-expires=1780606800&x-signature=kNyyCLFeQ8XwFVy4rU8VcLQUr2Q%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=74c0ae03&x-expires=1780606800&x-signature=NdCPZ4xoZPbVQsblNxPKbHnhJ18%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_medium": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=32026c24&x-expires=1780606800&x-signature=YTO7N99RJ2%2F4i1nPFnYoleCVDlQ%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=3690fc37&x-expires=1780606800&x-signature=DgtYZbRKdziVTeoiFq%2FBlbxSODo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=459fbb8a&x-expires=1780606800&x-signature=r6fD2d%2FScI6ils17igFCiWF84Qk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_thumb": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=d32742ee&x-expires=1780606800&x-signature=1h5VgWhR8LoIRjd5j0Ex8hFSPCk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=842ac047&x-expires=1780606800&x-signature=wi9hX5tCmtFr7ihpuGogDwA9wcE%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=067643f8&x-expires=1780606800&x-signature=k85L78kiHrsKo0qWB%2FbWimOgXy8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "create_time": 1780512539,
+      "dmv_auto_show": false,
+      "duration": 31,
+      "duration_high_precision": {
+        "audition_duration_precision": 31.817125,
+        "duration_precision": 31.817125,
+        "shoot_duration_precision": 31.817125,
+        "video_duration_precision": 31.817125
+      },
+      "external_song_info": [],
+      "extra": "{\"amplitude_peak\":0,\"beats\":{},\"can_read\":true,\"can_reuse\":true,\"erase_type\":0,\"erase_uid\":0,\"extract_item_id\":7647242979190607117,\"from_user_id\":7577813403083998221,\"full_song_beat_info\":{},\"full_song_beats\":{},\"has_edited\":0,\"is_batch_take_down_music\":false,\"is_ugc_mapping\":false,\"is_used\":0,\"loudness_lufs\":0,\"music_vid\":\"v12942gd0000d8g7e6nog65ndfb37ph0\",\"owner_id\":6779422475697570822,\"resource_status\":0,\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0}",
+      "has_commerce_right": true,
+      "has_commerce_right_strict": true,
+      "has_human_voice": true,
+      "id": 7647243033884364000,
+      "id_str": "7647243033884363534",
+      "is_audio_url_with_cookie": false,
+      "is_author_artist": false,
+      "is_commerce_music": true,
+      "is_commerce_music_strict": true,
+      "is_matched_metadata": false,
+      "is_original": false,
+      "is_original_sound": true,
+      "is_pgc": false,
+      "is_play_music": false,
+      "is_shooting_allow": true,
+      "log_extra": "{\"meta_song_matched_type\":\"not_found\",\"ttm_matched_type\":\"\",\"ttm_track_id\":\"\",\"matched_meta_song_id\":\"\",\"vid\":\"\",\"owner_id\":\"\"}",
+      "lyric_short_position": null,
+      "meme_song_info": {},
+      "mid": "7647243033884363534",
+      "multi_bit_rate_play_info": null,
+      "music_group_use_count": 0,
+      "music_ugid_use_count": 0,
+      "mute_share": false,
+      "offline_desc": "",
+      "owner_handle": "wellnesswithines",
+      "owner_id": "6779422475697570822",
+      "owner_nickname": "WellnessWithInes",
+      "play_url": {
+        "height": 720,
+        "uri": "https://sf16.tiktokcdn-us.com/obj/ies-music-tx/7647243097461607182.mp3",
+        "url_list": [
+          "https://sf16.tiktokcdn-us.com/obj/ies-music-tx/7647243097461607182.mp3"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "position": null,
+      "prevent_download": false,
+      "preview_end_time": 0,
+      "preview_start_time": 0,
+      "recommend_status": 100,
+      "search_highlight": null,
+      "sec_uid": "MS4wLjABAAAALlIHjDpiR39L90wLDYn8nMMtOXv-sGnO2j9bmLDtOmqlLMGTv9sZPgStJ7XmYAyJ",
+      "shoot_duration": 31,
+      "source_platform": 72,
+      "status": 1,
+      "tag_list": null,
+      "tag_list_v2": null,
+      "title": "original sound - wellnesswithines",
+      "tt_to_dsp_song_infos": null,
+      "uncert_artists": null,
+      "user_count": 1,
+      "video_duration": 31
+    },
+    "ai_remix_info": {
+      "has_entrance": false
+    },
+    "aigc_info": {
+      "aigc_label_type": 0,
+      "created_by_ai": false
+    },
+    "anchors": [
+      {
+        "actions": [],
+        "anchor_strong": null,
+        "component_key": "anchor_complex_shop",
+        "extra": [
+          {
+            "keyword": "Root Labs Liposomal Magnesium ",
+            "id": "1729477768109462617",
+            "type": 33,
+            "icon": {
+              "uri": "tiktok-obj/6805474799129724943shopify.png",
+              "url_list": [
+                "https://p16-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast8",
+                "https://p19-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast8",
+                "https://p16-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.jpeg?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast8"
+              ],
+              "width": 720,
+              "height": 720,
+              "url_prefix": null
+            },
+            "extra": "{\"product_id\":1729477768109462617,\"title\":\"Root Labs Liposomal Magnesium + Ashwagandha Gummies with Beadlet Technology | 675mg Multi-Form Magnesium Salt, 200mg KSM-66 Ashwagandha, 26mg L-Theanine | High Bioavailability Gummies | Stress Relief, Sleep Support \\u0026 Recovery | 60 Gummies (30 Servings)\",\"cover\":\"tos-useast5-i-omjb5zjo8w-tx/3ca3a36dec7546a989ffacb225e0750f\",\"img\":[\"tos-useast5-i-omjb5zjo8w-tx/3ca3a36dec7546a989ffacb225e0750f\",\"tos-useast5-i-omjb5zjo8w-tx/aaf9243e1111455fbfd1235a23638a0c\",\"tos-useast5-i-omjb5zjo8w-tx/ebe632ed948e4fac8520e72168fdbcd1\",\"tos-useast5-i-omjb5zjo8w-tx/7e225485404c47d580a05afe33825648\",\"tos-useast5-i-omjb5zjo8w-tx/2abb0fec165a4f6fb05cc378c858dbb4\",\"tos-useast5-i-omjb5zjo8w-tx/9ccbe1714a03463cb746d2b2caa74655\",\"tos-useast5-i-omjb5zjo8w-tx/e69b0d3f88f1482faf60ae87bdf6e7aa\",\"tos-useast5-i-omjb5zjo8w-tx/e8fa178f68b64a42855e4a314c3ff8e4\"],\"market_price\":0,\"currency\":\"USD\",\"detail_url\":\"https://oec-api.tiktokv.com/view/fe_tiktok_ecommerce_upgrade/index.html?enter_from=video\\u0026hide_nav_bar=1\\u0026view_background_color_auto_dark=1\\u0026should_full_screen=1\",\"product_status\":90,\"addition_id\":0,\"elastic_title\":\"Root Labs Liposomal Magnesium \",\"elastic_img\":null,\"in_shop\":false,\"platform\":5,\"extra\":{\"ad_label_name\":\"#sponsored\",\"ad_label_position\":\"1\",\"mix_product_type\":\"1\"},\"cover_url\":\"https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3ca3a36dec7546a989ffacb225e0750f~tplv-fhlh96nyum-resize-jpeg:800:800.jpeg?dr=12186\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=615b9c44\\u0026shcp=57d7afb6\\u0026idc=useast8\\u0026from=1633393732\",\"img_url\":[\"https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/3ca3a36dec7546a989ffacb225e0750f~tplv-fhlh96nyum-resize-jpeg:800:800.jpeg?dr=12186\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=615b9c44\\u0026shcp=57d7afb6\\u0026idc=useast8\\u0026from=1633393732\"],\"elastic_img_url\":null,\"final_url\":\"\",\"source\":\"TikTok Shop\",\"short_url\":\"\",\"seller_id\":7495572938346760281,\"need_preload\":false,\"load_method_type\":2,\"skus\":[{\"sku_id\":1732274543402061913,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732274505128185945,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732274505128251481,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732274509536399449,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732274509536464985,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732302633415053401,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"}],\"is_platform_product\":false,\"categories\":[{\"category_id\":700645,\"category_name\":\"Health\",\"level\":1,\"is_leaf\":false,\"parent_id\":0,\"name_key\":\"magellan_700645\"},{\"category_id\":700646,\"category_name\":\"Nutrition \\u0026 Wellness\",\"level\":2,\"is_leaf\":false,\"parent_id\":700645,\"name_key\":\"magellan_700646\"},{\"category_id\":700650,\"category_name\":\"Vitamins, Minerals \\u0026 Wellness Supplements\",\"level\":3,\"is_leaf\":true,\"parent_id\":700646,\"name_key\":\"magellan_700650\"}],\"anchor_prefix_info\":{\"anchor_prefix_text\":\"Shop\",\"anchor_prefix_type\":0,\"anchor_prefix_da_info\":\"{\\\"prefix_ec_anchor_info\\\":\\\"Shop\\\"}\"},\"price\":0,\"currency_format\":{\"currency_symbol\":\"$\",\"decimal_place\":2,\"decimal_symbol\":\".\",\"separator\":\",\",\"separator_index\":[3,6,9,12,15,18]},\"schema\":\"aweme://ec/pdp?biz_type=0\\u0026fullScreen=true\\u0026orderRequestParams=%7B%7D\\u0026requestParams=%7B%22product_id%22%3A%5B%221729477768109462617%22%5D%2C%22traffic_signature%22%3A%22%7B%5C%22scene%5C%22%3A%5C%22Default.video_pack%5C%22%7D%22%7D\\u0026visitReportParams=%7B%22chain_key%22%3A%22%7B%5C%22cck%5C%22%3A%5C%225w8iDdhXQVU0DIUVQYDHNQvzBFso3udlQAeRLs9yVxbYXMmKM2AAykC7YlLtyuGyWcTeigrBEp2aib2Z6zg%2BOoBy6E%2BKENYA%2BgHF4A%3D%3D%5C%22%2C%5C%22mck%5C%22%3A%5C%22sDWW54P7GQM2sbbFjF0EDz7vh5l9eu37vEjFt9Ck84MOl5xMNk9t3m5zmaweMcluA3MTWSDUEL8e6yvEiD%2BdIMPuJkhwW%2BD7dH%2F1iQ%3D%3D%5C%22%2C%5C%22v%5C%22%3A1%7D%22%2C%22material_id%22%3A%221729477768109462617%22%2C%22material_type%22%3A1%2C%22seller_id%22%3A%227495572938346760281%22%7D\",\"gyl_schema\":\"aweme://lynxview?use_spark=1\\u0026enable_lynx_builder_opt=1\\u0026opt_title=0\\u0026hide_loading=1\\u0026screen_orientation=auto\\u0026url=https%3A%2F%2Flf16-gecko-source.tiktokcdn.com%2Fobj%2Fbyte-gurd-source-sg%2Ftiktok%2Ffe%2Flive%2Ftiktok_ecom_rec_pages%2Fvideo_anchor_more_ymal%2Ftemplate.js\\u0026enter_from=homepage_hot\\u0026previous_page=video\\u0026traffic_source=2\\u0026traffic_source_list=%5B2%5D\\u0026context_video_id=7647242979190607117\\u0026author_id=7494280183543268644\\u0026context_product_info_list=%5B%7B%22chain_key%22%3A%22%7B%5C%22cck%5C%22%3A%5C%225w8iDdhXQVU0DIUVQYDHNQvzBFso3udlQAeRLs9yVxbYXMmKM2AAykC7YlLtyuGyWcTeigrBEp2aib2Z6zg%2BOoBy6E%2BKENYA%2BgHF4A%3D%3D%5C%22%2C%5C%22mck%5C%22%3A%5C%22sDWW54P7GQM2sbbFjF0EDz7vh5l9eu37vEjFt9Ck84MOl5xMNk9t3m5zmaweMcluA3MTWSDUEL8e6yvEiD%2BdIMPuJkhwW%2BD7dH%2F1iQ%3D%3D%5C%22%2C%5C%22v%5C%22%3A1%7D%22%2C%22id%22%3A%221729477768109462617%22%2C%22seller_id%22%3A%227495572938346760281%22%7D%5D\",\"source_from\":2,\"biz_type\":0,\"seo_url\":\"\",\"bcm_standard_track\":{\"track_param\":{\"bcm_multiverse_id\":\"202606032148043564084020020000003a8d3830dcda3970\"},\"chain_param\":{\"bcm_multiverse_id\":\"202606032148043564084020020000003a8d3830dcda3970\"}},\"client_payload_map\":\"{\\\"bcm_multiverse_id\\\":\\\"202606032148043564084020020000003a8d3830dcda3970\\\"}\"}",
+            "actions": null,
+            "component_key": "anchor_shop",
+            "anchor_strong": null
+          }
+        ],
+        "icon": {
+          "height": 720,
+          "uri": "tiktok-obj/Product3x.png",
+          "url_list": [
+            "https://p16-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.image?biz_tag=anchor.complex_shop&dr=9580&idc=useast8&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474",
+            "https://p19-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.image?biz_tag=anchor.complex_shop&dr=9580&idc=useast8&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474",
+            "https://p16-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.jpeg?biz_tag=anchor.complex_shop&dr=9580&idc=useast8&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474"
+          ],
+          "url_prefix": null,
+          "width": 720
+        },
+        "show_in_search_result": true,
+        "thumbnail": {
+          "height": 720,
+          "uri": "",
+          "url_list": [],
+          "url_prefix": null,
+          "width": 720
+        },
+        "type": 35
+      }
+    ],
+    "anchors_extras": "{\"product_cnt\":1,\"is_ec_video\":1,\"seller_ids\":[7495572938346760281],\"ec_anchor_info\":{\"anchor_tag\":\"Shop\",\"da_anchor_tag\":\"Shop\",\"ads_anchor_tag\":\"Shop\",\"da_ads_anchor_tag\":\"Shop\",\"add_is_ad\":false,\"prefix_style\":0,\"da_info\":\"{\\\"anchor_show_type\\\":\\\"video_cart_tag\\\"}\"},\"bind_status_details\":\"0\",\"anchor_prefix\":{\"prefix_type\":0},\"anchor_icon\":{\"icon_type\":99,\"icon_urls\":[\"https://sf16.tiktokcdn-us.com/obj/eden-va2/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\",\"https://sf16.tiktokcdn-us.com/obj/eden-sg/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\",\"https://sf16-va.tiktokcdn-us.com/obj/eden-sg/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\"]},\"anchor_layout_priority\":{\"prefix\":1,\"suffix\":0}}",
+    "animated_image_info": {
+      "effect": 0,
+      "type": 0
+    },
+    "author": {
+      "accept_private_policy": false,
+      "account_labels": null,
+      "ad_cover_url": null,
+      "advance_feature_item_order": null,
+      "advanced_feature_info": null,
+      "authority_status": 0,
+      "avatar_168x168": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:168:168.webp?dr=9638&refresh_token=248d8338&x-expires=1780606800&x-signature=uOgCKtm%2FCgjQ3Hoqc9nCZDsOsis%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:168:168.webp?dr=9638&refresh_token=a18aca2d&x-expires=1780606800&x-signature=fOIHchkWq1HMrlRk9n66wwVR%2BE8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:168:168.jpeg?dr=9638&refresh_token=5d2b89bd&x-expires=1780606800&x-signature=F61PMlmyNHTqErr6HFzY3b8VtQM%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_300x300": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:300:300.webp?dr=9638&refresh_token=3522748d&x-expires=1780606800&x-signature=ba0hAfEdhq3RdH4pAjm6pyJFZIA%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:300:300.webp?dr=9638&refresh_token=34b22ad2&x-expires=1780606800&x-signature=FppjlUlUVZ2imsrVJIRZKwYz87w%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:300:300.jpeg?dr=9638&refresh_token=46879773&x-expires=1780606800&x-signature=4E1DqTgojEwNmMaDSrVg6NSaM%2F8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_larger": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=48c60396&x-expires=1780606800&x-signature=kNyyCLFeQ8XwFVy4rU8VcLQUr2Q%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=0830d479&x-expires=1780606800&x-signature=5%2FZ0ZP47UdSQ2VD9hWlzPhmWXck%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=64635397&x-expires=1780606800&x-signature=ck%2FA8Gbx7I9q9Zg9nKkNqvTBV34%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_medium": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=32026c24&x-expires=1780606800&x-signature=YTO7N99RJ2%2F4i1nPFnYoleCVDlQ%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=3690fc37&x-expires=1780606800&x-signature=DgtYZbRKdziVTeoiFq%2FBlbxSODo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=459fbb8a&x-expires=1780606800&x-signature=r6fD2d%2FScI6ils17igFCiWF84Qk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_thumb": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?biz_tag=musically_video.video_user_cover&dr=9640&idc=useast8&ps=13740610&refresh_token=842ac047&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474&x-expires=1780606800&x-signature=wi9hX5tCmtFr7ihpuGogDwA9wcE%3D",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?biz_tag=musically_video.video_user_cover&dr=9640&idc=useast8&ps=13740610&refresh_token=d32742ee&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474&x-expires=1780606800&x-signature=1h5VgWhR8LoIRjd5j0Ex8hFSPCk%3D",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.jpeg?biz_tag=musically_video.video_user_cover&dr=9640&idc=useast8&ps=13740610&refresh_token=f9a0daca&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474&x-expires=1780606800&x-signature=gj8PXOoZZ7mXwnTJiKHwHIbUWtg%3D"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+      "aweme_count": 0,
+      "bold_fields": null,
+      "can_message_follow_status_list": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "can_set_geofencing": null,
+      "cha_list": null,
+      "comment_filter_status": 0,
+      "comment_setting": 0,
+      "commerce_user_level": 0,
+      "cover_url": null,
+      "custom_verify": "",
+      "cv_level": "",
+      "download_prompt_ts": 0,
+      "enabled_filter_all_comments": false,
+      "enterprise_verify_reason": "",
+      "events": null,
+      "fake_data_info": {},
+      "fb_expire_time": 0,
+      "follow_status": 0,
+      "follower_count": 6434,
+      "follower_status": 0,
+      "followers_detail": null,
+      "following_count": 5544,
+      "friends_status": 0,
+      "geofencing": null,
+      "hide_search": false,
+      "homepage_bottom_toast": null,
+      "ins_id": "",
+      "is_ad_fake": false,
+      "is_block": false,
+      "is_discipline_member": false,
+      "is_mute": 0,
+      "is_mute_lives": 0,
+      "is_mute_non_story_post": 0,
+      "is_mute_story": 0,
+      "is_star": false,
+      "item_list": null,
+      "live_agreement": 0,
+      "live_commerce": false,
+      "live_verify": 0,
+      "mention_status": 1,
+      "mutual_relation_avatars": null,
+      "name_field": "nickname",
+      "need_points": null,
+      "need_recommend": 0,
+      "nickname": "WellnessWithInes",
+      "platform_sync_info": null,
+      "prevent_download": false,
+      "relative_users": null,
+      "reply_with_video_flag": 4,
+      "room_id": 0,
+      "search_highlight": null,
+      "search_user_desc": "wellnesswithines",
+      "search_user_name": "WellnessWithInes",
+      "sec_uid": "MS4wLjABAAAALlIHjDpiR39L90wLDYn8nMMtOXv-sGnO2j9bmLDtOmqlLMGTv9sZPgStJ7XmYAyJ",
+      "secret": 0,
+      "shield_comment_notice": 0,
+      "shield_digg_notice": 0,
+      "shield_edit_field_info": null,
+      "shield_follow_notice": 0,
+      "short_id": "0",
+      "show_image_bubble": false,
+      "special_account": {
+        "special_account_list": null
+      },
+      "special_lock": 1,
+      "status": 1,
+      "stitch_setting": 0,
+      "story_status": 1,
+      "total_favorited": 0,
+      "type_label": null,
+      "uid": "6779422475697570822",
+      "unique_id": "wellnesswithines",
+      "user_all_story_metadata": {
+        "post_type_to_counts": [
+          {
+            "count": 4,
+            "post_type": 1
+          }
+        ],
+        "story_lite_metadata": [
+          {
+            "aweme_type": 0,
+            "expire_at": 1780535443000,
+            "is_sub_only": false,
+            "item_id": 7646970331625688000,
+            "post_type": 1,
+            "viewed": false
+          },
+          {
+            "aweme_type": 0,
+            "expire_at": 1780595468000,
+            "is_sub_only": false,
+            "item_id": 7647228095392419000,
+            "post_type": 1,
+            "viewed": false
+          },
+          {
+            "aweme_type": 61,
+            "expire_at": 1780600820000,
+            "is_sub_only": false,
+            "item_id": 7647251082703359000,
+            "post_type": 1,
+            "viewed": false
+          },
+          {
+            "aweme_type": 45,
+            "expire_at": 1780605220000,
+            "is_sub_only": false,
+            "item_id": 7647269969587162000,
+            "post_type": 1,
+            "viewed": false
+          }
+        ],
+        "user_story_change_time": 1780518824582
+      },
+      "user_canceled": false,
+      "user_mode": 1,
+      "user_now_pack_info": {},
+      "user_period": 0,
+      "user_profile_guide": null,
+      "user_rate": 1,
+      "user_spark_info": {},
+      "user_tags": null,
+      "verification_type": 0,
+      "verify_info": "",
+      "video_icon": {
+        "height": 720,
+        "uri": "",
+        "url_list": [],
+        "url_prefix": null,
+        "width": 720
+      },
+      "white_cover_url": null,
+      "with_commerce_entry": false,
+      "with_shop_entry": false
+    },
+    "author_user_id": 6779422475697571000,
+    "aweme_acl": {
+      "download_general": {
+        "code": 0,
+        "mute": false,
+        "show_type": 2,
+        "transcode": 3
+      },
+      "download_mask_panel": {
+        "code": 0,
+        "mute": false,
+        "show_type": 2,
+        "transcode": 3
+      },
+      "platform_list": null,
+      "press_action_list": null,
+      "share_action_list": null,
+      "share_general": {
+        "code": 0,
+        "mute": false,
+        "show_type": 2,
+        "transcode": 3
+      },
+      "share_list_status": 0
+    },
+    "aweme_id": "7647242979190607117",
+    "aweme_type": 0,
+    "banners": null,
+    "behind_the_song_music_ids": null,
+    "behind_the_song_video_music_ids": null,
+    "bodydance_score": 0,
+    "bottom_products": null,
+    "branded_content_accounts": null,
+    "c2pa_info": {
+      "aigc_src": "",
+      "c2pa_extra_data": "{\"aigc_percentage_type\":0}",
+      "dedup_err": "",
+      "dedup_src": "",
+      "first_aigc_src": "",
+      "first_src": "",
+      "is_capcut": false,
+      "is_tiktok": false,
+      "last_aigc_src": "",
+      "last_src": "",
+      "total_audio": 0,
+      "total_err": 0,
+      "total_img": 0,
+      "total_src": 0,
+      "total_vid": 0,
+      "upload_dur": 0
+    },
+    "cc_template_info": {
+      "author_name": "",
+      "clip_count": 0,
+      "desc": "",
+      "duration_milliseconds": 0,
+      "related_music_id": "",
+      "template_id": ""
+    },
+    "cha_list": [
+      {
+        "author": {
+          "account_labels": null,
+          "ad_cover_url": null,
+          "advance_feature_item_order": null,
+          "advanced_feature_info": null,
+          "bold_fields": null,
+          "can_message_follow_status_list": null,
+          "can_set_geofencing": null,
+          "cha_list": null,
+          "cover_url": null,
+          "events": null,
+          "followers_detail": null,
+          "geofencing": null,
+          "homepage_bottom_toast": null,
+          "item_list": null,
+          "mutual_relation_avatars": null,
+          "need_points": null,
+          "platform_sync_info": null,
+          "relative_users": null,
+          "search_highlight": null,
+          "shield_edit_field_info": null,
+          "type_label": null,
+          "user_profile_guide": null,
+          "user_tags": null,
+          "white_cover_url": null
+        },
+        "banner_list": null,
+        "cha_attrs": null,
+        "cha_name": "magnesiumgummies",
+        "cid": "1705829331999749",
+        "collect_stat": 0,
+        "connect_music": [],
+        "desc": "",
+        "extra_attr": {
+          "is_live": false
+        },
+        "hashtag_profile": "",
+        "is_challenge": 0,
+        "is_commerce": false,
+        "is_pgcshow": false,
+        "schema": "aweme://aweme/challenge/detail?cid=1705829331999749",
+        "search_highlight": null,
+        "share_info": {
+          "bool_persist": 0,
+          "now_invitation_card_image_urls": null,
+          "share_desc": "Check out #magnesiumgummies on TikTok!",
+          "share_desc_info": "Check out #magnesiumgummies on TikTok!",
+          "share_quote": "",
+          "share_signature_desc": "",
+          "share_signature_url": "",
+          "share_title": "It is a becoming a big trend on TikTok now! Click here: magnesiumgummies",
+          "share_title_myself": "",
+          "share_title_other": "",
+          "share_url": "https://www.tiktok.com/tag/magnesiumgummies?_r=1&name=magnesiumgummies&u_code=f0i2j43020kfbg&_d=f3m0ikk29ml46i&share_challenge_id=1705829331999749&sharer_language=en&source=h5_m"
+        },
+        "show_items": null,
+        "sub_type": 0,
+        "type": 1,
+        "use_count": 0,
+        "user_count": 0,
+        "view_count": 0
+      }
+    ],
+    "challenge_position": null,
+    "cmt_swt": false,
+    "collect_stat": 0,
+    "comment_at_tako_info": {
+      "show_tako_account": 0
+    },
+    "comment_config": {
+      "comment_panel_show_tab_config": {
+        "comment_tab_info_config": [
+          {
+            "priority": 100,
+            "tab_id": 2,
+            "tab_name": "like_list"
+          },
+          {
+            "priority": 101,
+            "tab_id": 3,
+            "tab_name": "view_list"
+          },
+          {
+            "priority": -100,
+            "tab_id": 4,
+            "tab_name": "story2viewer_list"
+          },
+          {
+            "priority": 102,
+            "tab_id": 5,
+            "tab_name": "video_auth_page"
+          },
+          {
+            "priority": 11,
+            "tab_id": 11,
+            "tab_name": "ec_reviews_tab"
+          }
+        ],
+        "max_tab_count": 3
+      },
+      "comment_top_bar_component": [
+        {
+          "action": {
+            "click_hot_area_type": 1,
+            "schema_type": 2
+          },
+          "biz_id": "35",
+          "biz_type": 7,
+          "extra": "",
+          "icon": {
+            "is_local": true,
+            "local_type": 0
+          },
+          "name": "ecom_cart",
+          "template_type": 1,
+          "title": {
+            "content": "Root Labs Liposomal Magnesium "
+          },
+          "tracer_info": ""
+        }
+      ],
+      "emoji_recommend_list": null,
+      "long_press_recommend_list": null,
+      "preload": {
+        "preds": "{\"item_post_comment\":0}"
+      },
+      "quick_comment": {
+        "enabled": true,
+        "rec_level": 0
+      },
+      "quick_comment_emoji_recommend_list": null,
+      "social_quick_comment": {
+        "enabled": false,
+        "rec_metrics": {
+          "non_social_enabled": "true",
+          "p_comment": "0",
+          "p_skip": "0",
+          "p_stay_time": "0"
+        }
+      },
+      "zero_comment_button_config": {
+        "background_url": {
+          "url_list": [
+            "https://sf16-muse-va.ibytedtos.com/obj/search-static-maliva/maliva/gn6gf8xt1757574524464"
+          ],
+          "url_prefix": null
+        },
+        "background_url_for_black": {
+          "url_list": [
+            "https://sf16-muse-va.ibytedtos.com/obj/search-static-maliva/maliva/x9tcc9941757574581693"
+          ],
+          "url_prefix": null
+        },
+        "image_type": 1,
+        "zero_comment_button_enable": true,
+        "zero_comment_button_main_text": "Start the conversation",
+        "zero_comment_button_text": "Comment"
+      }
+    },
+    "comment_topbar_info": null,
+    "commerce_config_data": null,
+    "commerce_info": {
+      "ad_source": 1,
+      "adv_promotable": true,
+      "auction_ad_invited": false,
+      "bc_label_test_text": "Creator earns commission",
+      "branded_content_type": 7,
+      "is_diversion_ad": 0,
+      "organic_log_extra": "{\"req_id\":\"20260603214803690E66F68A95DB102FFC\"}",
+      "with_comment_filter_words": false
+    },
+    "content_desc": "",
+    "content_desc_extra": [],
+    "content_level": 1,
+    "content_model": {
+      "custom_biz": {
+        "aweme_trace": "20260603214803690E66F68A95DB102FFC",
+        "high_quality_boost_info": {
+          "description": "",
+          "is_high_quality_post": false,
+          "link": ""
+        },
+        "high_quality_boost_info_v2": {}
+      },
+      "standard_biz": {
+        "ai_comment_photo": {
+          "enable_comment": true
+        },
+        "e_commerce": {
+          "ttec_content_tag": {
+            "recommendation_tag_consumer_str": "",
+            "recommendation_tag_creator_str": ""
+          }
+        },
+        "local_alliance_info": {
+          "alliance_item_label_text": "",
+          "alliance_item_label_type": 0
+        },
+        "tts_voice_info": {
+          "tts_voice_attr": "[]",
+          "tts_voice_reuse_params": "[{\"start_time\":0,\"end_time\":31766,\"transform_x\":-0.3646000027656555,\"transform_y\":-1.1343998908996582,\"scale\":0.3932,\"rotation\":0,\"layer\":0,\"text_str\":\"magnesium gummies for sleep, magnesium gummies for women over 50, stress relief gummies, liposomal magnesium gummies, magnesium for sleep support, magnesium and ashwagandha gummies, nighttime wellness gummies, magnesium for muscle relaxation, gummies for stress support, women over 60 wellness, sleep support supplements, magnesium beadlet technology, high absorption magnesium, better sleep routine, nighttime stress relief, magnesium with l-theanine, healthy aging supplements, magnesium for nervous system, women’s wellness products, magnesium for tired women, clean magnesium gummies, vegan magnesium supplement, magnesium for deep sleep, nighttime calm gummies, magnesium support for stress, gummies for relaxation, sleep support for women, wellness routine over 50, magnesium recovery gummies, magnesium supplement for women, tired and stressed support, healthy sleep habits, nighttime supplement routine, magnesium for body tension, magnesium for wellness routine, aging well supplements, magnesium for overnight stress, stress support for women, wellness with ines, bedtime gummies, prebiotic magnesium gummies, magnesium for calming support, chicory inulin gummies, women’s nighttime supplements, magnesium sleep formula, KSM-66 ashwagandha gummies, magnesium nighttime recovery, easy bedtime supplement, magnesium for overwhelmed women, natural stress support gummies\\n Paste these as text and slide off screen.\\n\",\"bg_mode\":1,\"color\":-1,\"align\":0,\"font_resource_id\":\"6792500966827495950\",\"text_style\":0,\"border_color\":\"0x000000\",\"voice_resource_id\":\"\",\"speaker_id\":\"\",\"is_voice_clone\":false,\"start_x\":16.1432,\"start_y\":0.0655,\"stream_speaker_id\":\"\"}]"
+        },
+        "vc_filter_info": {
+          "vc_filter_attr": "[]"
+        }
+      }
+    },
+    "content_original_type": 1,
+    "content_size_type": 1,
+    "content_type": "video",
+    "cover_labels": null,
+    "create_time": 1780512537,
+    "creation_info": {
+      "creation_used_functions": [
+        "high_quality_upload",
+        "select_music",
+        "editor_pro",
+        "text"
+      ]
+    },
+    "creator_ai_comment": {
+      "eligible_video": false,
+      "has_ai_topic": false,
+      "not_eligible_reason": 213
+    },
+    "desc": "The constant stress and interrupted sleep finally caught up with me. These magnesium gummies have been one of the easiest changes I’ve made for better sleep support and stress relief. I love that they also include ashwagandha and L-theanine without added sugar or junk fillers.  #magnesiumgummies #sleepsupport #StressRelief #wellnessover50 #tiktokshopspringglowup ",
+    "desc_language": "en",
+    "disable_search_trending_bar": false,
+    "distance": "",
+    "distribute_type": 1,
+    "ecosystem_perception_enhancement": null,
+    "follow_up_item_id_groups": "",
+    "follow_up_publish_from_id": -1,
+    "geofencing": null,
+    "geofencing_regions": null,
+    "green_screen_materials": null,
+    "group_id": "7647242979190607117",
+    "group_id_list": {
+      "GroupdIdList0": null,
+      "GroupdIdList1": [
+        7647242979190607000
+      ]
+    },
+    "has_danmaku": false,
+    "has_ever_advertised": true,
+    "has_promote_entry": 1,
+    "has_vs_entry": false,
+    "have_dashboard": false,
+    "hybrid_label": null,
+    "image_infos": null,
+    "interact_permission": {
+      "allow_adding_as_post": {
+        "status": 0
+      },
+      "allow_adding_to_story": 0,
+      "allow_create_sticker": {
+        "status": 2
+      },
+      "allow_story_switch_to_post": {
+        "status": 1
+      },
+      "duet": 0,
+      "duet_privacy_setting": 0,
+      "stitch": 0,
+      "stitch_privacy_setting": 0,
+      "upvote": 0
+    },
+    "interaction_stickers": [
+      {
+        "attr": "",
+        "index": 0,
+        "is_non_global": false,
+        "is_non_global_v2": false,
+        "material_index": 0,
+        "text_info": "magnesium gummies for sleep, magnesium gummies for women over 50, stress relief gummies, liposomal magnesium gummies, magnesium for sleep support, magnesium and ashwagandha gummies, nighttime wellness gummies, magnesium for muscle relaxation, gummies for stress support, women over 60 wellness, sleep support supplements, magnesium beadlet technology, high absorption magnesium, better sleep routine, nighttime stress relief, magnesium with l-theanine, healthy aging supplements, magnesium for nervous system, women’s wellness products, magnesium for tired women, clean magnesium gummies, vegan magnesium supplement, magnesium for deep sleep, nighttime calm gummies, magnesium support for stress, gummies for relaxation, sleep support for women, wellness routine over 50, magnesium recovery gummies, magnesium supplement for women, tired and stressed support, healthy sleep habits, nighttime supplement routine, magnesium for body tension, magnesium for wellness routine, aging well supplements, magnesium for overnight stress, stress support for women, wellness with ines, bedtime gummies, prebiotic magnesium gummies, magnesium for calming support, chicory inulin gummies, women’s nighttime supplements, magnesium sleep formula, KSM-66 ashwagandha gummies, magnesium nighttime recovery, easy bedtime supplement, magnesium for overwhelmed women, natural stress support gummies\n Paste these as text and slide off screen.\n",
+        "track_info": "[{\"x\":0.3177,\"end_time\":31766.666,\"y\":1.0672,\"h\":0.0655,\"start_time\":0,\"isRatioCoord\":true,\"r\":0,\"w\":16.1426,\"s\":0.3932}]",
+        "type": 18
+      }
+    ],
+    "is_ads": false,
+    "is_description_translatable": true,
+    "is_hash_tag": 1,
+    "is_nff_or_nr": false,
+    "is_on_this_day": 0,
+    "is_paid_content": false,
+    "is_pgcshow": false,
+    "is_preview": 0,
+    "is_relieve": false,
+    "is_text_sticker_translatable": true,
+    "is_title_translatable": false,
+    "is_top": 0,
+    "is_vr": false,
+    "item_allow_ai_remix": 1,
+    "item_comment_settings": 0,
+    "item_duet": 0,
+    "item_react": 0,
+    "item_stitch": 0,
+    "label_top": {
+      "height": 720,
+      "uri": "tiktok-obj/1598708589477025.PNG",
+      "url_list": [
+        "https://p16-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+        "https://p19-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+        "https://p16-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.jpeg?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+      ],
+      "url_prefix": null,
+      "width": 720
+    },
+    "label_top_text": null,
+    "long_video": null,
+    "main_arch_common": "",
+    "mask_infos": [],
+    "meme_reg_info": {},
+    "misc_info": "{}",
+    "muf_comment_info_v2": null,
+    "music": {
+      "album": "",
+      "allow_offline_music_to_detail_page": false,
+      "artists": [],
+      "audition_duration": 31,
+      "author": "WellnessWithInes",
+      "author_deleted": false,
+      "author_position": null,
+      "avatar_medium": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=32026c24&x-expires=1780606800&x-signature=YTO7N99RJ2%2F4i1nPFnYoleCVDlQ%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=3690fc37&x-expires=1780606800&x-signature=DgtYZbRKdziVTeoiFq%2FBlbxSODo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=459fbb8a&x-expires=1780606800&x-signature=r6fD2d%2FScI6ils17igFCiWF84Qk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "avatar_thumb": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=d32742ee&x-expires=1780606800&x-signature=1h5VgWhR8LoIRjd5j0Ex8hFSPCk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=842ac047&x-expires=1780606800&x-signature=wi9hX5tCmtFr7ihpuGogDwA9wcE%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=067643f8&x-expires=1780606800&x-signature=k85L78kiHrsKo0qWB%2FbWimOgXy8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "binded_challenge_id": 0,
+      "can_be_stitched": true,
+      "can_not_reuse": false,
+      "collect_stat": 0,
+      "commercial_right_type": 2,
+      "cover_large": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=0830d479&x-expires=1780606800&x-signature=5%2FZ0ZP47UdSQ2VD9hWlzPhmWXck%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.webp?dr=9640&refresh_token=48c60396&x-expires=1780606800&x-signature=kNyyCLFeQ8XwFVy4rU8VcLQUr2Q%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=74c0ae03&x-expires=1780606800&x-signature=NdCPZ4xoZPbVQsblNxPKbHnhJ18%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_medium": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=32026c24&x-expires=1780606800&x-signature=YTO7N99RJ2%2F4i1nPFnYoleCVDlQ%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.webp?dr=9640&refresh_token=3690fc37&x-expires=1780606800&x-signature=DgtYZbRKdziVTeoiFq%2FBlbxSODo%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:720:720.jpeg?dr=9640&refresh_token=459fbb8a&x-expires=1780606800&x-signature=r6fD2d%2FScI6ils17igFCiWF84Qk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "cover_thumb": {
+        "height": 720,
+        "uri": "tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=d32742ee&x-expires=1780606800&x-signature=1h5VgWhR8LoIRjd5j0Ex8hFSPCk%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.webp?dr=9640&refresh_token=842ac047&x-expires=1780606800&x-signature=wi9hX5tCmtFr7ihpuGogDwA9wcE%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/71de08ca831fc2bae9e151d4e67eefc3~tplv-tiktokx-cropcenter:100:100.jpeg?dr=9640&refresh_token=067643f8&x-expires=1780606800&x-signature=k85L78kiHrsKo0qWB%2FbWimOgXy8%3D&t=4d5b0474&ps=13740610&shp=d05b14bd&shcp=34ff8df6&idc=useast8"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "create_time": 1780512539,
+      "dmv_auto_show": false,
+      "duration": 31,
+      "duration_high_precision": {
+        "audition_duration_precision": 31.817125,
+        "duration_precision": 31.817125,
+        "shoot_duration_precision": 31.817125,
+        "video_duration_precision": 31.817125
+      },
+      "external_song_info": [],
+      "extra": "{\"amplitude_peak\":0,\"beats\":{},\"can_read\":true,\"can_reuse\":true,\"erase_type\":0,\"erase_uid\":0,\"extract_item_id\":7647242979190607117,\"from_user_id\":7577813403083998221,\"full_song_beat_info\":{},\"full_song_beats\":{},\"has_edited\":0,\"is_batch_take_down_music\":false,\"is_ugc_mapping\":false,\"is_used\":0,\"loudness_lufs\":0,\"music_vid\":\"v12942gd0000d8g7e6nog65ndfb37ph0\",\"owner_id\":6779422475697570822,\"resource_status\":0,\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0}",
+      "has_commerce_right": true,
+      "has_commerce_right_strict": true,
+      "has_human_voice": true,
+      "id": 7647243033884364000,
+      "id_str": "7647243033884363534",
+      "is_audio_url_with_cookie": false,
+      "is_author_artist": false,
+      "is_commerce_music": true,
+      "is_commerce_music_strict": true,
+      "is_matched_metadata": false,
+      "is_original": false,
+      "is_original_sound": true,
+      "is_pgc": false,
+      "is_play_music": false,
+      "is_shooting_allow": true,
+      "log_extra": "{\"meta_song_matched_type\":\"not_found\",\"ttm_matched_type\":\"\",\"ttm_track_id\":\"\",\"matched_meta_song_id\":\"\",\"vid\":\"\",\"owner_id\":\"\"}",
+      "lyric_short_position": null,
+      "meme_song_info": {},
+      "mid": "7647243033884363534",
+      "multi_bit_rate_play_info": null,
+      "music_group_use_count": 0,
+      "music_ugid_use_count": 0,
+      "mute_share": false,
+      "mute_type": 0,
+      "offline_desc": "",
+      "owner_handle": "wellnesswithines",
+      "owner_id": "6779422475697570822",
+      "owner_nickname": "WellnessWithInes",
+      "play_url": {
+        "height": 720,
+        "uri": "https://sf16.tiktokcdn-us.com/obj/ies-music-tx/7647243097461607182.mp3",
+        "url_list": [
+          "https://sf16.tiktokcdn-us.com/obj/ies-music-tx/7647243097461607182.mp3"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "position": null,
+      "prevent_download": false,
+      "preview_end_time": 0,
+      "preview_start_time": 0,
+      "recommend_status": 100,
+      "search_highlight": null,
+      "sec_uid": "MS4wLjABAAAALlIHjDpiR39L90wLDYn8nMMtOXv-sGnO2j9bmLDtOmqlLMGTv9sZPgStJ7XmYAyJ",
+      "shoot_duration": 31,
+      "source_platform": 72,
+      "status": 1,
+      "tag_list": null,
+      "tag_list_v2": null,
+      "title": "original sound - wellnesswithines",
+      "tt_to_dsp_song_infos": null,
+      "uncert_artists": null,
+      "user_count": 1,
+      "video_duration": 31
+    },
+    "music_begin_time_in_ms": 0,
+    "music_end_time_in_ms": 31766,
+    "music_selected_from": "original",
+    "music_title_style": 1,
+    "music_volume": "0.000000",
+    "need_trim_step": false,
+    "need_vs_entry": false,
+    "nickname_position": null,
+    "no_selected_music": false,
+    "operator_boost_info": null,
+    "origin_comment_ids": null,
+    "origin_volume": "50.000000",
+    "original_client_text": {
+      "markup_text": "The constant stress and interrupted sleep finally caught up with me. These magnesium gummies have been one of the easiest changes I’ve made for better sleep support and stress relief. I love that they also include ashwagandha and L-theanine without added sugar or junk fillers.  <h id=\"1\">#magnesiumgummies</h> <h id=\"2\">#sleepsupport</h> <h id=\"3\">#StressRelief</h> <h id=\"4\">#wellnessover50</h> <h id=\"26\">#tiktokshopspringglowup</h> ",
+      "text_extra": [
+        {
+          "hashtag_id": "1705829331999749",
+          "hashtag_name": "magnesiumgummies",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "1",
+          "type": 1,
+          "user_id": ""
+        },
+        {
+          "hashtag_id": "1645896043405317",
+          "hashtag_name": "sleepsupport",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "2",
+          "type": 1,
+          "user_id": ""
+        },
+        {
+          "hashtag_id": "17146",
+          "hashtag_name": "stressrelief",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "3",
+          "type": 1,
+          "user_id": ""
+        },
+        {
+          "hashtag_id": "1708916803620869",
+          "hashtag_name": "wellnessover50",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "4",
+          "type": 1,
+          "user_id": ""
+        },
+        {
+          "hashtag_id": "7468199166716411947",
+          "hashtag_name": "tiktokshopspringglowup",
+          "is_commerce": false,
+          "sec_uid": "",
+          "tag_id": "26",
+          "type": 1,
+          "user_id": ""
+        }
+      ]
+    },
+    "paid_content_info": {
+      "paid_collection_id": 0
+    },
+    "picked_users": [],
+    "playlist_blocked": false,
+    "poi_re_tag_signal": 0,
+    "position": null,
+    "prevent_download": false,
+    "products_info": null,
+    "promote": {
+      "extra": "{\"is_self_post\":false,\"page_source\":\"search\",\"share_panel_icon_text_key\":\"\",\"store_country_code\":\"US\",\"traffic_level\":0}",
+      "is_show_video_view": false,
+      "promote_traffic_tag": {
+        "need_track": false,
+        "traffic_level": 0,
+        "version": "2025v1"
+      },
+      "video_view_count": 0,
+      "video_view_schema": ""
+    },
+    "promote_capcut_toggle": 0,
+    "promote_icon_text": "Promote",
+    "promote_toast": "",
+    "promote_toast_key": "",
+    "question_list": null,
+    "quick_reply_emojis": [
+      "😍",
+      "😂",
+      "😳"
+    ],
+    "rate": 12,
+    "reference_tts_voice_ids": null,
+    "reference_voice_filter_ids": null,
+    "region": "US",
+    "retry_type": 0,
+    "right_products": null,
+    "risk_infos": {
+      "content": "",
+      "risk_sink": false,
+      "type": 0,
+      "vote": false,
+      "warn": false
+    },
+    "search_desc": "...magnesium gummies have been one of the easiest changes I’ve made for better sleep support and stress relief. I love that they also include ashwagandha and L-theanine without added sugar or junk fillers.  #magnesiumgummies #sleepsupport #StressRelief #wellnessover50 #tiktokshopspringglowup ",
+    "search_highlight": [
+      {
+        "field": "search_desc",
+        "positions": [
+          {
+            "begin": 3,
+            "end": 12
+          }
+        ]
+      }
+    ],
+    "share_info": {
+      "bool_persist": 0,
+      "now_invitation_card_image_urls": null,
+      "share_desc": "Check out WellnessWithInes's video! #TikTok",
+      "share_desc_info": "TikTok: Make Every Second CountCheck out WellnessWithInes’s video! #TikTok > ",
+      "share_link_desc": "",
+      "share_quote": "",
+      "share_signature_desc": "",
+      "share_signature_url": "",
+      "share_title": "Check out WellnessWithInes’s video! #TikTok > ",
+      "share_title_myself": "",
+      "share_title_other": "",
+      "share_url": "https://www.tiktok.com/@wellnesswithines/video/7647242979190607117?_r=1&u_code=f0i2j43020kfbg&preview_pb=0&sharer_language=en&_d=f3m0ikk29ml46i&ec_shared_reflux_dynamic_params=%7B%22placeholder_material_id%22%3A%227647242979190607117%22%2C%22placeholder_origin_cover%22%3A%22https%253A%252F%252Fp16-common-sign.tiktokcdn-us.com%252Ftos-useast5-p-0068-tx%252FoIGaIHALFQ0eZjCAacIQDrQOYA7DGefCkjWUHA~tplv-tiktok-shrink%253A640%253A640.webp%253Fdr%253D9632%2526refresh_token%253Db04bade0%2526x-expires%253D1812056400%2526x-signature%253DTC9l0ssGdhh2lBDqsvbfmhU7Y7U%25253D%2526t%253D4d5b0474%2526ps%253D13740610%2526shp%253Dd05b14bd%2526shcp%253D34ff8df6%2526idc%253Duseast8%2526s%253DSEARCH%22%2C%22placeholder_product_id%22%3A%221729477768109462617%22%2C%22placeholder_video_id%22%3A%227647242979190607117%22%7D&ec_shared_reflux_scene=shop_tab_feed&share_item_id=7647242979190607117&source=h5_m",
+      "whatsapp_desc": "Download TikTok and watch more fun videos:"
+    },
+    "share_url": "https://www.tiktok.com/@wellnesswithines/video/7647242979190607117?_r=1&u_code=f0i2j43020kfbg&preview_pb=0&sharer_language=en&_d=f3m0ikk29ml46i&ec_shared_reflux_dynamic_params=%7B%22placeholder_material_id%22%3A%227647242979190607117%22%2C%22placeholder_origin_cover%22%3A%22https%253A%252F%252Fp16-common-sign.tiktokcdn-us.com%252Ftos-useast5-p-0068-tx%252FoIGaIHALFQ0eZjCAacIQDrQOYA7DGefCkjWUHA~tplv-tiktok-shrink%253A640%253A640.webp%253Fdr%253D9632%2526refresh_token%253Db04bade0%2526x-expires%253D1812056400%2526x-signature%253DTC9l0ssGdhh2lBDqsvbfmhU7Y7U%25253D%2526t%253D4d5b0474%2526ps%253D13740610%2526shp%253Dd05b14bd%2526shcp%253D34ff8df6%2526idc%253Duseast8%2526s%253DSEARCH%22%2C%22placeholder_product_id%22%3A%221729477768109462617%22%2C%22placeholder_video_id%22%3A%227647242979190607117%22%7D&ec_shared_reflux_scene=shop_tab_feed&share_item_id=7647242979190607117&source=h5_m",
+    "shoot_tab_name": "upload",
+    "smart_search_info": {
+      "ai_overview_intent_type": 0,
+      "ask_tako_intent_type": 0,
+      "find_similar_intent_type": 0,
+      "related_videos_intent_type": 0,
+      "title_smart_search_panel_type": 0
+    },
+    "social_interaction_blob": {
+      "auxiliary_model_content": "ChIKBPCfmI0KBPCfmIIKBPCfmLMaBAoAEgA="
+    },
+    "solaria_profile": {
+      "profile": "{\"PACK_VOD:audio_effect_info_ios\":\"{\\\"5\\\": 4.50122050385041, \\\"1\\\": 4.501232790581582, \\\"0\\\": 4.501213161573366}\",\"PACK_VOD:audio_loudness_info_android\":\"{\\\"1\\\": -0.00017795492658898536, \\\"2\\\": -0.0004655208195537142, \\\"-1\\\": -0.00028031366907702314}\",\"PACK_VOD:audio_loudness_info_ios\":\"{\\\"1\\\": 0.0003778119651611899, \\\"2\\\": 0.0006627468297919544, \\\"-1\\\": 8.552916873196022e-05}\",\"PACK_VOD:vod_diversity_tier3\":\"10096\",\"play_time_prob_dist\":\"[800,0.6245,3916.8435]\"}"
+    },
+    "sort_label": "",
+    "statistics": {
+      "aweme_id": "7647242979190607117",
+      "collect_count": 0,
+      "comment_count": 0,
+      "digg_count": 1,
+      "download_count": 0,
+      "forward_count": 0,
+      "lose_comment_count": 0,
+      "lose_count": 0,
+      "play_count": 10,
+      "repost_count": 0,
+      "share_count": 0,
+      "whatsapp_share_count": 0
+    },
+    "status": {
+      "allow_comment": true,
+      "allow_share": true,
+      "aweme_id": "7647242979190607117",
+      "download_status": 0,
+      "in_reviewing": false,
+      "is_delete": false,
+      "is_prohibited": false,
+      "private_status": 0,
+      "review_result": {
+        "review_status": 0
+      },
+      "reviewed": 1,
+      "self_see": false
+    },
+    "support_danmaku": false,
+    "survey_info": null,
+    "tako_bubble_info": {
+      "tako_bubble_enable": false
+    },
+    "text_extra": [
+      {
+        "end": 296,
+        "hashtag_id": "1705829331999749",
+        "hashtag_name": "magnesiumgummies",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 279,
+        "tag_id": "1",
+        "type": 1,
+        "user_id": ""
+      },
+      {
+        "end": 310,
+        "hashtag_id": "1645896043405317",
+        "hashtag_name": "sleepsupport",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 297,
+        "tag_id": "2",
+        "type": 1,
+        "user_id": ""
+      },
+      {
+        "end": 324,
+        "hashtag_id": "17146",
+        "hashtag_name": "stressrelief",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 311,
+        "tag_id": "3",
+        "type": 1,
+        "user_id": ""
+      },
+      {
+        "end": 340,
+        "hashtag_id": "1708916803620869",
+        "hashtag_name": "wellnessover50",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 325,
+        "tag_id": "4",
+        "type": 1,
+        "user_id": ""
+      },
+      {
+        "end": 364,
+        "hashtag_id": "7468199166716411947",
+        "hashtag_name": "tiktokshopspringglowup",
+        "is_commerce": false,
+        "sec_uid": "",
+        "start": 341,
+        "tag_id": "26",
+        "type": 1,
+        "user_id": ""
+      }
+    ],
+    "text_sticker_major_lang": "en",
+    "title_language": "un",
+    "tns_ue_feed_info": {
+      "footnote": {
+        "can_add_footnote": 0,
+        "pending_count": 0
+      }
+    },
+    "ttec_suggest_words": {
+      "ttec_suggest_words": null
+    },
+    "tts_voice_ids": null,
+    "ttt_product_recall_type": -1,
+    "uniqid_position": null,
+    "used_full_song": false,
+    "user_digged": 0,
+    "video": {
+      "CoverTsp": 0,
+      "ai_dynamic_cover": {
+        "uri": "tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.image?dr=8606&refresh_token=3a926b5c&x-expires=1780606800&x-signature=baJM6RMOQjCSk7srRzt%2FzpamYTk%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.image?dr=8606&refresh_token=de1d21e2&x-expires=1780606800&x-signature=oJWQyDaSbNSbMx%2BqgAiV52HnBvY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=8bf16ddd&x-expires=1780606800&x-signature=cSF1NcQ8TBK19EZTMvrz%2Bi1YwrY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null
+      },
+      "ai_dynamic_cover_bak": {
+        "uri": "tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.image?dr=8606&refresh_token=3a926b5c&x-expires=1780606800&x-signature=baJM6RMOQjCSk7srRzt%2FzpamYTk%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.image?dr=8606&refresh_token=de1d21e2&x-expires=1780606800&x-signature=oJWQyDaSbNSbMx%2BqgAiV52HnBvY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=8bf16ddd&x-expires=1780606800&x-signature=cSF1NcQ8TBK19EZTMvrz%2Bi1YwrY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null
+      },
+      "animated_cover": {
+        "uri": "tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA",
+        "url_list": [
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.image?dr=8606&refresh_token=3a926b5c&x-expires=1780606800&x-signature=baJM6RMOQjCSk7srRzt%2FzpamYTk%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.image?dr=8606&refresh_token=de1d21e2&x-expires=1780606800&x-signature=oJWQyDaSbNSbMx%2BqgAiV52HnBvY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oMYkBfhDDDIqFGjEhgEdHLIxIBSINgCgfvRGVA~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=8bf16ddd&x-expires=1780606800&x-signature=cSF1NcQ8TBK19EZTMvrz%2Bi1YwrY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=dynamic_cover"
+        ],
+        "url_prefix": null
+      },
+      "big_thumbs": [],
+      "bit_rate": [
+        {
+          "HDR_bit": "",
+          "HDR_type": "",
+          "bit_rate": 540543,
+          "dub_infos": null,
+          "fid_profile_labels": "{\"srqa3_0_ori\":\"50\",\"srqa3_0_srv1\":\"55\"}",
+          "fps": 26,
+          "gear_name": "adapt_lowest_1080_1",
+          "is_bytevc1": 1,
+          "play_addr": {
+            "data_size": 2147917,
+            "file_cs": "c:0-26376-7f3d",
+            "file_hash": "e960feb9fbe083500438ed65df64634b",
+            "height": 1920,
+            "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+            "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_bytevc1_1080p_540543",
+            "url_list": [
+              "https://v16m.tiktokcdn-us.com/88b8b2eb839219b246592347c3930a59/6a20f593/video/tos/useast5/tos-useast5-pve-0068-tx/oEBiRDDnIEHfVCCjgNFDSwhEQgfFIEqCDEgAZh/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=527&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZGc7NDZlZDg6OThkaDNkZkBpMzRmank5cnI6OzMzZzczNEAtMGEvLi0zNl8xLi5jLzEzYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://v19.tiktokcdn-us.com/5559462d8d7267bf19814c0ac374d308/6a20f593/video/tos/useast5/tos-useast5-pve-0068-tx/oEBiRDDnIEHfVCCjgNFDSwhEQgfFIEqCDEgAZh/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=527&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZGc7NDZlZDg6OThkaDNkZkBpMzRmank5cnI6OzMzZzczNEAtMGEvLi0zNl8xLi5jLzEzYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=6c4a20fe1a1546b7956a0b1321d83d0a&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmMxN2RkNDYwNTA5NWE0YTkzZmYyOTU4ZWQyNzJjZGY4&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+            ],
+            "url_prefix": null,
+            "width": 1080
+          },
+          "quality_type": 2,
+          "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 206985}, {\\\"time\\\": 2, \\\"offset\\\": 267076}, {\\\"time\\\": 3, \\\"offset\\\": 348313}, {\\\"time\\\": 4, \\\"offset\\\": 432312}, {\\\"time\\\": 5, \\\"offset\\\": 496760}, {\\\"time\\\": 10, \\\"offset\\\": 1007862}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 99.627, \\\"v960\\\": 99.719, \\\"v864\\\": 99.827, \\\"v720\\\": 99.834}, \\\"ori\\\": {\\\"v1080\\\": 95.083, \\\"v960\\\": 95.369, \\\"v864\\\": 95.961, \\\"v720\\\": 96.557}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"30a14aa807aafac19af45aba397e294e\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":96350}"
+        },
+        {
+          "HDR_bit": "",
+          "HDR_type": "",
+          "bit_rate": 396857,
+          "dub_infos": null,
+          "fid_profile_labels": "{\"srqa3_0_srv1\":\"0\",\"srqa3_0_ori\":\"0\"}",
+          "fps": 26,
+          "gear_name": "adapt_lower_720_1",
+          "is_bytevc1": 1,
+          "play_addr": {
+            "data_size": 1576961,
+            "file_cs": "c:0-26377-613e",
+            "file_hash": "c6e718322cbd4fda5b99efdc335dc581",
+            "height": 1280,
+            "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+            "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_bytevc1_720p_396857",
+            "url_list": [
+              "https://v16m.tiktokcdn-us.com/7c30ffc50e046ed01bc672be5392001f/6a20f593/video/tos/useast5/tos-useast5-ve-0068c004-tx/oYhQkQDIGGerOCODAIe5A4gAFLaHDUHIVeAjMB/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=387&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ODY2ZzM6PDo5ZzlpN2g0OEBpMzRmank5cnI6OzMzZzczNEAtMi5fYWA1NmMxYDQ1M2EvYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://v19.tiktokcdn-us.com/76c3cc3236e8841629547c8175e7e6c7/6a20f593/video/tos/useast5/tos-useast5-ve-0068c004-tx/oYhQkQDIGGerOCODAIe5A4gAFLaHDUHIVeAjMB/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=387&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ODY2ZzM6PDo5ZzlpN2g0OEBpMzRmank5cnI6OzMzZzczNEAtMi5fYWA1NmMxYDQ1M2EvYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=25d16e847fc64df69789c7d0bd135305&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjJlNGNlMjI5NDhjMTY2YjM2ZWJmZTc1ZWVhMTA0NTg1&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+            ],
+            "url_prefix": null,
+            "width": 720
+          },
+          "quality_type": 14,
+          "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 155752}, {\\\"time\\\": 2, \\\"offset\\\": 198814}, {\\\"time\\\": 3, \\\"offset\\\": 256980}, {\\\"time\\\": 4, \\\"offset\\\": 317253}, {\\\"time\\\": 5, \\\"offset\\\": 363694}, {\\\"time\\\": 10, \\\"offset\\\": 731046}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 97.978, \\\"v960\\\": 98.709, \\\"v864\\\": 99.311, \\\"v720\\\": 99.684}, \\\"ori\\\": {\\\"v1080\\\": 87.897, \\\"v960\\\": 90.856, \\\"v864\\\": 92.231, \\\"v720\\\": 95.23}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"30a14aa807aafac19af45aba397e294e\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":96350}"
+        },
+        {
+          "HDR_bit": "",
+          "HDR_type": "",
+          "bit_rate": 333731,
+          "dub_infos": null,
+          "fid_profile_labels": "{\"srqa3_0_ori\":\"0\",\"srqa3_0_srv1\":\"0\"}",
+          "fps": 26,
+          "gear_name": "adapt_540_1",
+          "is_bytevc1": 1,
+          "play_addr": {
+            "data_size": 1326123,
+            "file_cs": "c:0-26377-1d92",
+            "file_hash": "74b9bd9afcc1115f86b28c2f7ba93cef",
+            "height": 1024,
+            "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+            "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_bytevc1_540p_333731",
+            "url_list": [
+              "https://v16m.tiktokcdn-us.com/dd64f86d063661e8b86fb0ce6e20e290/6a20f593/video/tos/useast5/tos-useast5-ve-0068c002-tx/owZEgfHgCgGRD4BEQjfEAhBSnDIFI0YDqhVNQ8/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=325&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZTg1NTQ4MzQ8OTtlNWU2ZEBpMzRmank5cnI6OzMzZzczNEBhNTFjYDIvNS4xNjQ1LTI2YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://v19.tiktokcdn-us.com/fb31d1d653b01341830cba3170f44d05/6a20f593/video/tos/useast5/tos-useast5-ve-0068c002-tx/owZEgfHgCgGRD4BEQjfEAhBSnDIFI0YDqhVNQ8/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=325&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZTg1NTQ4MzQ8OTtlNWU2ZEBpMzRmank5cnI6OzMzZzczNEBhNTFjYDIvNS4xNjQ1LTI2YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=9a530b827b984619812055c1f24285db&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjdiOWZlYzc2MWY0NTExNzIyMThmMzg4NTc4ZTk1YTc0&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+            ],
+            "url_prefix": null,
+            "width": 576
+          },
+          "quality_type": 28,
+          "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 134630}, {\\\"time\\\": 2, \\\"offset\\\": 167718}, {\\\"time\\\": 3, \\\"offset\\\": 214307}, {\\\"time\\\": 4, \\\"offset\\\": 261692}, {\\\"time\\\": 5, \\\"offset\\\": 298444}, {\\\"time\\\": 10, \\\"offset\\\": 618536}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 94.988, \\\"v960\\\": 96.887, \\\"v864\\\": 97.522, \\\"v720\\\": 98.782}, \\\"ori\\\": {\\\"v1080\\\": 84.159, \\\"v960\\\": 87.37, \\\"v864\\\": 88.873, \\\"v720\\\": 92.184}}}\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"7b5bd25ff79ae5a2949ae5d3f811a095\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":64233}"
+        },
+        {
+          "HDR_bit": "",
+          "HDR_type": "",
+          "bit_rate": 332083,
+          "dub_infos": null,
+          "fid_profile_labels": "{\"srqa3_0_ori\":\"0\",\"srqa3_0_srv1\":\"0\"}",
+          "fps": 26,
+          "gear_name": "lowest_540_0",
+          "is_bytevc1": 0,
+          "play_addr": {
+            "data_size": 1319494,
+            "file_cs": "c:0-26149-a779",
+            "file_hash": "7603247e4ad496382f3a779ff2b0af26",
+            "height": 1024,
+            "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+            "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_h264_540p_332083",
+            "url_list": [
+              "https://v16m.tiktokcdn-us.com/a60eb686daef9ba4189b2d4c9e832819/6a20f593/video/tos/useast5/tos-useast5-pve-0068-tx/oARg8DhjAfQEhQyqgHSFEVCIIBDfiBagMgDdEN/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=324&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZDs2NTdmNTM1aGg6aWU0ZEBpMzRmank5cnI6OzMzZzczNEAxMTFeXmI2Nl8xMy8vNTZgYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://v19.tiktokcdn-us.com/dcb28f406180e5328c7aa6a2f6864825/6a20f593/video/tos/useast5/tos-useast5-pve-0068-tx/oARg8DhjAfQEhQyqgHSFEVCIIBDfiBagMgDdEN/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=324&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZDs2NTdmNTM1aGg6aWU0ZEBpMzRmank5cnI6OzMzZzczNEAxMTFeXmI2Nl8xMy8vNTZgYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+              "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=ca918b2f276e4eb29092eca4a243484a&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjRiNGE0NzFlOGY4NjBhYzFiYWRkOTY2YTY5NGZhZDIz&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+            ],
+            "url_prefix": null,
+            "width": 576
+          },
+          "quality_type": 25,
+          "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 118446}, {\\\"time\\\": 2, \\\"offset\\\": 166282}, {\\\"time\\\": 3, \\\"offset\\\": 212212}, {\\\"time\\\": 4, \\\"offset\\\": 256107}, {\\\"time\\\": 5, \\\"offset\\\": 295168}, {\\\"time\\\": 10, \\\"offset\\\": 619469}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 85.634, \\\"v960\\\": 87.518, \\\"v864\\\": 90.575, \\\"v720\\\": 92.527}, \\\"ori\\\": {\\\"v1080\\\": 75.386, \\\"v960\\\": 78.593, \\\"v864\\\": 81.324, \\\"v720\\\": 84.124}}}\",\"ufq\":\"{\\\"enh\\\":92.181,\\\"playback\\\":{\\\"ori\\\":73.971,\\\"srv1\\\":81.375},\\\"src\\\":92.181,\\\"trans\\\":73.971,\\\"version\\\":\\\"v1.1\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"25b3faebdda74a9e438e851988a6efcc\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32165}"
+        }
+      ],
+      "bit_rate_audio": [],
+      "cdn_url_expired": 0,
+      "cla_info": {
+        "caption_infos": null,
+        "captions_type": 0,
+        "creator_edited_caption_id": 0,
+        "enable_auto_caption": 0,
+        "has_original_audio": 0,
+        "hide_original_caption": false,
+        "is_author_dubbing_qualified": false,
+        "no_caption_reason": 1,
+        "no_caption_reason_v2": 5,
+        "vertical_positions": null
+      },
+      "cover": {
+        "data_size": 0,
+        "height": 720,
+        "uri": "tos-useast5-p-0068-tx/ogEjQhEgS3AFgEHdQnRhfIfD2VDLDBTICBxqNg",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogEjQhEgS3AFgEHdQnRhfIfD2VDLDBTICBxqNg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=96d8363a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1780542000&x-signature=1lT7SjdwAW1uKdgcV4m%2Br2mT5B8%3D",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ogEjQhEgS3AFgEHdQnRhfIfD2VDLDBTICBxqNg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast8&ps=13740610&refresh_token=6759a0bb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1780542000&x-signature=pJBfXV0wIHCgthDoLcgwGlD1YhU%3D"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "did_profile_labels": "",
+      "download_addr": {
+        "data_size": 3088666,
+        "file_cs": "c:0-26188-2313",
+        "height": 720,
+        "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+        "url_list": [
+          "https://v16m.tiktokcdn-us.com/700c1a5ad2ff25d76ab457fba76d647b/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/oYOUCAYFIDkLFB7AOAmQQAa5jrHGGHgeIefIDk/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=759&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=NjU8aTQ2ZjNlOjw6ZTs6Z0BpMzRmank5cnI6OzMzZzczNEAzNTNiY2I1XzAxMTNeY2MvYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://v19.tiktokcdn-us.com/d06eb73f9e508d9e3984242967823e55/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/oYOUCAYFIDkLFB7AOAmQQAa5jrHGGHgeIefIDk/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=759&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=NjU8aTQ2ZjNlOjw6ZTs6Z0BpMzRmank5cnI6OzMzZzczNEAzNTNiY2I1XzAxMTNeY2MvYSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?video_id=v12044gd0000d8g7aofog65v6gsc51g0&line=0&watermark=1&logo_name=tiktok_m&source=SEARCH&file_id=2df7f8ab6749473bb08ce3f1ef698263&item_id=7647242979190607117&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjhhZGE4NmZmNjkwZTdjOTE3M2UxOGNkY2JjNGZlY2Rk&shp=d05b14bd&shcp=-"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "download_no_watermark_addr": {
+        "data_size": 3397664,
+        "file_cs": "c:0-26188-2313",
+        "file_hash": "b8ca15aac514e1aa400f2c7b35e15bda",
+        "height": 1280,
+        "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+        "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_h264_720p_855107",
+        "url_list": [
+          "https://v16m.tiktokcdn-us.com/facd7b71886e0769be9678b9e73e6a94/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/okEDqIQfkjhHEBgNtsVDgCPAEYSyghDIDgfFRd/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=835&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=Njk1ZTc6aWc0ZGQ2ZjY2ZUBpMzRmank5cnI6OzMzZzczNEA0Xl8tNDQ2NmAxL2A2Xy82YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://v19.tiktokcdn-us.com/65e8fa2a64c7df7ac3c10f9e73bf5496/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/okEDqIQfkjhHEBgNtsVDgCPAEYSyghDIDgfFRd/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=835&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=Njk1ZTc6aWc0ZGQ2ZjY2ZUBpMzRmank5cnI6OzMzZzczNEA0Xl8tNDQ2NmAxL2A2Xy82YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=9b23b39cc32a4ac19d9f77740bb2a673&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjc5NTc4ZWI2OTdlYWQ3YWY4YzFjZWUxOTAwYzMxZTBm&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "duration": 31787,
+      "dynamic_cover": {
+        "data_size": 0,
+        "height": 720,
+        "uri": "tos-useast5-p-0068-tx/oIbIOgSDB8UAAGe3ObIfCLQIjHGG0ArkMgeCKG",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIbIOgSDB8UAAGe3ObIfCLQIjHGG0ArkMgeCKG~tplv-tiktokx-origin.image?dr=8606&refresh_token=ccac6f5b&x-expires=1780606800&x-signature=3yKknc6o%2FAkksPn3jPHHmbb4hE4%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&sc=dynamic_cover&biz_tag=tt_video&s=SEARCH",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIbIOgSDB8UAAGe3ObIfCLQIjHGG0ArkMgeCKG~tplv-tiktokx-origin.image?dr=8606&refresh_token=4b0b8587&x-expires=1780606800&x-signature=pQ7v9J2W%2B%2BtIY73LtZNqyj18seY%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&sc=dynamic_cover&biz_tag=tt_video&s=SEARCH",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIbIOgSDB8UAAGe3ObIfCLQIjHGG0ArkMgeCKG~tplv-tiktokx-origin.jpeg?dr=8606&refresh_token=72b64321&x-expires=1780606800&x-signature=ITfNelPDYttrF4JXD7k6fh9twNg%3D&t=bacd0480&ps=4f5296ae&shp=d05b14bd&shcp=c1333099&idc=useast8&sc=dynamic_cover&biz_tag=tt_video&s=SEARCH"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "has_watermark": true,
+      "height": 1280,
+      "is_bytevc1": 0,
+      "is_callback": true,
+      "meta": "{\"LoudnessRange\":\"4.9\",\"LoudnessRangeEnd\":\"-28.1\",\"LoudnessRangeStart\":\"-33\",\"MaximumMomentaryLoudness\":\"-24.5\",\"MaximumShortTermLoudness\":\"-27.5\",\"Version\":\"2\",\"VolumeInfoJson\":\"{\\\"Loudness\\\":-30.7,\\\"LoudnessRange\\\":4.9,\\\"LoudnessRangeEnd\\\":-28.1,\\\"LoudnessRangeStart\\\":-33,\\\"MaximumMomentaryLoudness\\\":-24.5,\\\"MaximumShortTermLoudness\\\":-27.5,\\\"Metrics\\\":{\\\"AEDInfo\\\":{\\\"SingingRatio\\\":0.1,\\\"SpeechRatio\\\":0.9,\\\"MusicRatio\\\":0},\\\"AnchorLoudness\\\":{\\\"Speech\\\":{\\\"LoudRS\\\":-33.4,\\\"MaxMomLoud\\\":-24.49,\\\"MaxSTLoud\\\":-27.53,\\\"Loud\\\":-30.75,\\\"LoudR\\\":5.3,\\\"LoudRE\\\":-28.1}},\\\"Cutoff\\\":{\\\"Spkr200G\\\":0.21,\\\"FCenL\\\":2276.26,\\\"FCenR\\\":2276.26,\\\"Spkr100G\\\":0,\\\"Spkr150G\\\":0},\\\"Loudness\\\":{\\\"Integrated\\\":-30.72},\\\"Phase\\\":{\\\"RMSDownmixDiff\\\":0},\\\"RMSStats\\\":{\\\"RTotal\\\":-33.73,\\\"LRDiff\\\":0,\\\"LTotal\\\":-33.73,\\\"Peak\\\":-11.663},\\\"Version\\\":\\\"1.4.2\\\"},\\\"Peak\\\":0.26002,\\\"Version\\\":2}\",\"loudness\":\"-30.7\",\"peak\":\"0.26002\",\"play_time_prob_dist\":\"[800,0.6245,3916.8435]\",\"sp_extra_info\":\"{\\\"origin_width\\\":1080,\\\"origin_height\\\":1920,\\\"origin_create_at\\\":1780512539}\",\"sr_score\":\"1.000\",\"vq_score\":\"74.24\"}",
+      "need_set_token": false,
+      "origin_cover": {
+        "data_size": 0,
+        "height": 720,
+        "uri": "tos-useast5-p-0068-tx/oIGaIHALFQ0eZjCAacIQDrQOYA7DGefCkjWUHA",
+        "url_list": [
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIGaIHALFQ0eZjCAacIQDrQOYA7DGefCkjWUHA~tplv-tiktokx-shrink-aq:360:360:q75.heic?dr=11731&refresh_token=7677a073&x-expires=1780606800&x-signature=0gWr9TtLuwVGGVdVcBkCf6Xj794%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=feed_cover",
+          "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIGaIHALFQ0eZjCAacIQDrQOYA7DGefCkjWUHA~tplv-tiktokx-shrink-aq:360:360:q75.heic?dr=11731&refresh_token=32344d8a&x-expires=1780606800&x-signature=rwS40ZRAQGSiaZt5yayzrZlHp%2F0%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=feed_cover",
+          "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oIGaIHALFQ0eZjCAacIQDrQOYA7DGefCkjWUHA~tplv-tiktokx-shrink-aq:360:360:q75.jpeg?dr=11731&refresh_token=3b9ff7af&x-expires=1780606800&x-signature=57zIzbqsXCvbTAHe%2Bf7kZwPfktQ%3D&t=bacd0480&ps=d97f9a4f&shp=d05b14bd&shcp=c1333099&idc=useast8&biz_tag=tt_video&s=SEARCH&sc=feed_cover"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "play_addr": {
+        "data_size": 3397664,
+        "file_cs": "c:0-26188-2313",
+        "file_hash": "b8ca15aac514e1aa400f2c7b35e15bda",
+        "height": 1280,
+        "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+        "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_h264_720p_855107",
+        "url_list": [
+          "https://v16m.tiktokcdn-us.com/facd7b71886e0769be9678b9e73e6a94/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/okEDqIQfkjhHEBgNtsVDgCPAEYSyghDIDgfFRd/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=835&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=Njk1ZTc6aWc0ZGQ2ZjY2ZUBpMzRmank5cnI6OzMzZzczNEA0Xl8tNDQ2NmAxL2A2Xy82YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://v19.tiktokcdn-us.com/65e8fa2a64c7df7ac3c10f9e73bf5496/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/okEDqIQfkjhHEBgNtsVDgCPAEYSyghDIDgfFRd/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=835&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=Njk1ZTc6aWc0ZGQ2ZjY2ZUBpMzRmank5cnI6OzMzZzczNEA0Xl8tNDQ2NmAxL2A2Xy82YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=9b23b39cc32a4ac19d9f77740bb2a673&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjc5NTc4ZWI2OTdlYWQ3YWY4YzFjZWUxOTAwYzMxZTBm&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "play_addr_bytevc1": {
+        "data_size": 1326123,
+        "file_cs": "c:0-26377-1d92",
+        "file_hash": "74b9bd9afcc1115f86b28c2f7ba93cef",
+        "height": 1024,
+        "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+        "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_bytevc1_540p_333731",
+        "url_list": [
+          "https://v16m.tiktokcdn-us.com/dd64f86d063661e8b86fb0ce6e20e290/6a20f593/video/tos/useast5/tos-useast5-ve-0068c002-tx/owZEgfHgCgGRD4BEQjfEAhBSnDIFI0YDqhVNQ8/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=325&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZTg1NTQ4MzQ8OTtlNWU2ZEBpMzRmank5cnI6OzMzZzczNEBhNTFjYDIvNS4xNjQ1LTI2YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://v19.tiktokcdn-us.com/fb31d1d653b01341830cba3170f44d05/6a20f593/video/tos/useast5/tos-useast5-ve-0068c002-tx/owZEgfHgCgGRD4BEQjfEAhBSnDIFI0YDqhVNQ8/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=325&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=ZTg1NTQ4MzQ8OTtlNWU2ZEBpMzRmank5cnI6OzMzZzczNEBhNTFjYDIvNS4xNjQ1LTI2YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=9a530b827b984619812055c1f24285db&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjdiOWZlYzc2MWY0NTExNzIyMThmMzg4NTc4ZTk1YTc0&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+        ],
+        "url_prefix": null,
+        "width": 576
+      },
+      "play_addr_h264": {
+        "data_size": 3397664,
+        "file_cs": "c:0-26188-2313",
+        "file_hash": "b8ca15aac514e1aa400f2c7b35e15bda",
+        "height": 1280,
+        "uri": "v12044gd0000d8g7aofog65v6gsc51g0",
+        "url_key": "v12044gd0000d8g7aofog65v6gsc51g0_h264_720p_855107",
+        "url_list": [
+          "https://v16m.tiktokcdn-us.com/facd7b71886e0769be9678b9e73e6a94/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/okEDqIQfkjhHEBgNtsVDgCPAEYSyghDIDgfFRd/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=835&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=Njk1ZTc6aWc0ZGQ2ZjY2ZUBpMzRmank5cnI6OzMzZzczNEA0Xl8tNDQ2NmAxL2A2Xy82YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://v19.tiktokcdn-us.com/65e8fa2a64c7df7ac3c10f9e73bf5496/6a20f593/video/tos/useast5/tos-useast5-ve-0068c001-tx/okEDqIQfkjhHEBgNtsVDgCPAEYSyghDIDgfFRd/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=835&ft=gKfIn8s6oA-O12NvmlYJzIxRoLx0~3_45SY&mime_type=video_mp4&rc=Njk1ZTc6aWc0ZGQ2ZjY2ZUBpMzRmank5cnI6OzMzZzczNEA0Xl8tNDQ2NmAxL2A2Xy82YSNkMnAzMmRjXmRhLS1kMS9zcw%3D%3D&vvpl=1&l=20260603214803690E66F68A95DB102FFC&btag=e00088000",
+          "https://api16-normal-useast8.tiktokv.us/aweme/v1/play/?faid=1233&file_id=9b23b39cc32a4ac19d9f77740bb2a673&is_play_url=1&item_id=7647242979190607117&line=0&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjc5NTc4ZWI2OTdlYWQ3YWY4YzFjZWUxOTAwYzMxZTBm&source=SEARCH&video_id=v12044gd0000d8g7aofog65v6gsc51g0"
+        ],
+        "url_prefix": null,
+        "width": 720
+      },
+      "ratio": "720p",
+      "source_HDR_type": 0,
+      "tags": null,
+      "vid_profile_labels": "{\"tier3\":\"10096\",\"rec_audio_effect\":\"1\"}",
+      "width": 720
+    },
+    "video_control": {
+      "allow_download": false,
+      "allow_duet": true,
+      "allow_dynamic_wallpaper": true,
+      "allow_music": true,
+      "allow_react": true,
+      "allow_stitch": true,
+      "draft_progress_bar": 1,
+      "prevent_download_type": 2,
+      "share_type": 0,
+      "show_progress_bar": 1,
+      "timer_status": 1
+    },
+    "video_labels": [],
+    "video_text": [],
+    "visual_search_info": {
+      "api_control_info": "{}",
+      "ecom_nocart_entrance_enable_type": -19,
+      "fallback_vtag_enable": false,
+      "fallback_vtag_enable_type": -19,
+      "fallback_vtag_info": {},
+      "long_press_entrance_enable": false,
+      "long_press_entrance_enable_type": -19,
+      "screenshot_entrance_enable": -19,
+      "visual_search_intent_level": 0,
+      "vtag_enable": false,
+      "vtag_enable_type": -19
+    },
+    "voice_filter_ids": null,
+    "with_promotional_music": false,
+    "without_watermark": false,
+    "is_eligible_for_commission": true,
+    "is_paid_partnership": false,
+    "is_ad": true,
+    "create_time_utc": "2026-06-03T18:48:57.000Z",
+    "url": "https://www.tiktok.com/@wellnesswithines/video/7647242979190607117",
+    "shop_product_url": "https://www.tiktok.com/shop/pdp/1729477768109462617"
+  }
+}

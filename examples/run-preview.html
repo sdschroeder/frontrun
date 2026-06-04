@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontrun - run preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#070b0a; --panel:#0d1413; --panel-2:#111a18; --line:#1c2825;
+    --ink:#e9efed; --muted:#8a9a96; --faint:#5f6f6b;
+    --emerald:#34d399; --emerald-deep:#10b981; --emerald-ink:#064e3b;
+    --amber:#f5b54a; --red:#f0776b; --steel:#7db4d8;
+    --mono:'JetBrains Mono',ui-monospace,monospace; --sans:'Inter',system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(52,211,153,.08), transparent 60%),
+      linear-gradient(transparent 0 31px, rgba(255,255,255,.018) 31px 32px),
+      linear-gradient(90deg, transparent 0 31px, rgba(255,255,255,.018) 31px 32px),
+      var(--bg);
+    background-size:auto, 32px 32px, 32px 32px, auto;
+    color:var(--ink); font-family:var(--sans);
+    -webkit-font-smoothing:antialiased; line-height:1.5;
+  }
+  .doc{max-width:920px; margin:0 auto; padding:48px 40px 80px}
+  /* header */
+  .top{display:flex; justify-content:space-between; align-items:flex-start; gap:24px; border-bottom:1px solid var(--line); padding-bottom:22px}
+  .brand{display:flex; align-items:center; gap:12px}
+  .glyph{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(145deg,var(--emerald),var(--emerald-deep)); color:#04140f; font-weight:800; font-family:var(--mono); font-size:18px;
+    box-shadow:0 0 0 1px rgba(52,211,153,.25), 0 8px 30px -8px rgba(52,211,153,.5)}
+  .brand h1{font-size:15px; letter-spacing:.14em; text-transform:uppercase; margin:0; font-weight:700}
+  .brand .sub{font-family:var(--mono); font-size:11px; color:var(--emerald); letter-spacing:.06em; margin-top:3px}
+  .runmeta{font-family:var(--mono); font-size:11px; color:var(--muted); text-align:right; line-height:1.8}
+  .runmeta b{color:var(--ink); font-weight:600}
+  .tagline{font-family:var(--mono); font-size:12.5px; color:var(--faint); margin:18px 0 0; letter-spacing:.02em}
+  .tagline b{color:var(--emerald)}
+  /* section label */
+  .lab{display:flex; align-items:center; gap:10px; margin:40px 0 16px}
+  .lab .n{font-family:var(--mono); font-size:11px; color:var(--emerald); border:1px solid var(--line); border-radius:6px; padding:2px 7px; background:var(--panel)}
+  .lab h2{font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin:0; font-weight:600}
+  .lab .rule{flex:1; height:1px; background:var(--line)}
+  /* scorecard table */
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+  table.score{width:100%; border-collapse:collapse; font-family:var(--mono); font-size:12px}
+  table.score th{ text-align:right; padding:12px 10px; color:var(--faint); font-weight:600; font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  table.score th.l, table.score td.l{text-align:left}
+  table.score td{padding:13px 10px; border-bottom:1px solid rgba(28,40,37,.6); text-align:right; color:var(--muted)}
+  table.score td.l{color:var(--ink); font-family:var(--sans); font-weight:500}
+  table.score tr:last-child td{border-bottom:none}
+  .rank{display:inline-grid; place-items:center; width:20px;height:20px;border-radius:6px; background:var(--panel-2); color:var(--muted); font-weight:700; font-size:11px}
+  .win td{background:linear-gradient(90deg, rgba(52,211,153,.10), transparent 70%)}
+  .win .rank{background:var(--emerald); color:#04140f}
+  .win td.l{color:#fff}
+  .final{color:var(--emerald); font-weight:700; font-size:13px}
+  .loser td{opacity:.62}
+  .loser .final{color:var(--red)}
+  .loser td.l{color:var(--muted)}
+  .nope{font-family:var(--mono); font-size:10px; color:var(--red); border:1px solid rgba(240,119,107,.3); border-radius:5px; padding:1px 6px; margin-left:8px; white-space:nowrap}
+  .readout{display:flex; gap:8px; flex-wrap:wrap; padding:14px 16px; border-top:1px solid var(--line); background:var(--panel-2); font-family:var(--mono); font-size:11.5px; color:var(--muted)}
+  .readout b{color:var(--emerald)}
+  /* evidence cards */
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .ev{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px 16px 14px; position:relative}
+  .ev .q{font-size:15px; line-height:1.45; color:var(--ink); font-weight:500; margin:0 0 12px}
+  .ev .q::before{content:'"'; color:var(--emerald); font-weight:700}
+  .ev .q::after{content:'"'; color:var(--emerald); font-weight:700}
+  .ev .meta{display:flex; gap:7px; align-items:center; flex-wrap:wrap; font-family:var(--mono); font-size:10px}
+  .chip{border-radius:5px; padding:2px 7px; letter-spacing:.04em; border:1px solid transparent}
+  .c-dq{color:var(--emerald); background:rgba(52,211,153,.10); border-color:rgba(52,211,153,.3)}
+  .c-si{color:var(--steel); background:rgba(125,180,216,.10); border-color:rgba(125,180,216,.3)}
+  .c-wp{color:var(--amber); background:rgba(245,181,74,.10); border-color:rgba(245,181,74,.3)}
+  .c-id{color:var(--faint); background:var(--panel-2); border-color:var(--line)}
+  .c-src{color:var(--muted); background:var(--panel-2); border-color:var(--line)}
+  .diff{margin-left:auto; font-family:var(--mono); font-size:9.5px; letter-spacing:.1em; text-transform:uppercase; color:#04140f; font-weight:700;
+    background:linear-gradient(145deg,var(--emerald),var(--emerald-deep)); border-radius:5px; padding:3px 7px}
+  /* brief */
+  .brief{background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden}
+  .brief .bh{display:flex; align-items:center; gap:10px; padding:14px 18px; border-bottom:1px solid var(--line); background:var(--panel-2)}
+  .brief .bh .t{font-family:var(--mono); font-size:11px; color:var(--emerald); letter-spacing:.06em}
+  .brief .bh .name{font-weight:700; font-size:15px}
+  .vs{display:grid; grid-template-columns:1fr 1fr; gap:0}
+  .vs > div{padding:16px 18px}
+  .vs .bad{border-right:1px solid var(--line)}
+  .vs .h{font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; margin:0 0 8px; color:var(--faint)}
+  .vs .bad .h{color:var(--red)}
+  .vs .good .h{color:var(--emerald)}
+  .vs p{margin:0; font-size:14.5px; line-height:1.5}
+  .vs .bad p{color:var(--muted); text-decoration:line-through; text-decoration-color:rgba(240,119,107,.45)}
+  .vs .good p{color:#fff; font-weight:500}
+  .enemy{padding:13px 18px; border-top:1px solid var(--line); font-size:13px; color:var(--muted)}
+  .enemy b{color:var(--amber); font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; display:block; margin-bottom:3px}
+  .action{display:flex; align-items:center; gap:12px; padding:14px 18px; border-top:1px solid var(--line); background:linear-gradient(90deg, rgba(52,211,153,.07), transparent)}
+  .action .verb{font-family:var(--mono); font-weight:700; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#04140f; background:var(--emerald); border-radius:6px; padding:5px 9px}
+  .action .txt{font-size:13.5px; color:var(--ink)}
+  .action .rcpt{margin-left:auto; font-family:var(--mono); font-size:10px; color:var(--faint)}
+  .foot{margin-top:42px; padding-top:20px; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:11px; color:var(--faint)}
+  .foot b{color:var(--emerald)}
+  @media(max-width:680px){ .grid,.vs{grid-template-columns:1fr} .vs .bad{border-right:none;border-bottom:1px solid var(--line)} }
+</style>
+</head>
+<body>
+<div class="doc">
+
+  <div class="top">
+    <div class="brand">
+      <div class="glyph">&#9678;</div>
+      <div>
+        <h1>Frontrun</h1>
+        <div class="sub">run preview // sample-run-saas</div>
+      </div>
+    </div>
+    <div class="runmeta">
+      market &nbsp;<b>shared-inbox SaaS</b><br>
+      sources &nbsp;<b>16</b> &nbsp;&middot;&nbsp; evidence &nbsp;<b>32 cards</b><br>
+      confidence &nbsp;<b>21 direct</b> / 7 inference / 4 weak<br>
+      status &nbsp;<b style="color:var(--emerald)">validated // every claim traces to source</b>
+    </div>
+  </div>
+
+  <p class="tagline">raw market language in. <b>sharp positioning angles out.</b></p>
+
+  <!-- proof table -->
+  <div class="lab"><span class="n">06</span><h2>angle slate &middot; the scorecard does its one job</h2><span class="rule"></span></div>
+  <div class="card">
+    <table class="score">
+      <thead>
+        <tr>
+          <th class="l">rank &amp; angle</th>
+          <th>spec</th><th>recur</th><th>emot</th><th>comm</th><th>proof</th><th>diff</th><th>raw</th><th>mult</th><th>ranked</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="win">
+          <td class="l"><span class="rank">1</span> &nbsp;the export hostage <span style="color:var(--faint);font-family:var(--mono);font-size:10px">(3 mentions)</span></td>
+          <td>5</td><td>3</td><td>4</td><td>5</td><td>4</td><td>5</td><td>26</td><td>1.00</td><td class="final">26.0</td>
+        </tr>
+        <tr>
+          <td class="l"><span class="rank">2</span> &nbsp;the double-answer that made us pay</td>
+          <td>5</td><td>4</td><td>5</td><td>5</td><td>3</td><td>4</td><td>26</td><td>.93</td><td class="final">24.3</td>
+        </tr>
+        <tr>
+          <td class="l"><span class="rank">3</span> &nbsp;isn't a whole helpdesk</td>
+          <td>4</td><td>5</td><td>4</td><td>4</td><td>2</td><td>5</td><td>24</td><td>.87</td><td class="final">20.8</td>
+        </tr>
+        <tr class="loser">
+          <td class="l"><span class="rank">&times;</span> &nbsp;"pricing is too high" <span style="color:var(--faint);font-family:var(--mono);font-size:10px">(47 mentions)</span><span class="nope">NOT PROMOTED</span></td>
+          <td>1</td><td>5</td><td>2</td><td>2</td><td>1</td><td>1</td><td>12</td><td>.27</td><td class="final">3.2</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="readout">the 3-mention winner outranks the 47-mention pricing cluster <b>26.0 to 3.2</b>. recurrence alone is loud, not useful. that gap is the product.</div>
+  </div>
+
+  <!-- evidence -->
+  <div class="lab"><span class="n">02</span><h2>evidence cards &middot; verbatim, never flattened</h2><span class="rule"></span></div>
+  <div class="grid">
+    <div class="ev">
+      <p class="q">i churned the day they removed CSV export. four years of conversation history, held hostage.</p>
+      <div class="meta"><span class="chip c-dq">direct_quote</span><span class="chip c-src">reviewer</span><span class="chip c-id">ev_001 &rarr; src_001</span></div>
+    </div>
+    <div class="ev">
+      <p class="q">i need a shared inbox that isn't a whole helpdesk. every tool i demo tries to sell me a support department.</p>
+      <div class="meta"><span class="chip c-dq">direct_quote</span><span class="chip c-src">prospect</span><span class="diff">diffusing</span></div>
+    </div>
+    <div class="ev">
+      <p class="q">last week a client email sat for two days because everyone assumed someone else had it.</p>
+      <div class="meta"><span class="chip c-dq">direct_quote</span><span class="chip c-src">customer</span><span class="chip c-id">ev_010</span></div>
+    </div>
+    <div class="ev">
+      <p class="q">support agents kept asking me to upgrade to get the analytics. felt nickel-and-dimed.</p>
+      <div class="meta"><span class="chip c-wp">weak_pattern</span><span class="chip c-src">customer</span><span class="chip c-id">ev_007 &middot; watchlist only</span></div>
+    </div>
+  </div>
+
+  <!-- brief -->
+  <div class="lab"><span class="n">07</span><h2>ad-angle brief &middot; generic vs mined</h2><span class="rule"></span></div>
+  <div class="brief">
+    <div class="bh"><span class="t">ad_angle</span><span class="name">the export hostage</span></div>
+    <div class="vs">
+      <div class="bad">
+        <p class="h">what we would NOT say</p>
+        <p>We offer flexible data export options to give you peace of mind.</p>
+      </div>
+      <div class="good">
+        <p class="h">mined from the market</p>
+        <p>get your data out whenever you want. every conversation, CSV, on any plan, today. no enterprise tier, no hostage situation.</p>
+      </div>
+    </div>
+    <div class="enemy"><b>enemy belief</b>all these tools lock you in eventually, that's just how SaaS works, so portability isn't worth asking about.</div>
+    <div class="action">
+      <span class="verb">test</span>
+      <span class="txt">Meta ad set, $50/day for 7 days, "get your data out whenever you want" vs the control hook</span>
+      <span class="rcpt">receipts: ev_001 ev_018 ev_025</span>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>frontrun &middot; <b>MIT</b> &middot; six skills</span>
+    <span>raw voice &rarr; cards &rarr; scored &rarr; <b>briefs</b></span>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+{
+  "_README": "LLM-judgment output (the fuzzy step). Frames were extracted by reading verbatims ONLY, split by voice_layer. status_flags was NOT consulted during extraction (that is the answer key, held out for validation). A 'frame' is a reusable, weaponizable concept a marketer could deploy: not a single word, not a whole sentence. Each frame carries a stable concept_key so the deterministic code can match the same concept across the creator and user layers. concept_key is the unit of cross-layer matching; the human-readable 'frame' label is for reporting.",
+
+  "dtc": {
+    "creator_frames": [
+      {
+        "concept_key": "3am-cortisol-spike",
+        "frame": "the 3am cortisol spike (named enemy for the 3am wake-up)",
+        "evidence_ids": ["ev_001"],
+        "note": "Coinage point. Creator renames a 3am wake-up as a fixable magnesium-deficiency event with a sticky label."
+      },
+      {
+        "concept_key": "glycinate-over-oxide",
+        "frame": "magnesium form matters / glycinate beats the cheap oxide",
+        "evidence_ids": ["ev_002"],
+        "note": "Creator pairs the outcome with the form distinction (glycinate not the cheap oxide)."
+      },
+      {
+        "concept_key": "form-on-front-label",
+        "frame": "if the front of the bottle won't say the form, it's oxide (form-transparency rule)",
+        "evidence_ids": ["ev_024"],
+        "note": "Creator codifies the form-transparency heuristic into a memorable shelf rule."
+      },
+      {
+        "concept_key": "night-four-time-to-effect",
+        "frame": "it takes a few nights to kick in (time-to-effect window)",
+        "evidence_ids": ["ev_002"],
+        "note": "Creator gives a concrete window (9 nights). Weak as a creator frame; mostly a user-layer pattern."
+      }
+    ],
+    "user_frames": [
+      {
+        "concept_key": "3am-cortisol-spike",
+        "frame": "the 3am cortisol spike (users adopting the creator phrase)",
+        "evidence_ids": ["ev_003", "ev_006", "ev_012", "ev_014", "ev_021", "ev_023", "ev_026"],
+        "note": "Users echo the exact phrase: comment adoption (ev_003), review headline (ev_006), reddit thread title (ev_012), skeptic flag (ev_014), competitor-switch context (ev_021), attribution to the coining creator (ev_023), and a dissenter for whom it did not work (ev_026)."
+      },
+      {
+        "concept_key": "glycinate-over-oxide",
+        "frame": "glycinate vs oxide / the form is the whole game",
+        "evidence_ids": ["ev_004", "ev_013", "ev_021"],
+        "note": "Users state the form distinction as settled fact and even supply positioning language ('the form is the whole game')."
+      },
+      {
+        "concept_key": "form-on-front-label",
+        "frame": "put the form on the front label / hidden form = oxide",
+        "evidence_ids": ["ev_015", "ev_016"],
+        "note": "Users demand the form on the front label and have built a buyer heuristic (hidden form = oxide = avoid)."
+      },
+      {
+        "concept_key": "format-beats-formula-churn",
+        "frame": "gummy-to-capsule format switch causes churn / format beats formula",
+        "evidence_ids": ["ev_009", "ev_010", "ev_017", "ev_022"],
+        "note": "Repeated, multi-source: subscribers churn when the format changes; format outranks formula in retention."
+      },
+      {
+        "concept_key": "night-four-time-to-effect",
+        "frame": "works around night four / a few-night adjustment",
+        "evidence_ids": ["ev_007"],
+        "note": "User-reported time-to-effect."
+      },
+      {
+        "concept_key": "early-grogginess-adjustment",
+        "frame": "first few nights groggy then it fades (onboarding expectation)",
+        "evidence_ids": ["ev_019"],
+        "note": "Early-quit risk with a customer-written fix."
+      },
+      {
+        "concept_key": "taste-texture-load-bearing",
+        "frame": "candy-like taste/texture is load-bearing for the nightly habit",
+        "evidence_ids": ["ev_008", "ev_020"],
+        "note": "Taste forgivable when it works, but texture regressions threaten adherence."
+      },
+      {
+        "concept_key": "label-confusion-at-shelf",
+        "frame": "sold on glycinate but can't tell the brands apart",
+        "evidence_ids": ["ev_005"],
+        "note": "Pre-purchase friction: indistinguishable labels."
+      }
+    ]
+  },
+
+  "saas": {
+    "creator_frames": [
+      {
+        "concept_key": "not-a-whole-helpdesk",
+        "frame": "a shared inbox that isn't a whole helpdesk / close the tab when it asks you to configure SLAs",
+        "evidence_ids": ["ev_022"],
+        "note": "Creator mints the wedge phrase and arms buyers with a disqualification rule."
+      },
+      {
+        "concept_key": "helpdesk-theater",
+        "frame": "helpdesk theater (performing support ops you don't run)",
+        "evidence_ids": ["ev_023"],
+        "note": "Creator coins the high-charge term for over-built tools."
+      },
+      {
+        "concept_key": "onboarding-in-an-afternoon",
+        "frame": "if onboarding takes more than an afternoon, it was built for the sales deck not your Tuesday",
+        "evidence_ids": ["ev_024"],
+        "note": "Creator frames fast/invisible onboarding as the quality bar."
+      },
+      {
+        "concept_key": "export-on-any-plan-today",
+        "frame": "ask on the demo: can I export everything, on any plan, today? watch them squirm",
+        "evidence_ids": ["ev_026"],
+        "note": "Creator teaches buyers to weaponize the export question."
+      }
+    ],
+    "user_frames": [
+      {
+        "concept_key": "not-a-whole-helpdesk",
+        "frame": "I need a shared inbox that isn't a whole helpdesk (users adopting the wedge phrase)",
+        "evidence_ids": ["ev_003", "ev_028"],
+        "note": "Users use the exact phrase to describe what they want; satisfied reviewer repeats it."
+      },
+      {
+        "concept_key": "helpdesk-theater",
+        "frame": "helpdesk theater (user repeating the creator term)",
+        "evidence_ids": ["ev_005"],
+        "note": "A single user echoes 'helpdesk theater' back. Just starting to cross over."
+      },
+      {
+        "concept_key": "collision-double-reply",
+        "frame": "two people reply to the same customer / double-answer makes us look unprofessional (collision detection)",
+        "evidence_ids": ["ev_004", "ev_008", "ev_015", "ev_019", "ev_020", "ev_027", "ev_029", "ev_032"],
+        "note": "The category's core pain. Recurs across forums, tickets, reviews. Strongly established in user voice."
+      },
+      {
+        "concept_key": "export-lock-in-fear",
+        "frame": "can I get my own data out / export anxiety / lock-in fear",
+        "evidence_ids": ["ev_001", "ev_002", "ev_018", "ev_025", "ev_031"],
+        "note": "Export/lock-in fear recurs across review, churn, and sales channels."
+      },
+      {
+        "concept_key": "per-seat-pricing-creep",
+        "frame": "per-seat pricing adds up fast when you're tiny / too expensive",
+        "evidence_ids": ["ev_006", "ev_007", "ev_017", "ev_021"],
+        "note": "Loud, recurring, but flat. True of the whole category."
+      },
+      {
+        "concept_key": "department-vs-small-team",
+        "frame": "built for a support department, not three people sharing an inbox (segment line)",
+        "evidence_ids": ["ev_013", "ev_016"],
+        "note": "Segment boundary surfaced by competitors' own reviewers/churners."
+      },
+      {
+        "concept_key": "overkill-747-onboarding",
+        "frame": "buying a 747 to cross the street / don't want to train the team for a week",
+        "evidence_ids": ["ev_011", "ev_012"],
+        "note": "Overkill + setup-fear objection from prospects."
+      }
+    ]
+  }
+}

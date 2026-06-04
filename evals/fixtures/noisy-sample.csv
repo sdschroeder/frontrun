@@ -1,0 +1,31 @@
+source_id,verbatim,speaker_type,source_type,platform,source_url,date,rating,speaker_label,is_public,notes
+src_001,"great product",customer,review,app_store,https://example.com/n/001,2026-01-02,5,,public,noise
+src_002,"love it",customer,review,app_store,https://example.com/n/002,2026-01-03,5,,public,noise
+src_003,"pricing",prospect,review,capterra,https://example.com/n/003,2026-01-04,3,,public,noise
+src_004,"good",customer,review,app_store,https://example.com/n/004,2026-01-05,4,,public,noise
+src_005,"meh",prospect,review,g2,https://example.com/n/005,2026-01-06,3,,public,noise
+src_006,"it's fine",customer,review,app_store,https://example.com/n/006,2026-01-07,3,,public,noise
+src_007,"great app",customer,review,app_store,https://example.com/n/007,2026-01-08,5,,public,noise
+src_008,"love this",customer,review,app_store,https://example.com/n/008,2026-01-09,5,,public,noise
+src_009,"pricing is a thing",prospect,review,capterra,https://example.com/n/009,2026-01-10,3,,public,noise
+src_010,"good product",customer,review,app_store,https://example.com/n/010,2026-01-11,4,,public,noise
+src_011,"nice",customer,review,app_store,https://example.com/n/011,2026-01-12,4,,public,noise
+src_012,"works",customer,review,app_store,https://example.com/n/012,2026-01-13,4,,public,noise
+src_013,"ok",prospect,review,g2,https://example.com/n/013,2026-01-14,3,,public,noise
+src_014,"love the product",customer,review,app_store,https://example.com/n/014,2026-01-15,5,,public,noise
+src_015,"pricing question",prospect,review,capterra,https://example.com/n/015,2026-01-16,3,,public,noise
+src_016,"great",customer,review,app_store,https://example.com/n/016,2026-01-17,5,,public,noise
+src_017,"good stuff",customer,review,app_store,https://example.com/n/017,2026-01-18,4,,public,noise
+src_018,"meh it's fine",prospect,review,g2,https://example.com/n/018,2026-01-19,3,,public,noise
+src_019,"love it so much",customer,review,app_store,https://example.com/n/019,2026-01-20,5,,public,noise
+src_020,"decent",customer,review,app_store,https://example.com/n/020,2026-01-21,4,,public,noise
+src_021,"pricing",prospect,review,capterra,https://example.com/n/021,2026-01-22,3,,public,noise
+src_022,"good product overall",customer,review,app_store,https://example.com/n/022,2026-01-23,4,,public,noise
+src_023,"great tool",customer,review,app_store,https://example.com/n/023,2026-01-24,5,,public,noise
+src_024,"love",customer,review,app_store,https://example.com/n/024,2026-01-25,5,,public,noise
+src_025,"fine",prospect,review,g2,https://example.com/n/025,2026-01-26,3,,public,noise
+src_026,"its good",customer,review,app_store,https://example.com/n/026,2026-01-27,4,,public,noise
+src_027,"pricing stuff",prospect,review,capterra,https://example.com/n/027,2026-01-28,3,,public,noise
+src_028,"nice product",customer,review,app_store,https://example.com/n/028,2026-01-29,4,,public,noise
+src_029,"love this app",customer,review,app_store,https://example.com/n/029,2026-01-30,5,,public,noise
+src_030,"good",customer,review,app_store,https://example.com/n/030,2026-01-31,4,,public,noise

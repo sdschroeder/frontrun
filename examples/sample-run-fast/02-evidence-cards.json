@@ -1,0 +1,392 @@
+[
+  {
+    "evidence_id": "ev_001",
+    "source_id": "src_002",
+    "verbatim": "Mag glycinate is a total lifesaver! Sleeping way better, feeling way calmer, \nand it even helps w/ muscle recovery after my workouts.",
+    "voice_layer": "user",
+    "speaker_type": "reviewer",
+    "captured_at": "2026-05-18",
+    "platform": "tiktok_shop",
+    "theme": "outcome",
+    "tension": "Users find magnesium glycinate significantly improves sleep and calmness.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "landing_page",
+      "product_messaging"
+    ],
+    "why_it_matters": "Magnesium glycinate is perceived as highly effective for sleep and stress relief.",
+    "do_not_claim": "This does not prove magnesium glycinate works for everyone."
+  },
+  {
+    "evidence_id": "ev_002",
+    "source_id": "src_003",
+    "verbatim": "es súper suave con el estómago y no me da diarrea como otras marcas.",
+    "voice_layer": "user",
+    "speaker_type": "reviewer",
+    "captured_at": "2026-05-18",
+    "platform": "tiktok_shop",
+    "theme": "trust",
+    "tension": "Users trust magnesium glycinate for being gentle on the stomach compared to other forms.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "product_messaging",
+      "positioning"
+    ],
+    "why_it_matters": "Gentleness on the stomach is a key differentiator for magnesium glycinate.",
+    "do_not_claim": "This does not guarantee it will be gentle for everyone."
+  },
+  {
+    "evidence_id": "ev_003",
+    "source_id": "src_007",
+    "verbatim": "doctors recommend magnesium glycinate. It's absorbable and it doesn't cause digestives issues as strong or bad as the other types of magnesium.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2025-08-31",
+    "platform": "reddit",
+    "theme": "trust",
+    "tension": "Magnesium glycinate is recommended for its absorbability and fewer digestive issues.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "seo",
+      "product_messaging",
+      "positioning"
+    ],
+    "why_it_matters": "Medical recommendations bolster trust in magnesium glycinate.",
+    "do_not_claim": "This does not imply all doctors recommend it."
+  },
+  {
+    "evidence_id": "ev_004",
+    "source_id": "src_008",
+    "verbatim": "I take it about an hour before bed. Anything longer and I find myself falling asleep in my chair!",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-01-25",
+    "platform": "reddit",
+    "theme": "onboarding",
+    "tension": "Timing of magnesium glycinate intake affects its efficacy for sleep.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "product_messaging",
+      "positioning",
+      "watchlist"
+    ],
+    "why_it_matters": "Proper timing can enhance the effectiveness of magnesium glycinate for sleep.",
+    "do_not_claim": "This does not establish a universal timing for all users."
+  },
+  {
+    "evidence_id": "ev_005",
+    "source_id": "src_009",
+    "verbatim": "I found stacking Magnesium Glycinate with Magnesium L-threonate works better for me and my friends.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-03-18",
+    "platform": "reddit",
+    "theme": "outcome",
+    "tension": "Combining magnesium glycinate with L-threonate enhances sleep quality for some users.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "product_messaging",
+      "creator_partnerships",
+      "watchlist"
+    ],
+    "why_it_matters": "Stacking different forms of magnesium can improve outcomes.",
+    "do_not_claim": "This does not imply stacking will work for everyone."
+  },
+  {
+    "evidence_id": "ev_006",
+    "source_id": "src_010",
+    "verbatim": "Within the first week my sleep was noticeably deeper. Not just \"I feel kinda rested\" — I mean I stopped waking up at 3am staring at the ceiling for no reason.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-03-21",
+    "platform": "reddit",
+    "theme": "outcome",
+    "tension": "Magnesium glycinate significantly improves sleep depth and reduces night awakenings.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "landing_page",
+      "product_messaging"
+    ],
+    "why_it_matters": "Users report substantial improvements in sleep quality with magnesium glycinate.",
+    "do_not_claim": "This does not confirm it will prevent night awakenings for all users."
+  },
+  {
+    "evidence_id": "ev_007",
+    "source_id": "src_012",
+    "verbatim": "Some people say they sleep deeper, while others mention waking up at 3-4 am feeling strangely alert.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-05-24",
+    "platform": "reddit",
+    "theme": "outcome",
+    "tension": "Magnesium glycinate has mixed effects on sleep, with some users experiencing early awakenings.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "watchlist",
+      "product_messaging"
+    ],
+    "why_it_matters": "Understanding varied user experiences can guide product messaging.",
+    "do_not_claim": "This does not imply magnesium glycinate will cause early awakenings for everyone."
+  },
+  {
+    "evidence_id": "ev_008",
+    "source_id": "src_013",
+    "verbatim": "Better sleep, less anxiety, no more muscle cramps, improved focus, the list goes on and on.",
+    "voice_layer": "creator",
+    "speaker_type": "creator",
+    "captured_at": "2026-02-03",
+    "platform": "youtube",
+    "theme": "outcome",
+    "tension": "Creators highlight multiple benefits of magnesium, including sleep and anxiety reduction.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "creator_partnerships",
+      "product_messaging"
+    ],
+    "why_it_matters": "Creators' endorsements can influence consumer perceptions of magnesium.",
+    "do_not_claim": "This does not confirm these benefits for all users."
+  },
+  {
+    "evidence_id": "ev_009",
+    "source_id": "src_014",
+    "verbatim": "magnesium 382 and magnesium bisglycinate to me are interchangeable uh with respect to sleep.",
+    "voice_layer": "creator",
+    "speaker_type": "creator",
+    "captured_at": "2026-04-03",
+    "platform": "youtube",
+    "theme": "outcome",
+    "tension": "Creators view magnesium 382 and bisglycinate as interchangeable for sleep benefits.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "creator_partnerships",
+      "product_messaging"
+    ],
+    "why_it_matters": "Understanding interchangeable forms can guide product development.",
+    "do_not_claim": "This does not imply they are interchangeable for all users."
+  },
+  {
+    "evidence_id": "ev_010",
+    "source_id": "src_015",
+    "verbatim": "Magnesium glycinate is very gentle on your stomach. It won't cause the diarrhea that some other forms can create, like magnesium citrate.",
+    "voice_layer": "creator",
+    "speaker_type": "creator",
+    "captured_at": "2026-04-03",
+    "platform": "youtube",
+    "theme": "trust",
+    "tension": "Magnesium glycinate is preferred for its gentleness on the stomach compared to citrate.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "product_messaging",
+      "positioning"
+    ],
+    "why_it_matters": "Stomach gentleness is a key selling point for magnesium glycinate.",
+    "do_not_claim": "This does not guarantee it will be gentle for everyone."
+  },
+  {
+    "evidence_id": "ev_011",
+    "source_id": "src_017",
+    "verbatim": "You don't always need more coffee. Sometimes you need better sleep. 😴 Magnesium glycinate + melatonin + calming ingredients all in one formula.",
+    "voice_layer": "creator",
+    "speaker_type": "creator",
+    "captured_at": "2026-06-03",
+    "platform": "tiktok",
+    "theme": "outcome",
+    "tension": "Creators promote magnesium glycinate as part of a holistic sleep solution.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "creator_partnerships"
+    ],
+    "why_it_matters": "Combining magnesium glycinate with other ingredients can enhance sleep benefits.",
+    "do_not_claim": "This does not confirm the effectiveness of the combination for all users."
+  },
+  {
+    "evidence_id": "ev_012",
+    "source_id": "src_020",
+    "verbatim": "Why our magnesium glycinate isn't like the others... Research-backed. Bio-available. Premium ingredients that actually make a difference.",
+    "voice_layer": "ad",
+    "speaker_type": "competitor",
+    "captured_at": "2025-10-17",
+    "platform": "meta_ad_library",
+    "theme": "trust",
+    "tension": "Competitors emphasize the research-backed and bio-available nature of their magnesium glycinate.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "positioning"
+    ],
+    "why_it_matters": "Highlighting research and bioavailability can differentiate products.",
+    "do_not_claim": "This does not prove superiority over all other products."
+  },
+  {
+    "evidence_id": "ev_013",
+    "source_id": "src_023",
+    "verbatim": "Over 100,000 people use Nectar Calm to lower their cortisol, sleep better, manage their stress, and feel human again — without melatonin, sugar, or grogginess.",
+    "voice_layer": "ad",
+    "speaker_type": "competitor",
+    "captured_at": "2026-05-13",
+    "platform": "meta_ad_library",
+    "theme": "outcome",
+    "tension": "Competitors claim their magnesium glycinate product supports sleep and stress management without side effects.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "positioning"
+    ],
+    "why_it_matters": "Claims of no side effects can attract consumers seeking gentle solutions.",
+    "do_not_claim": "This does not confirm the absence of side effects for all users."
+  },
+  {
+    "evidence_id": "ev_014",
+    "source_id": "src_026",
+    "verbatim": "magnesium glycinate sleep | vol 301000 | -18% 90d | related",
+    "voice_layer": "search",
+    "speaker_type": "unknown",
+    "captured_at": "",
+    "platform": "dataforseo",
+    "theme": "outcome",
+    "tension": "Search interest in magnesium glycinate for sleep is declining.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "seo",
+      "watchlist"
+    ],
+    "why_it_matters": "Declining search interest may indicate shifting consumer priorities.",
+    "do_not_claim": "This does not imply reduced effectiveness of magnesium glycinate for sleep."
+  },
+  {
+    "evidence_id": "ev_015",
+    "source_id": "src_029",
+    "verbatim": "magnesium glycinate side effects | vol 33100 | +0% 90d | related",
+    "voice_layer": "search",
+    "speaker_type": "unknown",
+    "captured_at": "",
+    "platform": "dataforseo",
+    "theme": "trust",
+    "tension": "Consistent search interest in side effects indicates ongoing consumer concern.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "seo",
+      "watchlist"
+    ],
+    "why_it_matters": "Understanding consumer concerns can guide product transparency.",
+    "do_not_claim": "This does not confirm the presence of side effects."
+  },
+  {
+    "evidence_id": "ev_016",
+    "source_id": "src_011",
+    "verbatim": "carbonate: at least one prominent longevity clinician argues this is more fully absorbed than glycinate/citrate/oxide. underrated and rarely talked about on reddit.",
+    "interpretation": "Magnesium carbonate is suggested to have better absorption than other forms, yet it's not widely discussed.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-05-12",
+    "platform": "reddit",
+    "theme": "switching",
+    "tension": "Magnesium carbonate is underrated despite claims of superior absorption.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "watchlist",
+      "product_messaging"
+    ],
+    "why_it_matters": "Operators should consider highlighting magnesium carbonate's absorption benefits in messaging.",
+    "do_not_claim": "This does not prove magnesium carbonate is superior in all contexts."
+  },
+  {
+    "evidence_id": "ev_017",
+    "source_id": "src_011",
+    "verbatim": "oxide: cheapest, lower bioavailability, but used by some clinicians anyway (and works as a laxative).",
+    "interpretation": "Magnesium oxide is noted for its low cost and laxative effect, despite poor absorption.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-05-12",
+    "platform": "reddit",
+    "theme": "pricing",
+    "tension": "Magnesium oxide is cheap but poorly absorbed, yet still used by some clinicians.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "watchlist",
+      "product_messaging"
+    ],
+    "why_it_matters": "Understanding why some still choose oxide can inform product positioning.",
+    "do_not_claim": "This does not prove magnesium oxide is effective for sleep."
+  },
+  {
+    "evidence_id": "ev_018",
+    "source_id": "src_011",
+    "verbatim": "threonate: developed for brain penetration -- used more for cognition. researchers note the elemental magnesium content is very low, so it's a poor choice for hitting your daily total.",
+    "interpretation": "Magnesium threonate is specialized for cognitive benefits but not for general magnesium supplementation.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-05-12",
+    "platform": "reddit",
+    "theme": "outcome",
+    "tension": "Magnesium threonate is effective for cognition but not for meeting daily magnesium needs.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "product_messaging",
+      "creator_partnerships"
+    ],
+    "why_it_matters": "Highlighting threonate's cognitive benefits can attract a niche market.",
+    "do_not_claim": "This does not prove threonate is effective for sleep."
+  },
+  {
+    "evidence_id": "ev_019",
+    "source_id": "src_011",
+    "verbatim": "malate: similar bioavailability story to glycinate. general-use, not sleep-specific.",
+    "interpretation": "Magnesium malate is comparable to glycinate in absorption but not specifically for sleep.",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-05-12",
+    "platform": "reddit",
+    "theme": "switching",
+    "tension": "Magnesium malate is well-absorbed but not targeted for sleep benefits.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "product_messaging",
+      "watchlist"
+    ],
+    "why_it_matters": "Understanding malate's general use can guide product differentiation.",
+    "do_not_claim": "This does not prove malate is ineffective for sleep."
+  },
+  {
+    "evidence_id": "ev_020",
+    "source_id": "src_023",
+    "verbatim": "🧘‍♂️ L-Theanine to calm your nervous system",
+    "interpretation": "L-Theanine is marketed for its calming effects on the nervous system.",
+    "voice_layer": "ad",
+    "speaker_type": "competitor",
+    "captured_at": "2026-05-13",
+    "platform": "meta_ad_library",
+    "theme": "outcome",
+    "tension": "L-Theanine is positioned as a calming agent in sleep supplements.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "ads",
+      "positioning"
+    ],
+    "why_it_matters": "L-Theanine's calming properties can enhance sleep product appeal.",
+    "do_not_claim": "This does not prove L-Theanine alone improves sleep."
+  },
+  {
+    "evidence_id": "ev_021",
+    "source_id": "src_009",
+    "verbatim": "The Best Sleep of My Life",
+    "interpretation": "Magnesium malate may have an energizing effect, which could be counterproductive for sleep. synthesis (not a raw quote): The malate is slightly energizing (it's par...",
+    "voice_layer": "user",
+    "speaker_type": "customer",
+    "captured_at": "2026-03-18",
+    "platform": "reddit",
+    "theme": "outcome",
+    "tension": "Magnesium malate's energizing effect may conflict with sleep goals.",
+    "confidence": "direct_quote",
+    "usable_for": [
+      "watchlist",
+      "product_messaging"
+    ],
+    "why_it_matters": "Understanding malate's potential energizing effect can guide product recommendations.",
+    "do_not_claim": "This does not prove malate is unsuitable for all sleep aids."
+  }
+]

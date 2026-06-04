@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-06-01T17:40:00Z",
+  "run_dir": "examples/sample-run-saas",
+  "market_slug": "shared-inbox-saas",
+  "business_type": "saas",
+  "source_count": 15,
+  "evidence_count": 32,
+  "confidence_distribution": {
+    "direct_quote": 27,
+    "strong_inference": 2,
+    "weak_pattern": 2,
+    "do_not_use_yet": 1
+  },
+  "source_type_distribution": {
+    "review": 5,
+    "forum": 2,
+    "support_ticket": 2,
+    "sales_call_notes": 2,
+    "churn_survey": 1,
+    "creator_video": 1,
+    "creator_post": 1,
+    "creator_podcast": 1
+  },
+  "distinct_source_types": 8,
+  "thin_pool": false,
+  "angle_count": 5,
+  "stages": [
+    {"skill": "source-intake", "status": "complete", "output": "01-source-index.md"},
+    {"skill": "voice-extractor", "status": "complete", "output": "02-evidence-cards.json"},
+    {"skill": "objection-mapper", "status": "complete", "output": "04-objection-map.md"},
+    {"skill": "angle-synthesizer", "status": "complete", "output": "06-angle-slate.md"},
+    {"skill": "brief-forge", "status": "complete", "output": "07-brief-pack.md"}
+  ],
+  "files": {
+    "00-intake.md": true,
+    "00b-scope-contract.md": true,
+    "01-source-index.md": true,
+    "02-evidence-cards.json": true,
+    "03-voice-map.md": true,
+    "04-objection-map.md": true,
+    "04b-competitor-map.md": true,
+    "05-creator-map.md": true,
+    "06-angle-slate.md": true,
+    "07-brief-pack.md": true,
+    "08-watchlist.md": true,
+    "run-manifest.json": true
+  },
+  "validation_status": "pass",
+  "warnings": []
+}

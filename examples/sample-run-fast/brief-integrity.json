@@ -1,0 +1,253 @@
+{
+  "moving_cited_ids_before": [
+    "ev_001",
+    "ev_003",
+    "ev_006",
+    "ev_010",
+    "ev_011"
+  ],
+  "exposed_cited_ids_before": [
+    "ev_017",
+    "ev_018",
+    "ev_021"
+  ],
+  "overlap_ids": [],
+  "stripped_from_moving": [],
+  "dropped_moving_lines": [],
+  "unknown_cited_ids": [],
+  "sections_found": {
+    "moving": true,
+    "exposed": true
+  },
+  "enforcement_parseable": true,
+  "rewritten": false,
+  "generated_copy_corrections": {
+    "exclamations_removed": 0,
+    "banned_phrases_removed": [],
+    "any": false
+  },
+  "allowed_moving_ids": {
+    "glycinate-sleep-calm": [
+      "ev_011",
+      "ev_001",
+      "ev_006"
+    ],
+    "glycinate-gentle-stomach": [
+      "ev_010",
+      "ev_003"
+    ],
+    "malate-general-use-not-sleep": [
+      "ev_019"
+    ],
+    "glycinate-threonate-stack-better-sleep": [
+      "ev_006"
+    ]
+  },
+  "allowed_exposed_ids": [
+    "ev_017",
+    "ev_018",
+    "ev_021"
+  ],
+  "search_gate": {
+    "settled_keys": [
+      "carbonate-underrated-absorption",
+      "malate-energizing-effect",
+      "oxide-cheap-laxative"
+    ],
+    "search_class_by_key": {
+      "glycinate-sleep-calm": "rising",
+      "glycinate-gentle-stomach": "rising",
+      "carbonate-underrated-absorption": "mature",
+      "oxide-cheap-laxative": "mature",
+      "threonate-cognition-not-daily": "rising",
+      "malate-general-use-not-sleep": "rising",
+      "l-theanine-calm-nervous-system": "rising",
+      "glycinate-threonate-stack-better-sleep": "rising",
+      "glycinate-causes-3am-wakeup": "rising",
+      "malate-energizing-effect": "mature"
+    },
+    "summary": {
+      "terms": {
+        "glycinate-sleep-calm": {
+          "term": "magnesium glycinate sleep",
+          "search_classification": "rising",
+          "voice_classification": "diffusing",
+          "gated_classification": "diffusing",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "glycinate-gentle-stomach": {
+          "term": "magnesium glycinate stomach",
+          "search_classification": "rising",
+          "voice_classification": "diffusing",
+          "gated_classification": "diffusing",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "carbonate-underrated-absorption": {
+          "term": "magnesium carbonate absorption",
+          "search_classification": "mature",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": true
+        },
+        "oxide-cheap-laxative": {
+          "term": "magnesium oxide",
+          "search_classification": "mature",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": true
+        },
+        "threonate-cognition-not-daily": {
+          "term": "magnesium l-threonate cognition",
+          "search_classification": "rising",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "malate-general-use-not-sleep": {
+          "term": "magnesium malate sleep",
+          "search_classification": "rising",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "l-theanine-calm-nervous-system": {
+          "term": "l-theanine calm",
+          "search_classification": "rising",
+          "voice_classification": "leading_edge",
+          "gated_classification": "diffusing",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "glycinate-threonate-stack-better-sleep": {
+          "term": "magnesium glycinate sleep",
+          "search_classification": "rising",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "glycinate-causes-3am-wakeup": {
+          "term": "magnesium glycinate",
+          "search_classification": "rising",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": false
+        },
+        "malate-energizing-effect": {
+          "term": "magnesium malate",
+          "search_classification": "mature",
+          "voice_classification": "established",
+          "gated_classification": "established",
+          "early_claim_allowed": false,
+          "do_not_use_yet": true
+        }
+      },
+      "blocked_signals": [
+        {
+          "concept_key": "carbonate-underrated-absorption",
+          "term": "magnesium carbonate absorption",
+          "search_classification": "mature",
+          "voice_classification": "established",
+          "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+          "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+        },
+        {
+          "concept_key": "oxide-cheap-laxative",
+          "term": "magnesium oxide",
+          "search_classification": "mature",
+          "voice_classification": "established",
+          "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+          "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+        },
+        {
+          "concept_key": "malate-energizing-effect",
+          "term": "magnesium malate",
+          "search_classification": "mature",
+          "voice_classification": "established",
+          "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+          "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+        }
+      ],
+      "by_search_class": {
+        "rising": 7,
+        "mature": 3
+      },
+      "n_blocked": 3
+    }
+  },
+  "ungrounded_claims": [
+    {
+      "claim": "- **glycinate-gentle-stomach**: Despite its reputation for being gentle, some users point out that other forms like magnesium oxide are still used due to their cost-effectiveness, even if they are less bioavailable (ev_017).",
+      "cited_ids": [
+        "ev_017"
+      ],
+      "verdict": "unsupported",
+      "reason": "No mention of glycinate or its gentleness in the quote."
+    },
+    {
+      "claim": "- **malate-energizing-effect**: Magnesium malate's energizing properties may conflict with sleep goals, which contradicts its use as a sleep aid (ev_021).",
+      "cited_ids": [
+        "ev_021"
+      ],
+      "verdict": "contradicted",
+      "reason": "Quote suggests magnesium malate aids sleep, not conflicts with it."
+    }
+  ],
+  "grounding_pass": {
+    "ran": true,
+    "n_claims": 5,
+    "n_relabeled": 1,
+    "heuristic": true,
+    "note": ""
+  },
+  "stage_map": {
+    "ran": true,
+    "move_counts": {
+      "ride_now": 7,
+      "win_the_fight": 3
+    },
+    "risers": [
+      "l-theanine-calm-nervous-system",
+      "glycinate-gentle-stomach",
+      "malate-general-use-not-sleep",
+      "glycinate-sleep-calm",
+      "glycinate-threonate-stack-better-sleep",
+      "threonate-cognition-not-daily",
+      "glycinate-causes-3am-wakeup"
+    ],
+    "faders": [],
+    "risers_faders_note": "10 signal(s) carry a real search rise_ratio; 0 unscored (search stage unverified).",
+    "saturation_note": "ad pool is thin: only 2 distinct advertiser(s) in the whole pull (need >= 3 to call an angle commoditized market-wide). reporting per-angle ad presence as a directional read only, not a saturation verdict.",
+    "saturation_degraded": true,
+    "saturated_angles": [],
+    "exposure_velocity_note": "all 3 dated exposed card(s) fall in the recent 90-day window (prior window empty); cannot establish a recent-vs-prior trend. reporting objections unranked, NOT as rising.",
+    "exposure_velocity_degraded": true,
+    "exposure_direction": "indeterminate",
+    "demand_sizing_note": "10 term(s) carry a real DataForSEO current-demand index (0..100 Google Trends scale, relative not absolute volume).",
+    "stage_cited_ids": [
+      "ev_001",
+      "ev_003",
+      "ev_006",
+      "ev_010",
+      "ev_011",
+      "ev_016",
+      "ev_019"
+    ],
+    "stripped_exposed_from_positive": [],
+    "unknown_cited_in_stage": []
+  },
+  "final_overlap_ids": [],
+  "final_unknown_cited_ids": [],
+  "final_stage_exposed_overlap_ids": [],
+  "llm_brief": {
+    "ok": true,
+    "note": ""
+  }
+}

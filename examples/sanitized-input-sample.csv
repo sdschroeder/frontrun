@@ -1,0 +1,33 @@
+source_id,verbatim,speaker_type,source_type,platform,source_url,date,rating,speaker_label,is_public,notes
+src_001,"i churned the day they removed CSV export. that was the one thing keeping me on the paid plan.",customer,review,g2,https://example.com/r/001,2026-04-02,2,Ops lead at a 12-person agency,public,churn review left after downgrade
+src_002,"we switched off the moment a single 8am sync silently dropped 400 rows and nobody got alerted.",customer,support_ticket,zendesk,,2026-03-18,,Mid-market RevOps,anonymized,escalated ticket
+src_003,"pricing is confusing",prospect,review,capterra,https://example.com/r/003,2026-02-11,3,,public,low-signal but tagged
+src_004,"it's not the $49. it's that the $49 plan caps you at 3 seats and seat 4 jumps you to $290. felt like a trap.",customer,review,g2,https://example.com/r/004,2026-04-21,2,Head of growth,public,specific pricing cliff complaint
+src_005,"i don't trust a dashboard i can't export. if i can't get my data out, i don't really own it.",prospect,forum_post,reddit,https://example.com/r/005,2026-03-30,,r/SaaS regular,public,trust + data ownership
+src_006,"great product",customer,review,app_store,https://example.com/r/006,2026-01-09,5,,public,noise
+src_007,"the onboarding made me set up 6 integrations before i could see a single number. i bailed on day one.",prospect,review,capterra,https://example.com/r/007,2026-04-15,1,Solo founder,public,onboarding friction, time-to-value
+src_008,"your competitor brags about being the single source of truth. cute. mine still double-counts refunds.",customer,forum_post,reddit,https://example.com/r/008,2026-04-08,,Finance ops,public,competitor jab + specific defect
+src_009,"support took 9 days to answer a billing question. nine. i had already moved my team by then.",customer,review,trustpilot,https://example.com/r/009,2026-03-22,1,,public,support SLA + churn
+src_010,"honestly love it",customer,review,app_store,https://example.com/r/010,2026-02-02,5,,public,noise
+src_011,"i kept a google sheet on the side because i never believed the in-app numbers after the refund bug.",customer,interview_note,internal,,2026-03-05,,Customer success call notes,private,workaround behavior, trust gap
+src_012,"@datafig keeps saying 'your numbers should survive an audit' and now half my team repeats that line.",creator,social_post,x,https://example.com/r/012,2026-04-12,,Fractional CFO creator,public,creator-minted phrase diffusing into users
+src_013,"the 8am sync is the whole product. if that breaks, everything downstream is wrong and i look stupid in the board meeting.",customer,interview_note,internal,,2026-04-19,,VP Finance,private,stakes + emotional charge
+src_014,"meh, it's fine",prospect,review,g2,https://example.com/r/014,2026-01-28,3,,public,noise
+src_015,"for my supplement brand i need to know which SKU is driving repeat orders, not a vanity 'revenue is up' chart.",customer,review,shopify_app_store,https://example.com/r/015,2026-04-03,3,DTC supplement founder,public,DTC outcome specificity
+src_016,"i'd pay double if returns and chargebacks showed net, not gross. gross revenue lies to me.",customer,forum_post,reddit,https://example.com/r/016,2026-03-27,,DTC apparel operator,public,willingness to pay tied to specific need
+src_017,"the free trial gives you everything then strips the export on day 15. that bait and switch killed my trust.",prospect,review,capterra,https://example.com/r/017,2026-04-09,1,,public,trial mechanics, trust
+src_018,"good",customer,review,app_store,https://example.com/r/018,2026-02-14,4,,public,noise
+src_019,"i tell every founder in my slack: pick the tool you can leave. lock-in is a tax you pay later.",creator,podcast_transcript,youtube,https://example.com/r/019,2026-03-15,,DTC growth podcast host,public,creator frame on lock-in
+src_020,"the refund bug cost us a real audit finding. our accountant flagged it. that's not a 'concern,' that's a liability.",customer,support_ticket,intercom,,2026-04-17,,Controller at a DTC brand,anonymized,high stakes, proof object exists
+src_021,"setup was actually painless, had my first dashboard in 4 minutes",customer,review,g2,https://example.com/r/021,2026-03-11,5,,public,positive onboarding counterpoint
+src_022,"i don't want another report. i want to know which ad to kill before i waste another $2k this week.",prospect,interview_note,internal,,2026-04-22,,DTC media buyer,private,commercial intent, decision-tied
+src_023,"competitor X owns 'beautiful dashboards.' fine. nobody switches for pretty. they switch when the number is wrong.",customer,forum_post,reddit,https://example.com/r/023,2026-04-05,,Analytics consultant,public,competitor strength to NOT attack + wedge
+src_024,"love the product",customer,review,app_store,https://example.com/r/024,2026-01-19,5,,public,noise
+src_025,"@datafig 's 'survive an audit' framing is why i finally moved my bookkeeping client over. that one line did it.",customer,social_post,x,https://example.com/r/025,2026-04-20,,Bookkeeper,public,proof the diffusing phrase drives switching
+src_026,"i heard their enterprise tier finally does net revenue but i couldn't confirm it on a sales call.",prospect,interview_note,internal,,2026-04-14,,Evaluating buyer,private,hearsay, do_not_use_yet candidate
+src_027,"the thing that sold me was a 14-second loom showing a refund flowing through to net. no slide deck. just the number moving.",customer,interview_note,internal,,2026-04-11,,Won deal notes,private,what closed, proof format
+src_028,"pricing",prospect,review,capterra,https://example.com/r/028,2026-01-30,3,,public,noise
+src_029,"i need this to work on my phone at 6am before standup, not just on desktop.",prospect,forum_post,reddit,https://example.com/r/029,2026-03-19,,Early-stage founder,public,context of use, weak single mention
+src_030,"every other tool talks about 'actionable insights.' i just want the 8am sync to not lie to me.",customer,review,trustpilot,https://example.com/r/030,2026-04-06,2,,public,banned-phrase contrast, anti-mush
+src_031,"we left for a cheaper option and came back in 6 weeks because the cheaper one couldn't reconcile stripe.",customer,review,g2,https://example.com/r/031,2026-04-18,4,RevOps manager,public,switch_trigger + win-back
+src_032,"the 'export your data anytime' badge on their pricing page is the only reason i even started the trial.",prospect,review,capterra,https://example.com/r/032,2026-03-28,,,public,what the LP badge did, positioning proof

@@ -1,0 +1,40 @@
+{
+  "name": "frontrun",
+  "version": "0.1.0",
+  "description": "Paste a URL. Frontrun reads your category across reviews, creators, ads, and search, then hands you where the category is moving, where competitors are exposed, and the ad angle to run. Every claim traces to a real sentence someone said.",
+  "author": {
+    "name": "Matthew Berman"
+  },
+  "homepage": "https://github.com/TheMattBerman/frontrun",
+  "repository": "https://github.com/TheMattBerman/frontrun",
+  "license": "MIT",
+  "keywords": [
+    "voice-of-customer",
+    "market-research",
+    "positioning",
+    "marketing-briefs",
+    "copywriting",
+    "skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Frontrun",
+    "shortDescription": "Paste a URL, read your category, get the angle to run",
+    "longDescription": "Frontrun reads a category the way a sharp operator would. Paste a URL and it pulls raw market voice across reviews, creators, ads, and search, then hands you where the category is moving, where competitors are exposed, and the ad angle to run next. One orchestrator sequences five specialists across a numbered run packet: intake, evidence cards, voice map, objection map, competitor map, creator map, ranked angle slate, brief pack, and watchlist. Every claim traces to a real sentence someone actually said. The operator stays the editor.",
+    "developerName": "Matthew Berman",
+    "category": "Marketing",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/TheMattBerman/frontrun",
+    "defaultPrompt": [
+      "Read my category from this URL and tell me where it is moving",
+      "Turn these reviews and support tickets into source-backed briefs",
+      "Find the 3 angles to test this week from my market's language"
+    ],
+    "brandColor": "#0F766E",
+    "screenshots": []
+  }
+}

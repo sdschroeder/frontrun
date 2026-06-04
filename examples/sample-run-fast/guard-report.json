@@ -1,0 +1,143 @@
+{
+  "run_dir": "/path/to/frontrun/frontrun-runs/2026-06-03-mature-live2",
+  "frames_key": "magnesium-sleep",
+  "llm_assist_active": true,
+  "llm_assist_note": "OPENAI_API_KEY found; LLM used on borderline (abstained) pairs only.",
+  "gate_summary": {
+    "would_be_diffusing_frames_checked": 2,
+    "polarity_splits_found": 1,
+    "object_collisions_found": 0,
+    "merged_polarity_collisions": 0,
+    "hard_layer_leaks": 1,
+    "soft_layer_leaks": 0,
+    "overall_gate": "BLOCK",
+    "gate_legend": "BLOCK=do not promote (in-frame split / merged collision / ad inside frame); WARN=promote positive frame but report counter-narrative + competitor-ad collision; PASS=clean."
+  },
+  "frame_polarity_reports": [
+    {
+      "concept_key": "glycinate-sleep-calm",
+      "frame": "Creators promote magnesium glycinate as part of a holistic sleep solution.",
+      "would_classify_as": "diffusing",
+      "creator_evidence_ids": [
+        "ev_011"
+      ],
+      "user_echo_ids": [
+        "ev_006"
+      ],
+      "polarity_verdict": "aligned",
+      "claim_sign": 1,
+      "aligned_echo_ids": [
+        "ev_006"
+      ],
+      "opposing_echo_ids": [],
+      "neutral_echo_ids": [],
+      "echo_detail": [
+        {
+          "evidence_id": "ev_006",
+          "sign": 1,
+          "verdict": "aligned",
+          "subject_form": "glycinate",
+          "echo_forms": [
+            "glycinate"
+          ],
+          "attaches_to_subject": true,
+          "pos_cues": [
+            "deeper",
+            "improves",
+            "noticeably deeper",
+            "stopped"
+          ],
+          "neg_cues": [
+            "3am",
+            "waking up at 3am"
+          ],
+          "llm_used": false
+        }
+      ],
+      "gate": "PASS"
+    },
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "frame": "Magnesium glycinate is preferred for its gentleness on the stomach compared to citrate.",
+      "would_classify_as": "diffusing",
+      "creator_evidence_ids": [
+        "ev_010"
+      ],
+      "user_echo_ids": [
+        "ev_017",
+        "ev_018"
+      ],
+      "polarity_verdict": "split",
+      "claim_sign": -1,
+      "aligned_echo_ids": [],
+      "opposing_echo_ids": [
+        "ev_017",
+        "ev_018"
+      ],
+      "neutral_echo_ids": [],
+      "echo_detail": [
+        {
+          "evidence_id": "ev_017",
+          "sign": 1,
+          "verdict": "opposite",
+          "subject_form": "glycinate",
+          "echo_forms": [
+            "oxide"
+          ],
+          "attaches_to_subject": true,
+          "pos_cues": [
+            "works"
+          ],
+          "neg_cues": [],
+          "llm_used": false
+        },
+        {
+          "evidence_id": "ev_018",
+          "sign": 1,
+          "verdict": "opposite",
+          "subject_form": "glycinate",
+          "echo_forms": [
+            "threonate"
+          ],
+          "attaches_to_subject": true,
+          "pos_cues": [
+            "effective"
+          ],
+          "neg_cues": [],
+          "llm_used": false
+        }
+      ],
+      "gate": "BLOCK",
+      "proposed_decomposition": {
+        "positive_frame": {
+          "concept_key": "glycinate-gentle-stomach",
+          "frame": "Magnesium glycinate is preferred for its gentleness on the stomach compared to citrate.",
+          "creator_evidence_ids": [
+            "ev_010"
+          ],
+          "aligned_user_echo_ids": []
+        },
+        "counter_narrative_frame": {
+          "concept_key": "glycinate-gentle-stomach-COUNTER",
+          "frame": "OPPOSITE polarity: users report the inverse outcome for this object",
+          "opposing_user_echo_ids": [
+            "ev_017",
+            "ev_018"
+          ],
+          "value": "this is a 'where you're exposed' signal; do not promote as diffusing reach"
+        }
+      }
+    }
+  ],
+  "object_collisions": [],
+  "hard_layer_leaks": [
+    {
+      "concept_key": "l-theanine-calm-nervous-system",
+      "leaked_evidence_id": "ev_020",
+      "leaked_layer": "ad",
+      "severity": "BLOCK",
+      "why": "ad-layer card is inside a frame; counting it as user/creator diffusion reach inflates organic diffusion."
+    }
+  ],
+  "soft_layer_leaks": []
+}

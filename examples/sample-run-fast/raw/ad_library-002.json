@@ -1,0 +1,98 @@
+{
+  "ad_archive_id": "1504986800699525",
+  "collation_count": 1,
+  "collation_id": "910059952002565",
+  "is_active": true,
+  "page_id": "100121786362088",
+  "page_is_deleted": false,
+  "snapshot": {
+    "branded_content": null,
+    "page_id": "100121786362088",
+    "page_is_deleted": false,
+    "page_profile_uri": "https://www.facebook.com/100090467149595/",
+    "root_reshared_post": null,
+    "byline": null,
+    "disclaimer_label": null,
+    "page_name": "We Heart Nutrition",
+    "page_profile_picture_url": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/564645416_1216301460322014_4720724607632390747_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=105&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rjxx4AgOWsIQ7kNvwGCVGrN&_nc_oc=AdpbgyyaPTUOZrZVstmpkUFsiEHywiNBtuiHa-Z71_Rv1GOV0_HDdYRooJ5h7kB8aGo&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=QXsP7GZCFN5dfuEBAu5TVQ&_nc_ss=7e289&oh=00_Af-pw-HkhZjvz1tGZ-CuqvgbiUUtkNx6bsSWe_zxnnqnhg&oe=6A267615",
+    "event": null,
+    "caption": "weheartnutrition.com",
+    "cta_text": "Shop now",
+    "cards": [],
+    "body": {
+      "text": "Why our magnesium glycinate isn't like the others... Research-backed. Bio-available. Premium ingredients that actually make a difference. We're serious about quality because we're serious about your family's health & supporting life."
+    },
+    "cta_type": "SHOP_NOW",
+    "display_format": "IMAGE",
+    "link_description": "We Heart Nutrition is a pro-life, family-owned supplement brand that honors life from conception. We craft premium, research-backed vitamins for every life stage & give 10% of every purchase to pregnancy resource centers, supporting moms & protecting babies with every bottle.",
+    "link_url": "https://www.weheartnutrition.com/",
+    "images": [
+      {
+        "image_crops": [],
+        "original_image_url": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/561539294_1363815998557268_580396309780374512_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=upCK_Lu9ZTgQ7kNvwELIuag&_nc_oc=Adr0GhUGNsijim0RyJ9nddo_URwSJwmQ0f4JzQgNn9t2DuG9n76b6iZKjKwBiI5hl5k&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=QXsP7GZCFN5dfuEBAu5TVQ&_nc_ss=7e289&oh=00_Af_jVWOmEIx5N-fA12utNPoiiYdqcDzPNdDt5kvB9PK2sA&oe=6A268848",
+        "resized_image_url": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.35426-6/561795974_1535735677843305_2670308643814386543_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=109&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=gqVkGh7GTScQ7kNvwGf_cSG&_nc_oc=AdpTb2pH3w05ZsulOBgpPhyMfwfw1guC2bwm7obCRhs9TyTWWYYzwjLa90wjhFGPecM&_nc_zt=14&_nc_ht=scontent-bos5-1.xx&_nc_gid=QXsP7GZCFN5dfuEBAu5TVQ&_nc_ss=7e289&oh=00_Af98LRFJocTDjpFN6GJC7FtVmvU4X7EJ5155lkw921hFSg&oe=6A2688F9",
+        "watermarked_resized_image_url": ""
+      }
+    ],
+    "page_categories": [
+      "Vitamins/supplements"
+    ],
+    "page_like_count": 18847,
+    "title": "Wholesome Supplements. Wholesome Values.",
+    "videos": [],
+    "is_reshared": false,
+    "extra_links": [],
+    "extra_texts": [],
+    "extra_images": [],
+    "extra_videos": [],
+    "country_iso_code": null,
+    "brazil_tax_id": null,
+    "additional_info": null,
+    "ec_certificates": []
+  },
+  "has_user_reported": false,
+  "report_count": null,
+  "menu_items": [],
+  "state_media_run_label": null,
+  "page_name": "We Heart Nutrition",
+  "impressions_with_index": {
+    "impressions_text": null,
+    "impressions_index": -1
+  },
+  "gated_type": "ELIGIBLE",
+  "categories": [
+    "UNKNOWN"
+  ],
+  "is_aaa_eligible": false,
+  "contains_digital_created_media": false,
+  "reach_estimate": null,
+  "currency": "",
+  "spend": null,
+  "end_date": 1780470000,
+  "publisher_platform": [
+    "FACEBOOK",
+    "INSTAGRAM",
+    "AUDIENCE_NETWORK",
+    "MESSENGER",
+    "THREADS"
+  ],
+  "start_date": 1760684400,
+  "contains_sensitive_content": false,
+  "total_active_time": null,
+  "regional_regulation_data": {
+    "finserv": {
+      "is_deemed_finserv": false,
+      "is_limited_delivery": false
+    },
+    "tw_anti_scam": {
+      "is_limited_delivery": false
+    }
+  },
+  "hide_data_status": "NONE",
+  "fev_info": null,
+  "ad_id": null,
+  "targeted_or_reached_countries": [],
+  "url": "https://www.facebook.com/ads/library?id=1504986800699525",
+  "start_date_string": "2025-10-17T07:00:00.000Z",
+  "end_date_string": "2026-06-03T07:00:00.000Z"
+}

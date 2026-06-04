@@ -1,0 +1,780 @@
+{
+  "run_dir": "/path/to/frontrun/frontrun-runs/2026-06-03-mature-live2",
+  "frames_key": "magnesium-sleep",
+  "signals": [
+    {
+      "concept_key": "glycinate-sleep-calm",
+      "frame": "Creators promote magnesium glycinate as part of a holistic sleep solution.",
+      "layer_origin": "creator",
+      "classification": "diffusing",
+      "creator_evidence_ids": [
+        "ev_011"
+      ],
+      "user_evidence_ids": [
+        "ev_001",
+        "ev_006"
+      ],
+      "n_creators": 1,
+      "n_user_cards": 2,
+      "reach": 0.667,
+      "freshness": 1.031,
+      "specificity": 0.6,
+      "diffusing_premium": 0.35,
+      "movement_score": 0.948,
+      "why_leading_edge": "creator-minted phrase has crossed into user voice (1 creator src -> 2 user card(s)) -- proven and spreading.",
+      "search_term": "magnesium glycinate sleep",
+      "demand_scope": "angle",
+      "head_term": "magnesium glycinate",
+      "search_trajectory": {
+        "term": "magnesium glycinate sleep",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 61,
+          "current": 70.5,
+          "peak": 73.0,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 96.6,
+          "recent_avg": 56.6,
+          "earlier_avg": 32.5,
+          "rise_ratio": 1.74,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "diffusing",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "diffusing",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 70.5,
+        "peak": 73.0,
+        "current_pct_of_peak": 96.6,
+        "rise_ratio": 1.74,
+        "recent_avg": 56.6,
+        "earlier_avg": 32.5,
+        "peak_month": "2026-04",
+        "n_months": 61,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "glycinate-gentle-stomach",
+      "frame": "Magnesium glycinate is preferred for its gentleness on the stomach compared to citrate.",
+      "layer_origin": "creator",
+      "classification": "diffusing",
+      "creator_evidence_ids": [
+        "ev_010"
+      ],
+      "user_evidence_ids": [
+        "ev_003",
+        "ev_017",
+        "ev_018"
+      ],
+      "n_creators": 1,
+      "n_user_cards": 3,
+      "reach": 0.774,
+      "freshness": 0.735,
+      "specificity": 0.6,
+      "diffusing_premium": 0.35,
+      "movement_score": 0.919,
+      "why_leading_edge": "creator-minted phrase has crossed into user voice (1 creator src -> 3 user card(s)) -- proven and spreading.",
+      "search_term": "magnesium glycinate stomach",
+      "demand_scope": "angle",
+      "head_term": "magnesium glycinate",
+      "search_trajectory": {
+        "term": "magnesium glycinate stomach",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 48,
+          "current": 71.0,
+          "peak": 71.0,
+          "peak_month": "2026-05",
+          "current_pct_of_peak": 100.0,
+          "recent_avg": 43.8,
+          "earlier_avg": 19.8,
+          "rise_ratio": 2.21,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "diffusing",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "diffusing",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 71.0,
+        "peak": 71.0,
+        "current_pct_of_peak": 100.0,
+        "rise_ratio": 2.21,
+        "recent_avg": 43.8,
+        "earlier_avg": 19.8,
+        "peak_month": "2026-05",
+        "n_months": 48,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "carbonate-underrated-absorption",
+      "frame": "Magnesium carbonate is underrated despite claims of superior absorption.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_016"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.735,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.419,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium carbonate absorption",
+      "demand_scope": "angle",
+      "head_term": "magnesium carbonate",
+      "search_trajectory": {
+        "term": "magnesium carbonate absorption",
+        "classification": "mature",
+        "metrics": {
+          "n_months": 6,
+          "current": 54.0,
+          "peak": 77.8,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 69.4,
+          "recent_avg": 56.3,
+          "earlier_avg": 56.3,
+          "rise_ratio": 1.0,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is high relative to its own history and has been elevated for a sustained stretch -- the category already settled here."
+      },
+      "search_classification": "mature",
+      "gate_decision": {
+        "search_classification": "mature",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": true,
+        "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+        "lead_time_days": null,
+        "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+      },
+      "gated_classification": "established",
+      "recommended_move": "win_the_fight",
+      "stage_metrics": {
+        "current": 54.0,
+        "peak": 77.8,
+        "current_pct_of_peak": 69.4,
+        "rise_ratio": 1.0,
+        "recent_avg": 56.3,
+        "earlier_avg": 56.3,
+        "peak_month": "2026-04",
+        "n_months": 6,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "oxide-cheap-laxative",
+      "frame": "Magnesium oxide is cheap but poorly absorbed, yet still used by some clinicians.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_017"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.735,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.419,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium oxide",
+      "demand_scope": "category",
+      "head_term": "magnesium oxide",
+      "search_trajectory": {
+        "term": "magnesium oxide",
+        "classification": "mature",
+        "metrics": {
+          "n_months": 61,
+          "current": 78.8,
+          "peak": 90.2,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 87.4,
+          "recent_avg": 75.0,
+          "earlier_avg": 61.4,
+          "rise_ratio": 1.22,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is high relative to its own history and has been elevated for a sustained stretch -- the category already settled here."
+      },
+      "search_classification": "mature",
+      "gate_decision": {
+        "search_classification": "mature",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": true,
+        "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+        "lead_time_days": null,
+        "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+      },
+      "gated_classification": "established",
+      "recommended_move": "win_the_fight",
+      "stage_metrics": {
+        "current": 78.8,
+        "peak": 90.2,
+        "current_pct_of_peak": 87.4,
+        "rise_ratio": 1.22,
+        "recent_avg": 75.0,
+        "earlier_avg": 61.4,
+        "peak_month": "2026-04",
+        "n_months": 61,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "threonate-cognition-not-daily",
+      "frame": "Magnesium threonate is effective for cognition but not for meeting daily magnesium needs.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_018"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.735,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.419,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium l-threonate cognition",
+      "demand_scope": "angle",
+      "head_term": "magnesium l-threonate",
+      "search_trajectory": {
+        "term": "magnesium l-threonate cognition",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 10,
+          "current": 56.5,
+          "peak": 56.5,
+          "peak_month": "2026-05",
+          "current_pct_of_peak": 100.0,
+          "recent_avg": 34.1,
+          "earlier_avg": 23.0,
+          "rise_ratio": 1.48,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 56.5,
+        "peak": 56.5,
+        "current_pct_of_peak": 100.0,
+        "rise_ratio": 1.48,
+        "recent_avg": 34.1,
+        "earlier_avg": 23.0,
+        "peak_month": "2026-05",
+        "n_months": 10,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "malate-general-use-not-sleep",
+      "frame": "Magnesium malate is well-absorbed but not targeted for sleep benefits.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_019"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.735,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.419,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium malate sleep",
+      "demand_scope": "angle",
+      "head_term": "magnesium malate",
+      "search_trajectory": {
+        "term": "magnesium malate sleep",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 29,
+          "current": 60.2,
+          "peak": 75.5,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 79.7,
+          "recent_avg": 49.3,
+          "earlier_avg": 27.9,
+          "rise_ratio": 1.77,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 60.2,
+        "peak": 75.5,
+        "current_pct_of_peak": 79.7,
+        "rise_ratio": 1.77,
+        "recent_avg": 49.3,
+        "earlier_avg": 27.9,
+        "peak_month": "2026-04",
+        "n_months": 29,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "l-theanine-calm-nervous-system",
+      "frame": "L-Theanine is marketed for its calming effects on the nervous system.",
+      "layer_origin": "creator",
+      "classification": "leading_edge",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [],
+      "n_creators": 0,
+      "n_user_cards": 0,
+      "reach": 0.0,
+      "freshness": 0.5,
+      "specificity": 0.6,
+      "diffusing_premium": 0.1,
+      "movement_score": 0.354,
+      "why_leading_edge": "creators are minting 'L-Theanine is marketed for its calming effects on the nervous system.' but it has not reached user voice yet (0 creator src, 0 user cards) -- the leading edge.",
+      "search_term": "l-theanine calm",
+      "demand_scope": "angle",
+      "head_term": "l-theanine",
+      "search_trajectory": {
+        "term": "l-theanine calm",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 27,
+          "current": 52.5,
+          "peak": 83.5,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 62.9,
+          "recent_avg": 43.6,
+          "earlier_avg": 17.6,
+          "rise_ratio": 2.48,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "diffusing",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "diffusing",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 52.5,
+        "peak": 83.5,
+        "current_pct_of_peak": 62.9,
+        "rise_ratio": 2.48,
+        "recent_avg": 43.6,
+        "earlier_avg": 17.6,
+        "peak_month": "2026-04",
+        "n_months": 27,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "glycinate-threonate-stack-better-sleep",
+      "frame": "Stacking glycinate with L-threonate is perceived to improve sleep more than glycinate alone.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_006"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.33,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.33,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium glycinate sleep",
+      "demand_scope": "angle",
+      "head_term": "magnesium glycinate",
+      "search_trajectory": {
+        "term": "magnesium glycinate sleep",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 61,
+          "current": 70.5,
+          "peak": 73.0,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 96.6,
+          "recent_avg": 56.6,
+          "earlier_avg": 32.5,
+          "rise_ratio": 1.74,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 70.5,
+        "peak": 73.0,
+        "current_pct_of_peak": 96.6,
+        "rise_ratio": 1.74,
+        "recent_avg": 56.6,
+        "earlier_avg": 32.5,
+        "peak_month": "2026-04",
+        "n_months": 61,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "glycinate-causes-3am-wakeup",
+      "frame": "Magnesium glycinate has mixed effects on sleep, with some users experiencing early awakenings.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_021"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.315,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.327,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium glycinate",
+      "demand_scope": "category",
+      "head_term": "magnesium glycinate",
+      "search_trajectory": {
+        "term": "magnesium glycinate",
+        "classification": "rising",
+        "metrics": {
+          "n_months": 61,
+          "current": 72.5,
+          "peak": 90.0,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 80.6,
+          "recent_avg": 64.9,
+          "earlier_avg": 45.5,
+          "rise_ratio": 1.43,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is in a sustained recent uptrend, not yet at its peak."
+      },
+      "search_classification": "rising",
+      "gate_decision": {
+        "search_classification": "rising",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false,
+        "reframe": null,
+        "lead_time_days": null,
+        "reason": "search demand is already rising -- this is real and diffusing, but the market is moving WITH you, so do not claim 'ahead of the market' or a lead time."
+      },
+      "gated_classification": "established",
+      "recommended_move": "ride_now",
+      "stage_metrics": {
+        "current": 72.5,
+        "peak": 90.0,
+        "current_pct_of_peak": 80.6,
+        "rise_ratio": 1.43,
+        "recent_avg": 64.9,
+        "earlier_avg": 45.5,
+        "peak_month": "2026-04",
+        "n_months": 61,
+        "source": "dataforseo_google_trends"
+      }
+    },
+    {
+      "concept_key": "malate-energizing-effect",
+      "frame": "Magnesium malate's energizing effect may conflict with sleep goals.",
+      "layer_origin": "user",
+      "classification": "established",
+      "creator_evidence_ids": [],
+      "user_evidence_ids": [
+        "ev_021"
+      ],
+      "n_creators": 0,
+      "n_user_cards": 1,
+      "reach": 0.333,
+      "freshness": 0.315,
+      "specificity": 0.6,
+      "diffusing_premium": 0.0,
+      "movement_score": 0.327,
+      "why_leading_edge": "organic user-voice frame (1 user cards), no creator origin in this corpus -- present but no leading edge to ride.",
+      "search_term": "magnesium malate",
+      "demand_scope": "category",
+      "head_term": "magnesium malate",
+      "search_trajectory": {
+        "term": "magnesium malate",
+        "classification": "mature",
+        "metrics": {
+          "n_months": 61,
+          "current": 69.0,
+          "peak": 87.8,
+          "peak_month": "2026-04",
+          "current_pct_of_peak": 78.6,
+          "recent_avg": 60.6,
+          "earlier_avg": 52.4,
+          "rise_ratio": 1.16,
+          "had_real_peak": true,
+          "sustained_recent_high": true,
+          "raw_last_month": "2026-05",
+          "classified_through_month": "2026-05"
+        },
+        "source": "dataforseo_google_trends",
+        "clipped_partial_last_month": false,
+        "note": "search demand is high relative to its own history and has been elevated for a sustained stretch -- the category already settled here."
+      },
+      "search_classification": "mature",
+      "gate_decision": {
+        "search_classification": "mature",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": true,
+        "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+        "lead_time_days": null,
+        "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+      },
+      "gated_classification": "established",
+      "recommended_move": "win_the_fight",
+      "stage_metrics": {
+        "current": 69.0,
+        "peak": 87.8,
+        "current_pct_of_peak": 78.6,
+        "rise_ratio": 1.16,
+        "recent_avg": 60.6,
+        "earlier_avg": 52.4,
+        "peak_month": "2026-04",
+        "n_months": 61,
+        "source": "dataforseo_google_trends"
+      }
+    }
+  ],
+  "search_gate": {
+    "terms": {
+      "glycinate-sleep-calm": {
+        "term": "magnesium glycinate sleep",
+        "search_classification": "rising",
+        "voice_classification": "diffusing",
+        "gated_classification": "diffusing",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "glycinate-gentle-stomach": {
+        "term": "magnesium glycinate stomach",
+        "search_classification": "rising",
+        "voice_classification": "diffusing",
+        "gated_classification": "diffusing",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "carbonate-underrated-absorption": {
+        "term": "magnesium carbonate absorption",
+        "search_classification": "mature",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": true
+      },
+      "oxide-cheap-laxative": {
+        "term": "magnesium oxide",
+        "search_classification": "mature",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": true
+      },
+      "threonate-cognition-not-daily": {
+        "term": "magnesium l-threonate cognition",
+        "search_classification": "rising",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "malate-general-use-not-sleep": {
+        "term": "magnesium malate sleep",
+        "search_classification": "rising",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "l-theanine-calm-nervous-system": {
+        "term": "l-theanine calm",
+        "search_classification": "rising",
+        "voice_classification": "leading_edge",
+        "gated_classification": "diffusing",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "glycinate-threonate-stack-better-sleep": {
+        "term": "magnesium glycinate sleep",
+        "search_classification": "rising",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "glycinate-causes-3am-wakeup": {
+        "term": "magnesium glycinate",
+        "search_classification": "rising",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": false
+      },
+      "malate-energizing-effect": {
+        "term": "magnesium malate",
+        "search_classification": "mature",
+        "voice_classification": "established",
+        "gated_classification": "established",
+        "early_claim_allowed": false,
+        "do_not_use_yet": true
+      }
+    },
+    "blocked_signals": [
+      {
+        "concept_key": "carbonate-underrated-absorption",
+        "term": "magnesium carbonate absorption",
+        "search_classification": "mature",
+        "voice_classification": "established",
+        "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+        "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+      },
+      {
+        "concept_key": "oxide-cheap-laxative",
+        "term": "magnesium oxide",
+        "search_classification": "mature",
+        "voice_classification": "established",
+        "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+        "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+      },
+      {
+        "concept_key": "malate-energizing-effect",
+        "term": "magnesium malate",
+        "search_classification": "mature",
+        "voice_classification": "established",
+        "reframe": "established / the settled war: this is where the category already is. cite it as the settled state, never as the frontrun call or 'ahead of the market'.",
+        "reason": "search trajectory is 'mature' -- demand already peaked/settled. voice-only said 'established', but an early/leading-edge/frontrun framing would overclaim, so it is reclassified to established."
+      }
+    ],
+    "by_search_class": {
+      "rising": 7,
+      "mature": 3
+    },
+    "n_blocked": 3
+  },
+  "move_counts": {
+    "ride_now": 7,
+    "win_the_fight": 3
+  }
+}

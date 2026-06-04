@@ -1,0 +1,7 @@
+source_id,verbatim,speaker_type,source_type,platform,source_url,date,rating,speaker_label,is_public,notes
+src_001,"i churned the day they removed CSV export. that was the one thing keeping me on the paid plan.",customer,review,g2,https://example.com/r/001,2026-04-02,2,,public,one source type only
+src_002,"it's not the $49. the $49 plan caps you at 3 seats and seat 4 jumps you to $290. felt like a trap.",customer,review,g2,https://example.com/r/002,2026-04-21,2,,public,one source type only
+src_003,"the free trial strips export on day 15. that bait and switch killed my trust.",prospect,review,g2,https://example.com/r/003,2026-04-09,1,,public,one source type only
+src_004,"support took 9 days to answer a billing question. i had already moved my team.",customer,review,g2,https://example.com/r/004,2026-03-22,1,,public,one source type only
+src_005,"i don't trust a dashboard i can't export.",prospect,review,g2,https://example.com/r/005,2026-03-30,3,,public,one source type only
+src_006,"pricing is confusing",prospect,review,g2,https://example.com/r/006,2026-02-11,3,,public,low-signal, one source type only

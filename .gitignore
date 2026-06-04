@@ -1,0 +1,24 @@
+node_modules/
+.env
+*.env
+market-voice-runs/
+frontrun-runs/
+collectors/.test-runs/
+.DS_Store
+__pycache__/
+*.pyc
+
+# SHOULD-FIX 4: research artifacts are not shipped publicly. They carried local
+# absolute machine paths and account/api metadata. The load-bearing bundled
+# frames file was moved to frontrun_core/golden-frames.json.
+prototypes/real-noise-test/
+prototypes/diffusion-gap/movement-signals-*.md
+prototypes/diffusion-gap/findings.md
+backtest/
+
+# The committed example run ships the designed HTML + lightweight social PNGs to
+# showcase the renderer, but NOT the heavy browser-only document renders (the
+# optional playwright executive-brief.pdf / full-page .png are ~1MB binaries that
+# regenerate on any run and are not part of the validated golden surface).
+examples/sample-run-fast/executive-brief.pdf
+examples/sample-run-fast/executive-brief.png

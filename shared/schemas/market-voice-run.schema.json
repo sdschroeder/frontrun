@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TheMattBerman/frontrun/shared/schemas/market-voice-run.schema.json",
+  "title": "Market Voice Run Objects",
+  "description": "Types the load-bearing objects of a run: scored opportunities (angle slate) and action briefs. The required fields here are how the anti-generic rules become structurally impossible to skip. A missing required field fails validate_run.py.",
+  "type": "object",
+  "$defs": {
+    "operator_action": {
+      "type": "object",
+      "description": "Every angle and brief must terminate in an executable action, not a sentiment.",
+      "additionalProperties": false,
+      "required": ["verb", "object", "channel_or_owner", "this_week"],
+      "properties": {
+        "verb": {
+          "type": "string",
+          "enum": ["build", "write", "email", "pause", "test", "capture", "ship", "assign", "survey"],
+          "description": "An imperative verb. 'consider' is not allowed. If you cannot pick a verb, the artifact is not decision-ready."
+        },
+        "object": { "type": "string", "minLength": 1, "description": "The literal asset, e.g. 'Meta ad set, $50/day, 7-day vs control hook X'." },
+        "channel_or_owner": { "type": "string", "minLength": 1 },
+        "this_week": { "type": "boolean" }
+      }
+    },
+    "scored_dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["specificity", "recurrence", "emotional_charge", "commercial_intent", "proof_strength", "differentiation"],
+      "properties": {
+        "specificity": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "recurrence": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "emotional_charge": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "commercial_intent": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "proof_strength": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "differentiation": { "type": "integer", "minimum": 1, "maximum": 5 }
+      }
+    },
+    "opportunity": {
+      "type": "object",
+      "description": "One ranked entry in 06-angle-slate.md. May only carry direct_quote or strong_inference confidence; weak_pattern and do_not_use_yet belong in 08-watchlist.md.",
+      "additionalProperties": false,
+      "required": [
+        "angle_name",
+        "thesis",
+        "enemy_belief",
+        "generic_version",
+        "mined_version",
+        "why_mined_wins",
+        "proof_object",
+        "best_use_case",
+        "proof_gap",
+        "confidence",
+        "scored_dimensions",
+        "ranked_score",
+        "source_receipts",
+        "what_we_would_NOT_say",
+        "operator_action"
+      ],
+      "properties": {
+        "angle_name": { "type": "string", "minLength": 1 },
+        "thesis": { "type": "string", "minLength": 1 },
+        "enemy_belief": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The specific wrong thing the market currently believes. Must NOT be a restatement of angle_name. No enemy = no point of view = dropped from slate."
+        },
+        "generic_version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The flattened, persona-mush phrasing this angle beats. Mandatory so the operator sees the mush every time."
+        },
+        "mined_version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The sharp, source-derived phrasing."
+        },
+        "why_mined_wins": { "type": "string", "minLength": 1 },
+        "proof_object": { "type": "string", "minLength": 1 },
+        "best_use_case": {
+          "type": "string",
+          "enum": ["ads", "landing_page", "seo", "positioning", "creator_partnerships", "product_messaging"]
+        },
+        "proof_gap": { "type": "string", "minLength": 1, "description": "What proof is still missing before this goes live." },
+        "confidence": { "type": "string", "enum": ["direct_quote", "strong_inference"] },
+        "scored_dimensions": { "$ref": "#/$defs/scored_dimensions" },
+        "ranked_score": { "type": "number", "minimum": 0, "maximum": 30 },
+        "source_receipts": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^ev_[0-9]{3,}$" },
+          "description": "At least one evidence_id. Each must exist in 02-evidence-cards.json."
+        },
+        "what_we_would_NOT_say": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string" }
+        },
+        "operator_action": { "$ref": "#/$defs/operator_action" }
+      }
+    },
+    "brief": {
+      "type": "object",
+      "description": "One action brief in 07-brief-pack.md.",
+      "additionalProperties": true,
+      "required": [
+        "brief_type",
+        "source_receipts",
+        "what_we_would_NOT_say",
+        "operator_action"
+      ],
+      "properties": {
+        "brief_type": {
+          "type": "string",
+          "enum": [
+            "ad_angle",
+            "landing_page_copy",
+            "seo_content",
+            "competitor_positioning",
+            "creator_partnership",
+            "product_messaging",
+            "category_watchlist"
+          ]
+        },
+        "source_receipts": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^ev_[0-9]{3,}$" }
+        },
+        "what_we_would_NOT_say": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string" }
+        },
+        "operator_action": { "$ref": "#/$defs/operator_action" }
+      }
+    }
+  }
+}

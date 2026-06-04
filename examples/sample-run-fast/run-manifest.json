@@ -1,0 +1,97 @@
+{
+  "run_dir": "/path/to/frontrun/frontrun-runs/2026-06-03-mature-live2",
+  "url": null,
+  "query": "magnesium glycinate sleep",
+  "limit": 6,
+  "started_at": "2026-06-03T16:46:52",
+  "model": "gpt-4o",
+  "stages": {
+    "collect": {
+      "ok": true,
+      "n_pool": 30
+    },
+    "extract": {
+      "ok": true,
+      "n_cards": 21,
+      "n_dropped": 0,
+      "n_creator_frames": 3,
+      "n_user_frames": 9,
+      "schema_errors": [],
+      "topic_keys": [
+        "magnesium-sleep"
+      ],
+      "variant_candidates": [
+        "glycinate",
+        "l-theanine",
+        "citrate",
+        "magnesium glycinate complex",
+        "malate",
+        "oxide",
+        "threonate",
+        "carbonate",
+        "l-threonine",
+        "bisglycinate",
+        "magnesium glycinate",
+        "taurate",
+        "sulfate",
+        "lysinate",
+        "hydroxide",
+        "l-tyrosine",
+        "l-threonate",
+        "bi-glycinate"
+      ],
+      "variants_covered": [
+        "glycinate",
+        "l-theanine",
+        "citrate",
+        "magnesium glycinate complex",
+        "malate",
+        "oxide",
+        "threonate",
+        "carbonate",
+        "bisglycinate",
+        "magnesium glycinate",
+        "l-threonate",
+        "bi-glycinate"
+      ]
+    },
+    "recall": {
+      "ok": true,
+      "note": null
+    },
+    "guard": {
+      "ok": true,
+      "rc": 2,
+      "gate": "BLOCK"
+    },
+    "gate": {
+      "ok": true,
+      "gated_frames_path": "/path/to/frontrun/frontrun-runs/2026-06-03-mature-live2/extracted-frames.gated.json",
+      "echoes_added": 2,
+      "echoes_rejected": 2,
+      "guard_gate": "BLOCK",
+      "polarity_splits": 1
+    },
+    "gap": {
+      "ok": true,
+      "n_signals": 10,
+      "note": null
+    },
+    "brief": {
+      "ok": true,
+      "brief_path": "/path/to/frontrun/frontrun-runs/2026-06-03-mature-live2/executive-brief.md",
+      "overlap_resolved": [],
+      "final_overlap": [],
+      "stage_exposed_overlap": [],
+      "llm_brief_ok": true,
+      "stage_map": {
+        "ride_now": 7,
+        "win_the_fight": 3
+      },
+      "note": null,
+      "unknown_cited": []
+    }
+  },
+  "ended_at": "2026-06-03T16:51:30",
+  "elapsed_s": 278.0
+}

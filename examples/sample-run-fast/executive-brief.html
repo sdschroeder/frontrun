@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<title>Frontrun Brief — sample dtc brand</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+
+  :root, [data-theme="dark"] {
+    --body-bg:#000; --bg-page:#0a0a0a;
+    --doc-shadow:0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.04);
+    --border:rgba(255,255,255,.08); --border-line:rgba(255,255,255,.12); --rule:rgba(255,255,255,.06);
+    --fg:hsl(0 0% 95%); --fg-strong:hsl(0 0% 100%); --muted:hsl(0 0% 64%); --dim:hsl(0 0% 42%);
+    --surface:rgba(255,255,255,.018); --surface-2:rgba(0,0,0,.4); --hero-bg:rgba(0,0,0,.5);
+    --green:oklch(.78 .19 158); --green-soft:oklch(.78 .19 158 / .10); --green-line:oklch(.78 .19 158 / .30); --green-glow:oklch(.78 .19 158 / .45);
+    --amber:oklch(.80 .14 80); --amber-soft:oklch(.80 .14 80 / .10); --amber-line:oklch(.80 .14 80 / .32);
+    --hot:oklch(.70 .22 25); --hot-soft:oklch(.70 .22 25 / .10); --hot-line:oklch(.70 .22 25 / .30);
+    --grid:rgba(255,255,255,.035); --grid-size:44px;
+    --bar-track:rgba(255,255,255,.06);
+    --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  }
+  [data-theme="light"] {
+    --body-bg:#eceee9; --bg-page:#ffffff;
+    --doc-shadow:0 18px 50px rgba(20,40,30,.14), 0 0 0 1px rgba(20,40,30,.06);
+    --border:rgba(20,40,30,.10); --border-line:rgba(20,40,30,.16); --rule:rgba(20,40,30,.08);
+    --fg:hsl(160 12% 16%); --fg-strong:hsl(160 18% 10%); --muted:hsl(160 8% 36%); --dim:hsl(160 6% 50%);
+    --surface:rgba(20,40,30,.025); --surface-2:rgba(20,40,30,.02); --hero-bg:rgba(255,255,255,.6);
+    --green:oklch(.55 .15 158); --green-soft:oklch(.55 .15 158 / .10); --green-line:oklch(.55 .15 158 / .28); --green-glow:oklch(.55 .15 158 / .25);
+    --amber:oklch(.62 .13 80); --amber-soft:oklch(.62 .13 80 / .12); --amber-line:oklch(.62 .13 80 / .30);
+    --hot:oklch(.58 .19 25); --hot-soft:oklch(.58 .19 25 / .10); --hot-line:oklch(.58 .19 25 / .28);
+    --grid:rgba(20,40,30,.04);
+    --bar-track:rgba(20,40,30,.07);
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; background:var(--body-bg); }
+  body { font-family:var(--sans); color:var(--fg); -webkit-font-smoothing:antialiased; text-rendering:geometricPrecision; }
+  .doc {
+    width:10in; margin:0 auto; background:var(--bg-page); color:var(--fg);
+    box-shadow:var(--doc-shadow); position:relative; overflow:hidden;
+    background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+    background-size:var(--grid-size) var(--grid-size);
+  }
+  .pad { padding:64px 68px; }
+  .accent-bar { height:3px; background:linear-gradient(90deg,var(--green),transparent 70%); }
+
+  .eyebrow { font-family:var(--mono); font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--green); font-weight:600; }
+  .hero { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; }
+  h1 { font-size:42px; line-height:1.04; font-weight:800; letter-spacing:-.02em; margin:14px 0 0; color:var(--fg-strong); text-transform:capitalize; }
+  .provenance { font-size:13px; line-height:1.6; color:var(--muted); max-width:62ch; margin-top:18px; padding-left:14px; border-left:2px solid var(--green-line); }
+  .badge { display:inline-flex; align-items:center; gap:8px; font-family:var(--mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--green); background:var(--green-soft); border:1px solid var(--green-line); border-radius:999px; padding:7px 13px; white-space:nowrap; }
+  .badge .dot { width:6px; height:6px; border-radius:50%; background:var(--green); box-shadow:0 0 10px var(--green-glow); }
+
+  .statstrip { display:flex; flex-wrap:wrap; gap:0; margin-top:26px; border:1px solid var(--border); border-radius:10px; overflow:hidden; background:var(--surface-2); font-family:var(--mono); }
+  .statstrip .stat { font-size:12px; color:var(--dim); padding:13px 18px; border-right:1px solid var(--rule); text-transform:uppercase; letter-spacing:.08em; }
+  .statstrip .stat:last-child { border-right:none; }
+  .statstrip .stat b { color:var(--green); font-weight:700; font-size:14px; margin-right:6px; }
+
+  .sec { margin-top:52px; }
+  .sec-k { font-family:var(--mono); font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--dim); display:flex; align-items:center; gap:12px; }
+  .sec-k::before { content:""; width:22px; height:1px; background:var(--border-line); }
+  .sec-h { font-size:23px; font-weight:700; letter-spacing:-.01em; color:var(--fg-strong); margin:10px 0 0; }
+  .sec-note { font-size:13px; color:var(--muted); line-height:1.6; margin-top:8px; max-width:74ch; }
+
+  .figure { margin-top:22px; border:1px solid var(--border); border-radius:12px; overflow:hidden; background:var(--surface-2); }
+  .figure img { display:block; width:100%; height:auto; }
+
+  .cards { display:grid; gap:14px; margin-top:22px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; }
+  .card.exposed { border-left:3px solid var(--hot-line); }
+  .card .angle { font-family:var(--mono); font-size:13px; font-weight:600; color:var(--fg-strong); }
+  .card.moving .angle { color:var(--green); }
+  .card.exposed .angle { color:var(--hot); }
+  .card p { font-size:14px; line-height:1.62; color:var(--fg); margin:8px 0 0; }
+  .ev { font-family:var(--mono); font-size:11px; color:var(--dim); }
+  .flag { font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:var(--amber); background:var(--amber-soft); border:1px solid var(--amber-line); border-radius:5px; padding:2px 7px; margin-right:8px; }
+  .micro { font-family:var(--mono); font-size:11.5px; color:var(--dim); line-height:1.6; margin-top:14px; font-style:italic; }
+
+  .stage-map { margin-top:24px; border:1px solid var(--border); border-radius:14px; overflow:hidden; background:var(--surface-2); }
+  .smrow { display:grid; grid-template-columns: 1fr 132px 120px; gap:0; align-items:center; padding:18px 22px; border-top:1px solid var(--rule); }
+  .smrow:first-child { border-top:none; }
+  .sm-angle { font-family:var(--mono); font-size:12.5px; color:var(--fg-strong); font-weight:500; line-height:1.45; padding-right:18px; }
+  .sm-angle .sub { display:block; font-size:10.5px; color:var(--dim); margin-top:5px; font-weight:400; }
+  .pill { font-family:var(--mono); font-size:10px; letter-spacing:.1em; text-transform:uppercase; font-weight:600; border-radius:999px; padding:5px 11px; display:inline-block; }
+  .pill.rising { color:var(--green); background:var(--green-soft); border:1px solid var(--green-line); }
+  .pill.mature { color:var(--amber); background:var(--amber-soft); border:1px solid var(--amber-line); }
+  .pill.declining { color:var(--hot); background:var(--hot-soft); border:1px solid var(--hot-line); }
+  .pill.watch { color:var(--dim); background:var(--surface); border:1px solid var(--border-line); }
+  .move { font-family:var(--mono); font-size:11px; color:var(--muted); text-align:right; }
+  .move b { color:var(--fg-strong); font-weight:600; }
+  .bar-wrap { grid-column:1 / -1; margin-top:14px; }
+  .bar-track { height:7px; background:var(--bar-track); border-radius:99px; overflow:hidden; position:relative; }
+  .bar-fill { height:100%; border-radius:99px; }
+  .bar-fill.rising { background:linear-gradient(90deg,var(--green-line),var(--green)); box-shadow:0 0 14px var(--green-glow); }
+  .bar-fill.mature { background:linear-gradient(90deg,var(--amber-line),var(--amber)); }
+  .bar-fill.declining { background:linear-gradient(90deg,var(--hot-line),var(--hot)); }
+  .bar-fill.watch { background:linear-gradient(90deg,var(--border-line),var(--dim)); }
+  .bar-meta { display:flex; justify-content:space-between; font-family:var(--mono); font-size:10.5px; color:var(--dim); margin-top:7px; gap:14px; }
+  .dropped { font-family:var(--mono); font-size:11px; color:var(--dim); line-height:1.6; margin-top:16px; padding:14px 18px; background:var(--surface); border:1px dashed var(--border-line); border-radius:10px; }
+
+  .pullquote { margin-top:30px; border:1px solid var(--green-line); border-radius:14px; padding:30px 34px 26px; background:var(--green-soft); position:relative; }
+  .pullquote .mark { font-family:var(--sans); font-size:72px; line-height:.6; color:var(--green); opacity:.5; }
+  .pullquote blockquote { margin:8px 0 0; font-size:24px; line-height:1.4; font-weight:600; letter-spacing:-.01em; color:var(--fg-strong); }
+  .pullquote .cite { font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--green); margin-top:16px; }
+
+  .frontrun { margin-top:24px; border:1px solid var(--border-line); border-radius:14px; padding:26px 28px; background:var(--surface); position:relative; }
+  .frontrun .lbl { font-family:var(--mono); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); }
+  .frontrun .verdict { font-size:18px; font-weight:600; color:var(--fg-strong); margin-top:10px; line-height:1.45; }
+  .frontrun .why { font-size:13.5px; color:var(--muted); line-height:1.65; margin-top:10px; }
+
+  .ritw { margin-top:24px; display:grid; gap:1px; background:var(--border); border:1px solid var(--border); border-radius:14px; overflow:hidden; }
+  .ritw .row { background:var(--bg-page); padding:20px 24px; }
+  .ritw .k { font-family:var(--mono); font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--green); }
+  .ritw .v { font-size:15px; line-height:1.6; color:var(--fg); margin-top:9px; }
+  .ritw .v.headline { font-size:21px; font-weight:700; color:var(--fg-strong); letter-spacing:-.01em; }
+  .ritw .v .gen { color:var(--dim); }
+  .ritw .v .mined { color:var(--fg-strong); }
+  .ritw .quote { border-left:2px solid var(--green-line); padding-left:14px; }
+
+  .foot { margin-top:56px; padding-top:24px; border-top:1px solid var(--rule); display:flex; justify-content:space-between; align-items:center; gap:18px; }
+  .foot .l { font-family:var(--mono); font-size:11px; color:var(--dim); line-height:1.6; }
+  .foot .wm { font-family:var(--mono); font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:var(--green); font-weight:700; }
+
+  .theme-toggle { position:fixed; top:18px; right:18px; z-index:50; font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--green); background:var(--green-soft); border:1px solid var(--green-line); border-radius:999px; padding:8px 14px; cursor:pointer; }
+  @media print { .theme-toggle { display:none; } .doc { box-shadow:none; } }
+
+</style>
+</head>
+<body>
+<div class="doc">
+<div class="accent-bar"></div>
+<div class="pad">
+
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Frontrun · Category Foresight Brief</div>
+        <h1>sample dtc brand</h1>
+      </div>
+      <div class="badge"><span class="dot"></span>Every claim cites a source</div>
+    </div>
+    <div class="provenance">
+      Generated 2026-06-03 by run.py. Every claim cites an evidence id traceable to the evidence cards.
+      The stage map and mature-brand signals are computed deterministically in code: real ad counts,
+      timestamp bins, search stages. No fabricated velocity, saturation, or lead numbers.
+    </div>
+<div class="statstrip"><span class="stat"><b>10</b> angles</span><span class="stat"><b>7</b> rising</span><span class="stat"><b>3</b> mature</span><span class="stat"><b>0</b> declining</span><span class="stat"><b>78.8</b> demand leader</span><span class="stat"><b>none</b> frontrun</span></div>
+<div class="sec"><div class="sec-k">01 — Demand</div><div class="sec-h">Where the category is moving</div>
+<div class="cards">
+<div class="card moving"><div class="angle">glycinate-sleep-calm</div><p>Magnesium glycinate is gaining traction as a holistic sleep aid. Creators are promoting it alongside melatonin and other calming ingredients (ev_011). Users are echoing this sentiment, noting significant improvements in sleep quality and calmness <span class="ev">(ev_011, ev_001, ev_006)</span></p></div>
+<div class="card moving"><div class="angle">glycinate-gentle-stomach</div><p>Magnesium glycinate is preferred for its gentleness on the stomach compared to other forms like citrate. Creators highlight this benefit (ev_010), and users confirm its absorbability and fewer digestive issues <span class="ev">(ev_010, ev_003)</span></p></div>
+</div></div>
+<div class="sec"><div class="sec-k">02 — Exposure</div><div class="sec-h">Where competitors are exposed</div>
+<div class="cards">
+<div class="card exposed"><div class="angle">glycinate-gentle-stomach</div><p>Despite its reputation for being gentle, some users point out that other forms like magnesium oxide are still used due to their cost-effectiveness, even if they are less bioavailable <span class="ev">(ev_017)</span></p></div>
+<div class="card exposed"><div class="angle">threonate-cognition-not-daily</div><p>Magnesium threonate is noted for its cognitive benefits but criticized for its low elemental magnesium content, making it a poor choice for daily magnesium needs <span class="ev">(ev_018)</span></p></div>
+<div class="card exposed"><div class="angle"><span class="flag">agent read · unverified</span>malate-energizing-effect</div><p>Magnesium malate&#x27;s energizing properties may conflict with sleep goals, which contradicts its use as a sleep aid <span class="ev">(ev_021)</span></p></div>
+</div>
+<div class="micro">Exposure velocity: all 3 dated exposed card(s) fall in the recent 90-day window (prior window empty); cannot establish a recent-vs-prior trend. reporting objections unranked, NOT as rising.</div>
+</div>
+<div class="sec"><div class="sec-k">03 — The Stage Map</div><div class="sec-h">The whole category, by where each angle sits in its demand life</div><div class="sec-note">Search stage comes from the DataForSEO trajectory gate; the move follows from the stage. Only angles carrying real voice evidence are listed.</div>
+<div class="figure"><img src="social/stage-map.png" alt="Stage-map scatter: every angle by demand lane and index" /></div>
+<div class="stage-map">
+<div class="smrow"><div class="sm-angle">glycinate-sleep-calm<span class="sub">+ glycinate-threonate-stack-better-sleep (same demand curve, head term: “magnesium glycinate sleep”)</span></div><div><span class="pill rising">rising</span></div><div class="move">move · <b>ride now</b></div><div class="bar-wrap"><div class="bar-track"><div class="bar-fill rising" style="width:70.5%"></div></div><div class="bar-meta"><span>demand index 70.5/100 · 96.6% of own peak · rise ratio 1.74</span><span class="ev">ev_011, ev_001, ev_006</span></div></div></div>
+<div class="smrow"><div class="sm-angle">glycinate-gentle-stomach</div><div><span class="pill rising">rising</span></div><div class="move">move · <b>ride now</b></div><div class="bar-wrap"><div class="bar-track"><div class="bar-fill rising" style="width:71.0%"></div></div><div class="bar-meta"><span>demand index 71/100 · 100% of own peak · rise ratio 2.21</span><span class="ev">ev_010, ev_003</span></div></div></div>
+<div class="smrow"><div class="sm-angle">carbonate-underrated-absorption</div><div><span class="pill mature">mature</span></div><div class="move">move · <b>win the fight</b></div><div class="bar-wrap"><div class="bar-track"><div class="bar-fill mature" style="width:54.0%"></div></div><div class="bar-meta"><span>demand index 54/100 · 69.4% of own peak · rise ratio 1</span><span class="ev">ev_016</span></div></div></div>
+<div class="smrow"><div class="sm-angle">malate-general-use-not-sleep</div><div><span class="pill rising">rising</span></div><div class="move">move · <b>ride now</b></div><div class="bar-wrap"><div class="bar-track"><div class="bar-fill rising" style="width:60.2%"></div></div><div class="bar-meta"><span>demand index 60.2/100 · 79.7% of own peak · rise ratio 1.77</span><span class="ev">ev_019</span></div></div></div>
+</div>
+<div class="dropped">Dropped from the stage map (search signal, no voice evidence yet): oxide-cheap-laxative, threonate-cognition-not-daily, l-theanine-calm-nervous-system, glycinate-causes-3am-wakeup, malate-energizing-effect. These carry a search stage but zero voice cards, so they are not actionable angles.</div>
+<div class="figure"><img src="social/demand-bars.png" alt="Ranked demand bars: most capturable demand by search index" /></div>
+<div class="pullquote"><div class="mark">“</div><blockquote>Within the first week my sleep was noticeably deeper. Not just &quot;I feel kinda rested&quot; — I mean I stopped waking up at 3am staring at the ceiling for no reason.</blockquote><div class="cite">mined market voice · ev_006</div></div>
+</div>
+<div class="sec"><div class="sec-k">04 — Frontrun</div>
+<div class="sec-h">The honest no-call</div>
+<div class="frontrun"><div class="lbl">Gate result</div><div class="verdict">No term cleared the frontrun gate in this pull.</div><div class="why">That is the common case for a mature category: there is no rare pre-wave call here, so the value is the stage map above, not a frontrun. The gate refuses to invent one, a discipline, not a gap.</div>
+</div></div>
+<div class="sec"><div class="sec-k">05 — Run This Week</div><div class="sec-h">The angle, ready to ship</div><div class="ritw">
+<div class="row"><div class="k">Enemy belief</div><div class="v">People think all magnesium supplements are the same for sleep.</div></div>
+<div class="row"><div class="k">Generic vs mined</div><div class="v quote"><span class="gen">Generic: “Get better sleep with magnesium.”</span><br><span class="mined">Mined: “Within the first week my sleep was noticeably deeper. Not just &quot;I feel kinda rested&quot; — I mean I stopped waking up at 3am staring at the ceiling for no reason.”</span> <span class="ev">(ev_006)</span></div></div>
+<div class="row"><div class="k">Headline</div><div class="v headline">Stop Waking Up at 3am. Sleep Deeper with Magnesium Glycinate.</div></div>
+<div class="row"><div class="k">Operator action</div><div class="v">Craft an ad campaign focusing on magnesium glycinate&#x27;s unique benefits for deeper, uninterrupted sleep, using real user testimonials to differentiate from generic claims.</div></div>
+</div></div>
+<div class="foot"><div class="l">Frontrun · category foresight from customer voice + search trajectory.<br>Run 2026-06-03 · sample dtc brand · every claim traceable to its evidence card.</div><div class="wm">Frontrun</div></div>
+</div></div>
+<button class="theme-toggle" onclick="(function(){var h=document.documentElement;h.setAttribute('data-theme',h.getAttribute('data-theme')==='dark'?'light':'dark');})()">theme</button>
+</body>
+</html>
