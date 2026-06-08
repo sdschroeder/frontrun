@@ -1136,7 +1136,33 @@ def _load_pil_fonts():
     return _find
 
 
+# emoji / pictographs the card TTF fonts (Inter / Arial / DejaVu) can't render —
+# they show as tofu boxes (□) on the social cards. The HTML brief renders them fine
+# (browser fonts), so this strip is scoped to the PIL cards only.
+_EMOJI_RE = re.compile(
+    "[\U0001F000-\U0001FAFF"   # emoji, pictographs, flags, skin-tone modifiers
+    "\U00002600-\U000027BF"    # misc symbols + dingbats (checkmarks, sparkles, sun)
+    "\U00002300-\U000023FF"    # misc technical (alarm clock, hourglass)
+    "\U00002B00-\U00002BFF"    # misc symbols & arrows (stars)
+    "\U00002190-\U000021FF"    # arrows
+    "\U0000FE00-\U0000FE0F"    # variation selectors
+    "‍⃣ℹ]+",     # ZWJ, keycap combiner, info source
+    flags=re.UNICODE,
+)
+
+
+def _strip_emoji(text: str) -> str:
+    """Remove emoji/pictographic glyphs the social-card fonts can't draw. Collapses
+    the whitespace the removal leaves, so a quote like "let's talk 👏🏿👏🏿 #tag"
+    becomes "let's talk #tag" instead of "let's talk □□□□ #tag"."""
+    if not text:
+        return text
+    cleaned = _EMOJI_RE.sub("", text)
+    return re.sub(r"\s{2,}", " ", cleaned).strip()
+
+
 def _wrap_to_width(draw, text, font, max_w):
+    text = _strip_emoji(text)
     words = text.split()
     lines, cur = [], ""
     for w in words:
